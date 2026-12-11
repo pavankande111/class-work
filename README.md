@@ -84,3 +84,26 @@ Board-pattern practice questions (no years, no answers). Folders `C11_ChNN_*`, b
 | 14 | Basic Principles of Organic Chemistry |
 | 15 | Hydrocarbons |
 | 16 | Chemistry in Everyday Life |
+
+## Chemistry (Std 12), chapters 1 to 16
+
+Board-pattern practice questions (no years, no answers), including conversion questions in the organic chapters. Folders `C12_ChNN_*`, built by `tools/chapters/chNN_c12.py`.
+
+| Ch | Chapter |
+|---|---|
+| 1 | Solid State |
+| 2 | Solutions |
+| 3 | Ionic Equilibria |
+| 4 | Chemical Thermodynamics |
+| 5 | Electrochemistry |
+| 6 | Chemical Kinetics |
+| 7 | Elements of Groups 16, 17 and 18 |
+| 8 | Transition and Inner Transition Elements |
+| 9 | Coordination Compounds |
+| 10 | Halogen Derivatives |
+| 11 | Alcohols, Phenols and Ethers |
+| 12 | Aldehydes, Ketones and Carboxylic Acids |
+| 13 | Amines |
+| 14 | Biomolecules |
+| 15 | Introduction to Polymer Chemistry |
+| 16 | Green Chemistry and Nanochemistry |
