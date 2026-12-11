@@ -44,6 +44,16 @@ Sample image: `reference/default-format-sample.jpg` (Gurukul Classes WPQ, Chemic
 - Logo as a **watermark, centred on the page, normal size**, behind the text on every page.
 - Follow the format of the reference file given in that prompt.
 
+## Mode 2: Board-pattern practice set (NO years)
+Used when real PYQs can't be obtained (for example the PYQ sites are blocked or the user has no papers) and the user asks for it.
+- Study the chapter in the textbook PDF the user gives (facts, scientist names, figures) and the board question style: MCQ, odd man out, analogy, true/false, match the pairs, name the following, observe the figure and answer, give scientific reasons, distinguish between, short notes, define and explain, long answers.
+- Write **original questions** based only on the textbook content. **Do not write any year** and don't call them PYQs. Tell the user in chat that they are board-pattern practice questions.
+- Same default format, sections, watermark and Word + PDF output as above. No answers.
+- Diagrams are redrawn by me from the textbook and checked, for example the mutation strip, the flow chart and the rock-layer figure. Don't redraw complex organism pictures by guesswork.
+- Logo file saved at `assets/gurukul-logo.jpg`. The user still sends it each time; use the newest one they send.
+- Output folder: one folder per chapter, for example `Heredity_and_Evolution/`.
+- The PDF is rendered by LibreOffice with Liberation Serif, which has the same metrics as Times New Roman. The Word file itself uses Times New Roman.
+
 ## Output
 Both **Word (.docx)** and **PDF**, saved in the project folder. Give the user the files when done.
 
