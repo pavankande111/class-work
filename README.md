@@ -48,3 +48,16 @@ Built with `tools/chapters/chNN_p1.py` (shared helper `tools/chapters/p1.py`). P
 | M2_Ch07_Mensuration | 7. Mensuration |
 
 Built with `tools/chapters/chNN_m2.py` (shared geometry helpers in `tools/chapters/m2.py`).
+
+## Mathematics Part 1 – Algebra (Std 10), chapters 1 to 6
+
+| Folder | Chapter |
+|---|---|
+| A1_Ch01_Linear_Equations_in_Two_Variables | 1. Linear Equations in Two Variables |
+| A1_Ch02_Quadratic_Equations | 2. Quadratic Equations |
+| A1_Ch03_Arithmetic_Progression | 3. Arithmetic Progression |
+| A1_Ch04_Financial_Planning | 4. Financial Planning |
+| A1_Ch05_Probability | 5. Probability |
+| A1_Ch06_Statistics | 6. Statistics |
+
+Built with `tools/chapters/chNN_a1.py` (helpers in `tools/chapters/a1.py`, which reuses `m2.py`).
