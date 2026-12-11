@@ -107,3 +107,33 @@ Board-pattern practice questions (no years, no answers), including conversion qu
 | 14 | Biomolecules |
 | 15 | Introduction to Polymer Chemistry |
 | 16 | Green Chemistry and Nanochemistry |
+
+## Mathematics & Statistics Part I (Std 12), chapters 1 to 7
+
+Folders `L1_ChNN_*`, built by `tools/chapters/chNN_l1.py`.
+
+| Ch | Chapter |
+|---|---|
+| 1 | Mathematical Logic |
+| 2 | Matrices |
+| 3 | Trigonometric Functions |
+| 4 | Pair of Straight Lines |
+| 5 | Vectors |
+| 6 | Line and Plane |
+| 7 | Linear Programming |
+
+## Mathematics & Statistics Part II (Std 12), chapters 1 to 8
+
+Folders `L2_ChNN_*`, built by `tools/chapters/chNN_l2.py`.
+
+| Ch | Chapter |
+|---|---|
+| 1 | Differentiation |
+| 2 | Applications of Derivatives |
+| 3 | Indefinite Integration |
+| 4 | Definite Integration |
+| 5 | Application of Definite Integration |
+| 6 | Differential Equations |
+| 7 | Probability Distributions |
+| 8 | Binomial Distribution |
+
