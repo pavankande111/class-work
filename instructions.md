@@ -51,7 +51,10 @@ Used when real PYQs can't be obtained (for example the PYQ sites are blocked or 
 - Same default format, sections, watermark and Word + PDF output as above. No answers.
 - Diagrams are redrawn by me from the textbook and checked, for example the mutation strip, the flow chart and the rock-layer figure. Don't redraw complex organism pictures by guesswork.
 - Logo file saved at `assets/gurukul-logo.jpg`. The user still sends it each time; use the newest one they send.
-- Output folder: one folder per chapter, for example `Heredity_and_Evolution/`.
+- Output folder: one folder per chapter, named `ChNN_Chapter_Name/` (for example `Ch01_Heredity_and_Evolution/`), holding the `.docx` and `.pdf`.
+- Reusable builder: `tools/qbank.py` (format, watermark, Word + PDF), `tools/figs.py` (flow chart and concept map diagrams) and one script per chapter in `tools/chapters/chNN.py`. For a new chapter or book, copy a chapter script and change the questions and figures. Run `python3 tools/chapters/chNN.py` to rebuild.
+- Section pattern used for the question banks: A MCQ (1 mark), B 1-mark types (odd man out, analogy, true/false, match, name the following, observe the figure), C 2 marks, D 3 marks, E long answers (4 marks).
+- Done so far: SSC Science & Technology Part 2, chapters 1 to 10.
 - The PDF is rendered by LibreOffice with Liberation Serif, which has the same metrics as Times New Roman. The Word file itself uses Times New Roman.
 
 ## Output

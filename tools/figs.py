@@ -23,3 +23,20 @@ def flow(path, boxes, arrows=None, w=7.4, fc="#FFF2CC", fs=11.5, blank_fc="white
                 ax.text(x + bw + gap / 2, 1.55, arrows[i], ha="center", va="bottom", fontsize=fs - 1.5,
                         bbox=dict(boxstyle="round,pad=0.25", fc="white", ec="#444", lw=1) if "____" in arrows[i] else None)
     fig.savefig(path, bbox_inches="tight", pad_inches=0.05); plt.close(fig); return path
+
+
+def hub(path, center, items, w=7.4, h=3.4, fs=10, cfc="#FFF2CC"):
+    """Concept map: a centre box with boxes around it joined by lines. Items containing '____' are drawn as blank boxes."""
+    import math
+    fig, ax = plt.subplots(figsize=(w, h), dpi=200); ax.set_xlim(-5, 5); ax.set_ylim(-2.4, 2.4); ax.axis("off")
+    n = len(items)
+    for i, t in enumerate(items):
+        ang = math.pi / 2 + (i + 0.5) * 2 * math.pi / n if n % 2 == 0 else math.pi / 2 + i * 2 * math.pi / n
+        x, y = 3.4 * math.cos(ang), 1.75 * math.sin(ang)
+        ax.plot([0, x], [0, y], color="#555", lw=1.2, zorder=1)
+        blank = "____" in t
+        ax.add_patch(FancyBboxPatch((x - 1.35, y - 0.42), 2.7, 0.84, boxstyle="round,pad=0.02,rounding_size=0.1", fc="white" if blank else "#E2F0D9", ec="#444", lw=1.2, zorder=2))
+        ax.text(x, y, t, ha="center", va="center", fontsize=fs - 0.5, fontweight="normal" if blank else "bold", zorder=3)
+    ax.add_patch(FancyBboxPatch((-1.55, -0.6), 3.1, 1.2, boxstyle="round,pad=0.02,rounding_size=0.15", fc=cfc, ec="#444", lw=1.5, zorder=2))
+    ax.text(0, 0, center, ha="center", va="center", fontsize=fs + 1, fontweight="bold", zorder=3)
+    fig.savefig(path, bbox_inches="tight", pad_inches=0.05); plt.close(fig); return path

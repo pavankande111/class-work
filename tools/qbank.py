@@ -119,10 +119,10 @@ class Paper:
             if i < len(opts) - 1: op.paragraph_format.keep_with_next = True
 
     def parts(self, items, indent=1.0):
-        for it in items: self.para(it, indent=indent, after=1)
+        for i, it in enumerate(items): self.para(it, indent=indent, after=1, keep=i < len(items) - 1)
 
     def picture(self, path, width_cm):
-        p = self.doc.add_paragraph(); p.alignment = WD_ALIGN_PARAGRAPH.CENTER; p.paragraph_format.space_after = Pt(3)
+        p = self.doc.add_paragraph(); p.alignment = WD_ALIGN_PARAGRAPH.CENTER; p.paragraph_format.space_after = Pt(3); p.paragraph_format.keep_with_next = True
         p.add_run().add_picture(path, width=Cm(width_cm))
 
     def table(self, rows, widths=None, header=True, col_w=7.5):
