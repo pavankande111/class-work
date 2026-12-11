@@ -17,3 +17,20 @@ Std 10 (SSC) Science & Technology Part 2 – board-pattern question banks, one p
 
 These are practice questions written in the board pattern from the textbook. They are not previous year papers and carry no years.
 Rules for making them are in `instructions.md`.
+
+## Science & Technology Part 1 (Std 10) – chapters 1 to 10
+
+| Folder | Chapter |
+|---|---|
+| P1_Ch01_Gravitation | 1. Gravitation |
+| P1_Ch02_Periodic_Classification_of_Elements | 2. Periodic Classification of Elements |
+| P1_Ch03_Chemical_Reactions_and_Equations | 3. Chemical Reactions and Equations |
+| P1_Ch04_Effects_of_Electric_Current | 4. Effects of Electric Current |
+| P1_Ch05_Heat | 5. Heat |
+| P1_Ch06_Refraction_of_Light | 6. Refraction of Light |
+| P1_Ch07_Lenses | 7. Lenses |
+| P1_Ch08_Metallurgy | 8. Metallurgy |
+| P1_Ch09_Carbon_Compounds | 9. Carbon Compounds |
+| P1_Ch10_Space_Missions | 10. Space Missions |
+
+Built with `tools/chapters/chNN_p1.py` (shared helper `tools/chapters/p1.py`). Part 1 papers have numericals in the 2-mark and 3-mark sections.
