@@ -34,3 +34,17 @@ Rules for making them are in `instructions.md`.
 | P1_Ch10_Space_Missions | 10. Space Missions |
 
 Built with `tools/chapters/chNN_p1.py` (shared helper `tools/chapters/p1.py`). Part 1 papers have numericals in the 2-mark and 3-mark sections.
+
+## Mathematics Part 2 – Geometry (Std 10), chapters 1 to 7
+
+| Folder | Chapter |
+|---|---|
+| M2_Ch01_Similarity | 1. Similarity |
+| M2_Ch02_Pythagoras_Theorem | 2. Pythagoras Theorem |
+| M2_Ch03_Circle | 3. Circle |
+| M2_Ch04_Geometric_Constructions | 4. Geometric Constructions |
+| M2_Ch05_Coordinate_Geometry | 5. Co-ordinate Geometry |
+| M2_Ch06_Trigonometry | 6. Trigonometry |
+| M2_Ch07_Mensuration | 7. Mensuration |
+
+Built with `tools/chapters/chNN_m2.py` (shared geometry helpers in `tools/chapters/m2.py`).
