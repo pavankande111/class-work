@@ -61,3 +61,26 @@ Built with `tools/chapters/chNN_m2.py` (shared geometry helpers in `tools/chapte
 | A1_Ch06_Statistics | 6. Statistics |
 
 Built with `tools/chapters/chNN_a1.py` (helpers in `tools/chapters/a1.py`, which reuses `m2.py`).
+
+## Chemistry (Std 11), chapters 1 to 16
+
+Board-pattern practice questions (no years, no answers). Folders `C11_ChNN_*`, built by `tools/chapters/chNN_c11.py`.
+
+| Ch | Chapter |
+|---|---|
+| 1 | Some Basic Concepts of Chemistry |
+| 2 | Introduction to Analytical Chemistry |
+| 3 | Some Analytical Techniques |
+| 4 | Structure of Atom |
+| 5 | Chemical Bonding |
+| 6 | Redox Reactions |
+| 7 | Modern Periodic Table |
+| 8 | Elements of Group 1 and 2 |
+| 9 | Elements of Group 13, 14 and 15 |
+| 10 | States of Matter |
+| 11 | Adsorption and Colloids |
+| 12 | Chemical Equilibrium |
+| 13 | Nuclear Chemistry and Radioactivity |
+| 14 | Basic Principles of Organic Chemistry |
+| 15 | Hydrocarbons |
+| 16 | Chemistry in Everyday Life |
