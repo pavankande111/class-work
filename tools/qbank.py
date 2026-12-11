@@ -131,6 +131,8 @@ class Paper:
             for j, tx in enumerate(row):
                 cell = t.rows[i].cells[j]; cell.width = Cm((widths or [col_w] * len(row))[j])
                 pp = cell.paragraphs[0]; pp.paragraph_format.space_after = Pt(1); self.rich(pp, tx, bold=header and i == 0)
+                if i < len(rows) - 1: pp.paragraph_format.keep_with_next = True
+            trPr = t.rows[i]._tr.get_or_add_trPr(); trPr.append(parse_xml(f'<w:cantSplit xmlns:w="{W}"/>'))
         self.para("", after=2)
 
     def save(self, docx_path, title=""):

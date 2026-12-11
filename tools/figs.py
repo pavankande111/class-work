@@ -6,11 +6,11 @@ from matplotlib.patches import FancyBboxPatch, Rectangle, FancyArrowPatch
 plt.rcParams["font.family"] = ["Liberation Serif", "DejaVu Serif"]
 
 
-def flow(path, boxes, arrows=None, w=7.4, fc="#FFF2CC", fs=11.5, blank_fc="white"):
+def flow(path, boxes, arrows=None, w=7.4, fc="#FFF2CC", fs=11.5, blank_fc="white", bw=1.9, gap=1.5):
     """Horizontal flow chart. boxes: list of str (use '' for a blank box).
     arrows: labels above arrows (len(boxes)-1), '' for none, '(a) ______' for blanks."""
     n = len(boxes); arrows = arrows or [""] * (n - 1)
-    bw, gap = 1.9, 1.5; total = n * bw + (n - 1) * gap
+    total = n * bw + (n - 1) * gap
     fig, ax = plt.subplots(figsize=(w, 1.9), dpi=200); ax.set_xlim(0, total); ax.set_ylim(0, 2.8); ax.axis("off")
     for i, b in enumerate(boxes):
         x = i * (bw + gap)
