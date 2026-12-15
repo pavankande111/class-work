@@ -22,4 +22,5 @@ Algebra/Geometry = 1003000608/609 (check which), Chemistry XI = 1103030414, Chem
 | S2 | 4 Environmental Management | done v2 (11 pp, 8 figs) |
 | S2 | 5 Towards Green Energy | done v2 (17 pp, 13 figs, exercise Q1–Q15 answered) |
 | S2 | 6 Animal Classification | done v2 (19 pp, 22 figs, all 10 phyla + 6 classes, exercise Q1–Q11) |
-| S2 | 7 Introduction to Microbiology | next |
+| S2 | 7 Introduction to Microbiology | done v2 (13 pp, 11 figs, exercise Q1–Q8) |
+| S2 | 8 Cell Biology and Biotechnology | next |
