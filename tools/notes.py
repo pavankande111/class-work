@@ -9,6 +9,7 @@ from qbank import Paper, W, BLUE, ORANGE
 BOX = {  # kind: (title colour hex, fill hex)
     "key": ("446AB3", "EAF1FB"), "board": ("2E7D32", "EAF6EA"), "exam": ("C0392B", "FDECEA"),
     "remember": ("E36C0A", "FFF4E5"), "def": ("5B3A8E", "F1ECF8"),
+    "ex": ("1F6F78", "E8F6F7"), "act": ("7F6000", "FFF9E0"), "deriv": ("2F5597", "F4F7FC"),
 }
 
 
@@ -99,3 +100,47 @@ class Notes(Paper):
 
     def answer_key(self):
         self.para("Answer key: " + "   ".join(f"{i + 1}–({a})" for i, a in enumerate(self._key)), bold=True, before=4)
+
+    # ---------- equations, examples, coverage ----------
+    def eqn(self, tex, fs=13, scale=1.0):
+        """Display equation rendered from matplotlib mathtext, e.g. r'$F = G\\frac{m_1 m_2}{r^2}$'."""
+        import matplotlib; matplotlib.use("Agg")
+        import matplotlib.pyplot as plt, tempfile, os
+        plt.rcParams["mathtext.fontset"] = "stix"
+        f = plt.figure(figsize=(0.01, 0.01)); f.text(0, 0, tex, fontsize=fs)
+        path = os.path.join(tempfile.mkdtemp(), "eq.png")
+        f.savefig(path, dpi=300, bbox_inches="tight", pad_inches=0.03, transparent=True); plt.close(f)
+        from PIL import Image
+        w = Image.open(path).size[0] / 300 * 2.54 * scale
+        p = self.doc.add_paragraph(); p.alignment = WD_ALIGN_PARAGRAPH.CENTER
+        p.paragraph_format.space_after = Pt(2); p.paragraph_format.space_before = Pt(1)
+        p.add_run().add_picture(path, width=Cm(min(w, 16.5)))
+        return p
+
+    def example(self, q, steps, ans=None):
+        """Solved example box: question, solution lines, boxed answer."""
+        self.box("ex", "Solved example", ["<b>Q.</b> " + q] + steps + ([f"<b>Answer: {ans}</b>"] if ans else []))
+
+    def activity(self, title, lines):
+        self.box("act", "Activity: " + title, lines)
+
+    def derivation(self, title, steps):
+        """steps: list of str (rich text) or ('eq', tex) tuples."""
+        self.h2(title)
+        for i, st in enumerate(steps):
+            if isinstance(st, tuple): self.eqn(st[1])
+            else: self.para(st, indent=0.5, after=1, keep=i < len(steps) - 1)
+
+    def text(self):
+        out = [p.text for p in self.doc.paragraphs]
+        for t in self.doc.tables:
+            for row in t.rows:
+                for c in row.cells: out.append(c.text)
+        return "\n".join(out)
+
+    def coverage(self, keywords):
+        """Assert every keyword (case-insensitive) from the textbook chapter appears in the notes."""
+        txt = self.text().lower()
+        missing = [k for k in keywords if k.lower() not in txt]
+        assert not missing, f"coverage: missing {missing}"
+        print(f"coverage OK: {len(keywords)} textbook terms present")

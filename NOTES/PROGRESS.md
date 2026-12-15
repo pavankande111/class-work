@@ -1,0 +1,12 @@
+# Chapter notes – progress
+
+Order requested by the user: Std 10 (all books given) → Chemistry XI → Chemistry XII → Std 9 Science.
+Books (ebooks.ebalbharati.in/pdfs/<id>.pdf): Std 10 Science 1 = 1003000265, Science 2 = 1003000270,
+Algebra/Geometry = 1003000608/609 (check which), Chemistry XI = 1103030414, Chemistry XII = 1203030414, Std 9 Science = 903020456.
+
+| Book | Chapter | Status |
+|---|---|---|
+| S1 Std 10 Science 1 | 1 Gravitation | done v2 (13 pp, 11 figs) |
+| S1 | 2 Periodic Classification of Elements | next |
+| S1 | 8 Metallurgy | v1 done (re-check coverage when reached) |
+| S2 Std 10 Science 2 | 1 Heredity and Evolution | v1 done (re-check coverage when reached) |
