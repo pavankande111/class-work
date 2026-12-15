@@ -225,6 +225,47 @@ N.table([["Alloy", "Composition", "Property / use"], ["Bronze", "90% Cu + 10% Sn
 N.shade_header()
 N.para("<i>*The textbook prints “8% carbon”; stainless steel actually contains about 8% nickel (carbon is less than 1%). Write as your teacher advises.</i>", after=4)
 
+# ---------------- exercise ----------------
+N.h1("Textbook Exercise – Answer Points")
+sym = "▪"
+N.h2("Q1 – Q4")
+N.bullets(["<b>Q1.</b> (a) Sodium amalgam  (b) Al<sub>2</sub>O<sub>3</sub>·2H<sub>2</sub>O (bauxite)  (c) Amphoteric oxide, e.g. Al<sub>2</sub>O<sub>3</sub>, ZnO  (d) Ball mill  (e) Graphite  (f) Aqua regia (conc. HCl : conc. HNO<sub>3</sub> = 3 : 1).",
+           "<b>Q2.</b> Potassium bromide – soluble in water (ionic);  Gold – high ductility;  Sulphur – combustible;  Neon – no chemical reaction (noble gas, stable octet).",
+           "<b>Q3.</b> Bauxite – aluminium;  Cassiterite – tin;  Cinnabar – mercury.",
+           "<b>Q4.</b> <b>Metallurgy:</b> the processes of extraction of a metal from its ore and its refining.  <b>Minerals:</b> compounds of metals occurring naturally along with soil and rocks.  <b>Ores:</b> minerals from which a metal can be extracted <b>profitably and conveniently</b> (all ores are minerals, not all minerals are ores).  <b>Gangue:</b> impurities such as soil, sand and rocky material present in the ore."], sym=sym)
+N.h2("Q5. Scientific reasons")
+N.bullets(["(a) A green layer of <b>basic copper carbonate</b> forms on copper in moist air (patination). Lemon/tamarind contain <b>acids</b> (citric, tartaric) which react with this basic layer and dissolve it, so the vessel becomes shiny.",
+           "(b) In ionic compounds oppositely charged ions are held by <b>strong electrostatic forces of attraction</b> in a crystal; a large amount of energy is needed to overcome them, so melting points are high.",
+           "(c) Sodium is highly reactive: it catches fire on exposure to air and reacts vigorously with water. Kerosene does not react with sodium and keeps away air and moisture.",
+           "(d) In froth floatation the <b>sulphide ore particles are wetted by pine oil</b> and rise with the froth, while gangue particles are wetted by water and settle down – so pine oil separates the ore from gangue.",
+           "(e) Oxygen liberated at the graphite anodes reacts with carbon at high temperature: " + eq(["C", "O2"], ["CO2"]) + " – the anodes get oxidised and burn away, so they must be replaced."], sym=sym)
+N.h2("Q6 – Q8")
+N.bullets(["<b>Q6.</b> Copper is more reactive than silver and displaces it from silver nitrate; the deposited silver gives a glitter: " + eq(["Cu", "2AgNO3"], ["Cu(NO3)2", "2Ag"]) + ". The solution slowly turns bluish.",
+           "<b>Q7.</b> A (2,8,1) is sodium and B (2,8,2) is magnesium. <b>A is more reactive</b> – it has to lose only one electron, and that outer electron is held less strongly. " + eq(["2Na", "2HCl"], ["2NaCl", "H2"]) + ";  " + eq(["Mg", "2HCl"], ["MgCl2", "H2"]),
+           "<b>Q8.</b> Labelled diagrams – magnetic separation, froth floatation, electrolytic reduction of alumina, hydraulic separation: see Figures in Sections 7 and 8."], sym=sym)
+N.h2("Q9. Chemical equations")
+N.bullets(["(a) " + eq(["4Al", "3O2"], ["2Al2O3"]) + " (protective oxide layer)",
+           "(b) " + eq(["Fe", "CuSO4"], ["FeSO4", "Cu"]) + " (blue → pale green)",
+           "(c) " + eq(["Fe2O3", "2Al"], ["2Fe", "Al2O3"]) + " + heat (thermit)",
+           "(d) " + eq(["2Al2O3"], ["4Al", "3O2"], cond="electrolysis") + ";  cathode: " + eq(["Al^3+", "3e^-"], ["Al"]) + ";  anode: " + eq(["2O^2-"], ["O2", "4e^-"]),
+           "(e) " + eq(["ZnO", "2HCl"], ["ZnCl2", "H2O"])], sym=sym)
+N.h2("Q10. During the extraction of aluminium …")
+N.bullets(["(a) Bauxite (Al<sub>2</sub>O<sub>3</sub>·nH<sub>2</sub>O) contains <b>30% to 70% Al<sub>2</sub>O<sub>3</sub></b>; the gangue is <b>SiO<sub>2</sub>, Fe<sub>2</sub>O<sub>3</sub> and TiO<sub>2</sub></b> (with soil and sand).",
+           "(b) <b>Leaching:</b> the ore is treated with a suitable solution in which the mineral dissolves but the gangue does not. Bauxite is leached with NaOH (Bayer’s) or Na<sub>2</sub>CO<sub>3</sub> (Hall’s); insoluble Fe<sub>2</sub>O<sub>3</sub> is filtered off.",
+           "(c) Hall’s process: " + eq(["Al2O3·2H2O", "Na2CO3"], ["2NaAlO2", "CO2", "2H2O"]) + ";  " + eq(["2NaAlO2", "3H2O", "CO2"], ["2Al(OH)3", "Na2CO3"]) + ";  " + eq(["2Al(OH)3"], ["Al2O3", "3H2O"], cond=D),
+           "(d) Bayer’s process (heating with conc. caustic soda): " + eq(["Al2O3·2H2O", "2NaOH"], ["2NaAlO2", "3H2O"]) + ", then " + eq(["NaAlO2", "2H2O"], ["NaOH", "Al(OH)3"]) + " and calcination at 1000 °C."], sym=sym)
+N.h2("Q11 and Project")
+N.bullets(["<b>Reactive:</b> Na, Li, Ca, Mg  •  <b>Moderately reactive:</b> Zn, Fe  •  <b>Less reactive:</b> Cu.",
+           "<b>Project – giving glitter to metal articles:</b> wash with soap water; clean copper/brass with lemon or tamarind (acid dissolves the green layer); clean silver with a paste of baking soda (or dip in hot water with aluminium foil and salt, which reduces Ag<sub>2</sub>S back to silver); rinse, dry and polish with a soft cloth."], sym=sym)
+N.box("exam", "Use your brain power – answers", ["<b>Cl<sub>2</sub> + 2HBr → 2HCl + Br<sub>2</sub>:</b> HBr loses hydrogen (Br<sup>–</sup> loses an electron) to give Br<sub>2</sub>, so yes, it is <b>oxidation</b>; the oxidant is <b>chlorine</b>.",
+      "<b>Electrolysis of molten MgCl<sub>2</sub> / CaCl<sub>2</sub>:</b> cathode Mg<sup>2+</sup> + 2e<sup>–</sup> → Mg (Ca<sup>2+</sup> + 2e<sup>–</sup> → Ca);  anode 2Cl<sup>–</sup> → Cl<sub>2</sub> + 2e<sup>–</sup>.",
+      "<b>Coin alloys</b> must be hard, durable, corrosion-resistant, with a fixed composition and lustre, and difficult to counterfeit."])
+N.box("exam", "CET / NEET / JEE corner", ["Concentration methods depend on properties: gravity (density – hydraulic, Wilfley), magnetic (magnetite, wolframite), froth floatation (sulphide ores), leaching (chemical – bauxite).",
+      "Roasting (sulphide ores, excess air) vs calcination (carbonate/hydrated ores, limited air) – both convert ore into oxide.",
+      "Cryolite (Na<sub>3</sub>AlF<sub>6</sub>) and fluorspar (CaF<sub>2</sub>) lower the melting point of alumina from about 2000 °C to about 1000 °C and increase conductivity.",
+      "Self-reduction: Cu<sub>2</sub>S + 2Cu<sub>2</sub>O → 6Cu + SO<sub>2</sub>.  Thermit process – Al as reducing agent (Goldschmidt).",
+      "Galvanised iron is protected even if scratched (sacrificial protection by Zn); tin plating protects only while unbroken."])
+
 # ---------------- revision ----------------
 N.h1("Quick Revision – One-line Answers")
 N.table([["Question", "Answer"], ["Alloy of sodium with mercury", "Sodium amalgam"], ["Formula of the common ore of aluminium", "Al<sub>2</sub>O<sub>3</sub>·2H<sub>2</sub>O (bauxite)"],
@@ -249,7 +290,17 @@ N.mcqs([("Which metal is a liquid at room temperature?", ["Sodium", "Mercury", "
         ("Which oxide is amphoteric?", ["Na<sub>2</sub>O", "CO<sub>2</sub>", "Al<sub>2</sub>O<sub>3</sub>", "MgO"], "c"),
         ("In galvanizing, iron is coated with", ["tin", "zinc", "chromium", "nickel"], "b"),
         ("Which metal does NOT liberate H<sub>2</sub> from dilute HCl?", ["Mg", "Zn", "Fe", "Cu"], "d"),
-        ("The thermit reaction uses", ["Fe<sub>2</sub>O<sub>3</sub> + Al", "ZnO + C", "Cu<sub>2</sub>S + O<sub>2</sub>", "MnO<sub>2</sub> + C"], "a")])
+        ("The thermit reaction uses", ["Fe<sub>2</sub>O<sub>3</sub> + Al", "ZnO + C", "Cu<sub>2</sub>S + O<sub>2</sub>", "MnO<sub>2</sub> + C"], "a"),
+        ("The ore of mercury is", ["bauxite", "cassiterite", "cinnabar", "haematite"], "c"),
+        ("Green layer on copper vessels is", ["CuO", "basic copper carbonate", "CuSO<sub>4</sub>", "Cu<sub>2</sub>S"], "b"),
+        ("Bronze is an alloy of", ["Cu and Zn", "Cu and Sn", "Fe and Cr", "Pb and Sn"], "b"),
+        ("The nonmetal which is liquid at room temperature is", ["iodine", "bromine", "chlorine", "sulphur"], "b")])
 N.answer_key()
+N.coverage(["mercury", "gallium", "bromine", "iodine", "diamond", "graphite", "malleable", "ductile", "sonorous", "lustre", "kerosene", "calcium floats",
+            "aqua regia", "reactivity series", "displacement", "ionic compounds", "electrostatic", "cation", "anion", "amphoteric", "metallurgy", "minerals",
+            "ores", "gangue", "Wilfley", "hydraulic", "magnetic separation", "froth floatation", "pine oil", "leaching", "Bayer", "Hall", "calcination", "roasting",
+            "cryolite", "fluorspar", "graphite", "thermit", "cinnabar", "bauxite", "cassiterite", "electrolytic refining", "corrosion", "rust", "patination",
+            "galvanizing", "tinning", "anodization", "electroplating", "alloy", "amalgam", "bronze", "stainless steel", "brass", "solder", "ball mill",
+            "lemon", "tamarind", "railway"])
 out = os.path.join(ROOT, "NOTES", "S1_Ch08_Metallurgy", "S1_Ch08_Metallurgy_Notes.docx")
 print(N.save(out, "Metallurgy – Notes"))
