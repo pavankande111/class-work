@@ -28,4 +28,5 @@ Algebra/Geometry = 1003000608/609 (check which), Chemistry XI = 1103030414, Chem
 | S2 | 10 Disaster Management | done v2 (14 pp, 8 figs, exercise Q1–Q11) |
 | A1 | 1 Linear Equations in Two Variables | done (12 pp, 7 graph figs, all practice + problem set answers verified) |
 | C11 | 1 Some Basic Concepts of Chemistry | done (11 pp) |
-| C11 | 2 Introduction to Analytical Chemistry | next (maths deferred until XI+XII chemistry done) |
+| C11 | 2 Introduction to Analytical Chemistry | done (10 pp) |
+| C11 | 3 Some Analytical Techniques | next |
