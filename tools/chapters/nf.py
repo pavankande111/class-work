@@ -27,6 +27,7 @@ def arr(ax, p, q, c=INK, lw=1.6, ls="-", rad=0.0, ms=15, style="-|>"):
 def _atoms(f):
     """Atom counts + charge of one species such as 'Al2O3·2H2O', 'Cu(NO3)2', 'Al^3+', 'e^-'."""
     f, charge = (f.split("^") + [""])[:2]
+    charge = re.sub(r"\((aq|s|l|g)\)$", "", charge)
     q = 0
     if charge:
         m = re.fullmatch(r"(\d*)([+-])", charge); q = int(m.group(1) or 1) * (1 if m.group(2) == "+" else -1)
@@ -67,9 +68,11 @@ def check(lhs, rhs):
 def rich(sp):
     """'2Al2O3·2H2O' -> '2Al<sub>2</sub>O<sub>3</sub>·2H<sub>2</sub>O'; 'Al^3+' -> 'Al<sup>3+</sup>'."""
     sp, ch = (sp.split("^") + [""])[:2]
+    st = re.search(r"\((aq|s|l|g)\)$", ch); state = st.group(0) if st else ""
+    ch = ch[:len(ch) - len(state)]
     m = re.match(r"^(\d*)(.*)$", sp); coef, body = m.group(1), m.group(2)
     body = re.sub(r"(?<=[A-Za-z\)])(\d+)", r"<sub>\1</sub>", body)
-    return coef + body + (f"<sup>{ch}</sup>" if ch else "")
+    return coef + body + (f"<sup>{ch}</sup>" if ch else "") + state
 
 
 def eq(lhs, rhs, cond="", note=""):
