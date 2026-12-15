@@ -7,6 +7,7 @@ Algebra/Geometry = 1003000608/609 (check which), Chemistry XI = 1103030414, Chem
 | Book | Chapter | Status |
 |---|---|---|
 | S1 Std 10 Science 1 | 1 Gravitation | done v2 (13 pp, 11 figs) |
-| S1 | 2 Periodic Classification of Elements | next |
+| S1 | 2 Periodic Classification of Elements | done v2 (12 pp, 6 figs, 54-term coverage) |
+| S1 | 3 Chemical Reactions and Equations | next |
 | S1 | 8 Metallurgy | v1 done (re-check coverage when reached) |
 | S2 Std 10 Science 2 | 1 Heredity and Evolution | v1 done (re-check coverage when reached) |
