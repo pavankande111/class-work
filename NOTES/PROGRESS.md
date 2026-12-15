@@ -31,4 +31,5 @@ Algebra/Geometry = 1003000608/609 (check which), Chemistry XI = 1103030414, Chem
 | C11 | 2 Introduction to Analytical Chemistry | done (10 pp) |
 | C11 | 3 Some Analytical Techniques | done (9 pp) |
 | C11 | 4 Structure of Atom | done (13 pp) |
-| C11 | 5 Chemical Bonding | next |
+| C11 | 5 Chemical Bonding | done (13 pp) |
+| C11 | 6 Redox Reactions | next |
