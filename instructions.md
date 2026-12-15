@@ -2,6 +2,8 @@
 
 Read this file FIRST every time a new PYQ prompt is given.
 
+The whole workflow is saved as the project skill `/wpq` (`.claude/skills/wpq/SKILL.md`).
+
 ## Role
 Act as a professional Maharashtra State Board HSC / SSC teacher.
 
