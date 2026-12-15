@@ -12,6 +12,6 @@ Algebra/Geometry = 1003000608/609 (check which), Chemistry XI = 1103030414, Chem
 | S1 | 4 Effects of Electric Current | done v2 (12 pp, 11 figs, 57-term coverage) |
 | S1 | 5 Heat | done v2 (10 pp, 9 figs, 56-term coverage) |
 | S1 | 6 Refraction of Light | done v2 (11 pp, 9 figs) |
-| S1 | 7 Lenses | next |
-| S1 | 8 Metallurgy | v1 done (re-check coverage when reached) |
+| S1 | 7 Lenses | done v2 (14 pp, 14 figs) |
+| S1 | 8 Metallurgy | next (upgrade v1 → v2) |
 | S2 Std 10 Science 2 | 1 Heredity and Evolution | v1 done (re-check coverage when reached) |
