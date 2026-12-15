@@ -15,5 +15,6 @@ Algebra/Geometry = 1003000608/609 (check which), Chemistry XI = 1103030414, Chem
 | S1 | 7 Lenses | done v2 (14 pp, 14 figs) |
 | S1 | 8 Metallurgy | done v2 (14 pp, 11 figs, exercise + coverage added) |
 | S1 | 9 Carbon Compounds | done v2 (14 pp, 10 figs) |
-| S1 | 10 Space Missions | next |
+| S1 | 10 Space Missions | done v2 (9 pp, 5 figs) |
+| S2 | 1 Heredity and Evolution | next (upgrade v1 → v2), then S2 Ch2–10 |
 | S2 Std 10 Science 2 | 1 Heredity and Evolution | v1 done (re-check coverage when reached) |
