@@ -29,7 +29,8 @@ def make_watermark(logo=LOGO, out=None, opacity=0.20):
 
 
 class Paper:
-    def __init__(self, subject, chapter, class_label="10", logo=LOGO):
+    def __init__(self, subject, chapter, class_label="10", logo=LOGO, kind="TEST", tag="WPQ"):
+        self.kind, self.tag = kind, tag
         self.doc = Document(); self.n = 0
         d = self.doc
         st = d.styles["Normal"]; st.font.name = FONT; st.font.size = Pt(SIZE)
@@ -77,7 +78,7 @@ class Paper:
         p = self.para(align=WD_ALIGN_PARAGRAPH.CENTER, after=0)
         self._run(p.add_run("GURUKUL CLASSES"), bold=True, size=19, color=BLUE)
         p = self.para(align=WD_ALIGN_PARAGRAPH.CENTER, after=2)
-        self._run(p.add_run("TEST"), bold=True, size=13, color=ORANGE)
+        self._run(p.add_run(self.kind), bold=True, size=13, color=ORANGE)
         t = self.doc.add_table(rows=1, cols=3); t.alignment = WD_TABLE_ALIGNMENT.CENTER; t.autofit = False
         for i, w in enumerate((4.0, 6.2, 6.8)): t.columns[i].width = Cm(w); t.rows[0].cells[i].width = Cm(w)
         c = t.rows[0].cells
@@ -86,7 +87,7 @@ class Paper:
         p = c[0].paragraphs[0]
         self._run(p.add_run(f"CLASS:-{class_label}"), bold=True, size=11); self._run(p.add_run("TH"), bold=True, sup=True, size=11)
         self._run(c[1].paragraphs[0].add_run(subject), bold=True, size=11)
-        self._run(c[2].paragraphs[0].add_run(f"WPQ-{chapter}"), bold=True, size=11)
+        self._run(c[2].paragraphs[0].add_run(f"{self.tag}-{chapter}"), bold=True, size=11)
         p = self.para(after=4)
         p._p.get_or_add_pPr().append(parse_xml(f'<w:pBdr xmlns:w="{W}"><w:bottom w:val="single" w:sz="8" w:space="2" w:color="E36C0A"/></w:pBdr>'))
 
