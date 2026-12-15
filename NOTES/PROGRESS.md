@@ -21,4 +21,5 @@ Algebra/Geometry = 1003000608/609 (check which), Chemistry XI = 1103030414, Chem
 | S2 | 3 Life Processes in Living Organisms Part 2 | done v2 (15 pp, 16 figs) |
 | S2 | 4 Environmental Management | done v2 (11 pp, 8 figs) |
 | S2 | 5 Towards Green Energy | done v2 (17 pp, 13 figs, exercise Q1–Q15 answered) |
-| S2 | 6 Animal Classification | next |
+| S2 | 6 Animal Classification | done v2 (19 pp, 22 figs, all 10 phyla + 6 classes, exercise Q1–Q11) |
+| S2 | 7 Introduction to Microbiology | next |
