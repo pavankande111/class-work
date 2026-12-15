@@ -56,15 +56,15 @@ class Paper:
         if size: r.font.size = Pt(size)
         if color is not None: r.font.color.rgb = color
 
-    def rich(self, p, text, bold=False, size=None):
-        for part in TOK.split(text):
+    def rich(self, p, text, bold=False, size=None, color=None):
+        """Inline markup <b> <i> <sub> <sup>; tags may be nested."""
+        on = {"b": 0, "i": 0, "sub": 0, "sup": 0}
+        for part in re.split(r"(</?(?:b|i|sub|sup)>)", text):
             if not part: continue
-            m = re.match(r"<(b|i|sub|sup)>(.*)</\1>", part, re.S)
-            if m:
-                t, inner = m.groups(); r = p.add_run(inner)
-                self._run(r, bold=bold or t == "b", italic=t == "i", sub=t == "sub", sup=t == "sup", size=size)
-            else:
-                r = p.add_run(part); self._run(r, bold=bold, size=size)
+            m = re.fullmatch(r"<(/?)(b|i|sub|sup)>", part)
+            if m: on[m.group(2)] += -1 if m.group(1) else 1; continue
+            r = p.add_run(part)
+            self._run(r, bold=bold or on["b"] > 0, italic=on["i"] > 0, sub=on["sub"] > 0, sup=on["sup"] > 0, size=size, color=color)
 
     def para(self, text="", bold=False, align=None, indent=0, after=2, before=0, keep=False, size=None):
         p = self.doc.add_paragraph(); self.rich(p, text, bold=bold, size=size)

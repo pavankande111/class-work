@@ -1,3 +1,4 @@
+import re
 """Gurukul Classes chapter-notes builder: same branding as qbank.Paper (header, watermark, border, TNR)."""
 from docx.shared import Pt, Cm, RGBColor
 from docx.enum.text import WD_ALIGN_PARAGRAPH
@@ -32,7 +33,7 @@ class Notes(Paper):
         self.para("", after=0, keep=True, size=3)
 
     def h2(self, text):
-        p = self.para("", before=4, after=1, keep=True); self._run(p.add_run("▸ " + text), bold=True, size=12, color=ORANGE)
+        p = self.para("", before=4, after=1, keep=True); self.rich(p, "▸ " + text, bold=True, size=12, color=ORANGE)
 
     def bullets(self, items, indent=0.5, sym="•"):
         for i, it in enumerate(items):
@@ -89,7 +90,7 @@ class Notes(Paper):
             self.Q(q, keep=True); self._key.append(ans)
             p = self.doc.add_paragraph(); p.paragraph_format.left_indent = Cm(0.6); p.paragraph_format.space_after = Pt(2)
             lab = [f"({'abcd'[i]}) {o}" for i, o in enumerate(opts)]
-            if max(len(o) for o in opts) <= 17:
+            if max(len(re.sub(r"<[^>]+>", "", o)) for o in opts) <= 17:
                 for k in (4.8, 9.0, 13.2): p.paragraph_format.tab_stops.add_tab_stop(Cm(k))
                 self.rich(p, "\t".join(lab))
             else:  # long options: 2 per line
