@@ -25,4 +25,5 @@ Algebra/Geometry = 1003000608/609 (check which), Chemistry XI = 1103030414, Chem
 | S2 | 7 Introduction to Microbiology | done v2 (13 pp, 11 figs, exercise Q1–Q8) |
 | S2 | 8 Cell Biology and Biotechnology | done v2 (13 pp, 12 figs, exercise Q1–Q9) |
 | S2 | 9 Social Health | done v2 (11 pp, 7 figs, exercise Q1–Q7) |
-| S2 | 10 Disaster Management | next |
+| S2 | 10 Disaster Management | done v2 (14 pp, 8 figs, exercise Q1–Q11) |
+| M | Std 10 Maths | next |
