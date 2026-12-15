@@ -33,4 +33,5 @@ Algebra/Geometry = 1003000608/609 (check which), Chemistry XI = 1103030414, Chem
 | C11 | 4 Structure of Atom | done (13 pp) |
 | C11 | 5 Chemical Bonding | done (13 pp) |
 | C11 | 6 Redox Reactions | done (10 pp) |
-| C11 | 7 Modern Periodic Table | next |
+| C11 | 7 Modern Periodic Table | done (11 pp) |
+| C11 | 8 Elements of Group 1 and 2 | next |
