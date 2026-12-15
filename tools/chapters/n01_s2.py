@@ -24,7 +24,7 @@ N.box("def", "Definitions", ["<b>Heredity:</b> transfer of biological (physical 
       "<b>Variation:</b> differences among individuals of the same species; raw material for evolution."])
 N.h2("History of genetics (important scientists)")
 N.table([["Year", "Scientist(s)", "Contribution"],
-         ["1866", "Gregor Johann Mendel", "Pioneer (father) of modern genetics; laws of inheritance using pea plant"],
+         ["—", "Gregor Johann Mendel", "Pioneer (father) of modern genetics; laws of inheritance using pea plant"],
          ["1901", "Hugo de Vries", "Mutation theory – explained sudden changes"],
          ["1902", "Walter Sutton", "Observed paired chromosomes in grasshopper cells; genes are carried on chromosomes"],
          ["1944", "Oswald Avery, Maclyn McCarty, Colin MacLeod", "Proved DNA is the genetic material in all organisms (except some viruses)"],
@@ -35,7 +35,7 @@ N.h2("Uses of the science of heredity")
 N.bullets(["Diagnosis, treatment and prevention of hereditary disorders.", "Production of hybrid varieties of plants and animals.",
            "Industrial processes in which microbes are used.", "Recombinant DNA technology / genetic engineering."])
 N.box("exam", "NEET / CET corner", ["Some viruses (e.g. TMV, HIV, influenza) have <b>RNA</b> as the genetic material.",
-      "Mendel’s work was rediscovered in 1900 by de Vries, Correns and von Tschermak.",
+      "Mendel’s work was rediscovered later by de Vries, Correns and von Tschermak.",
       "Hugo de Vries proposed mutation theory from work on evening primrose (<i>Oenothera lamarckiana</i>)."])
 
 # ---------------- 2 ----------------
@@ -134,7 +134,7 @@ N.bullets(["Early embryos of fish, salamander, tortoise, chicken, pig, cow, rabb
 
 # ---------------- 6 ----------------
 N.h1("6. Darwin’s Theory of Natural Selection")
-N.para("Charles Robert Darwin (1809–1882) proposed the theory of <b>natural selection</b> in his book <i>“On the Origin of Species”</i> (1859).", after=3, keep=True)
+N.para("Charles Robert Darwin (1809–1882) proposed the theory of <b>natural selection</b> in his book <i>“On the Origin of Species”</i> (textbook: ‘Origin of Species’).", after=3, keep=True)
 N.figure(fig["darwin"], 14.0, "Steps of Darwin’s theory of natural selection")
 N.numbered(["<b>Over-production:</b> all organisms reproduce in large numbers.",
             "<b>Struggle for existence:</b> food and space are limited, so organisms compete.",
@@ -146,7 +146,7 @@ N.box("board", "Objections to Darwin’s theory", ["Natural selection is not the
 
 # ---------------- 7 ----------------
 N.h1("7. Lamarckism")
-N.para("Jean-Baptiste Lamarck (1744–1829) proposed the theory of <b>inheritance of acquired characters</b> (book <i>Philosophie Zoologique</i>, 1809).", after=3, keep=True)
+N.para("Jean-Baptiste Lamarck (1744–1829) proposed the theory of <b>inheritance of acquired characters</b> (book <i>Philosophie Zoologique</i>).", after=3, keep=True)
 N.figure(fig["lamarck"], 14.0, "Lamarck’s idea of use and disuse of organs")
 N.bullets(["<b>Use and disuse of organs:</b> organs used more develop; organs not used degenerate.",
            "<b>Inheritance of acquired characters:</b> such changes were said to pass to the next generation."])
@@ -188,6 +188,64 @@ N.bullets(["Last dinosaurs disappeared about <b>7 crore</b> years ago; monkey-li
 N.box("exam", "NEET corner – brain capacity (NCERT XII)", ["<i>Homo habilis</i> 650–800 cc  •  <i>Homo erectus</i> ≈ 900 cc  •  Neanderthal ≈ 1400 cc.",
       "<i>Homo habilis</i> = first human-like being; probably did not eat meat. <i>Homo erectus</i> probably ate meat."])
 
+# ---------------- can you tell ----------------
+N.h1("10. ‘Can you tell?’ / ‘Use your brain power’ – Answers")
+N.box("ex", "Can you tell? (Transcription section)", [
+    "<b>Structure of DNA:</b> double helix (Watson and Crick model); two polynucleotide strands joined by hydrogen bonds between complementary bases A = T (2 H-bonds) and G ≡ C (3 H-bonds). Each nucleotide = deoxyribose sugar + phosphate + nitrogenous base.",
+    "<b>Types of RNA:</b> mRNA (messenger – carries the code from DNA to ribosome), tRNA (transfer – brings amino acids; has the anticodon; clover-leaf shape), rRNA (ribosomal – part of ribosome). RNA is single-stranded, has ribose sugar and uracil instead of thymine.",
+    "<b>Genetic disorders:</b> diseases caused by abnormalities (mutations) in genes or chromosomes and passed on to the next generation, e.g. sickle cell anaemia, haemophilia, colour blindness, thalassaemia, Down syndrome, Turner syndrome."])
+N.box("ex", "Can you tell? (Vestigial organs section)", [
+    "Organs of the body: brain, heart, lungs, stomach, intestine, kidneys, liver, eyes, ears, skin, etc.",
+    "Not every organ is useful – some, like the appendix, coccyx, ear muscles, wisdom teeth and body hair in humans, are <b>vestigial</b> (non-functional) but are functional in other animals. This supports evolution."])
+
+# ---------------- exercise ----------------
+N.h1("Textbook Exercise – Answer Points")
+N.h2("Q1. Complete the chart: Evidences of evolution")
+N.table([["Evidence", "Example / key point"], ["Morphological evidence", "Similar external features – mouth, eyes, ears, hair in mammals"],
+         ["Anatomical evidence", "Homologous bone plan: human hand, ox foreleg, bat patagium, whale flipper"],
+         ["Vestigial organs", "Appendix, coccyx, ear muscles, wisdom teeth, body hair"],
+         ["Palaeontological evidence", "Fossils; age found by carbon dating (C-14)"],
+         ["Connecting links", "Peripatus, duck-billed platypus, lungfish"],
+         ["Embryological evidence", "Early embryos of fish to man look alike"]], widths=[6.0, 11.0])
+N.shade_header()
+N.h2("Q2. Give reasons / justify")
+N.bullets([
+    "<b>(a) Human evolution began approximately 7 crore years ago.</b> The last dinosaurs disappeared about 7 crore years ago; after that, lemur-like animals gave rise to monkey-like animals, from which apes and finally humans evolved. Hence the beginning of human evolution is placed at about 7 crore years ago.",
+    "<b>(b) Geographical and reproductive isolation lead to speciation.</b> Separated populations cannot interbreed; mutations and natural selection act separately on each group; over a long time the differences become so great that they can no longer produce fertile offspring → new species.",
+    "<b>(c) Fossils are important for the study of evolution.</b> Fossils are direct proof of organisms that lived in the past; their age (by carbon dating) and rock layer show the sequence in which simple organisms gave rise to complex ones; e.g. Archaeopteryx links reptiles and birds.",
+    "<b>(d) Embryology is an evidence of evolution among chordates.</b> Early embryos of fish, salamander, tortoise, chicken, pig, cow, rabbit and man are very similar; similarities decrease in later stages. This indicates a common origin of all these animals."], sym="▪")
+N.h2("Q3. Fill in the blanks")
+N.numbered(["Hugo de Vries proposed the theory of <b>mutation</b>.",
+            "Beadle and Tatum showed that proteins are made through <b>genes</b>.",
+            "The process of formation of mRNA from DNA is called <b>transcription</b>.",
+            "Evolution means <b>gradual development</b>.",
+            "The vestigial organ <b>appendix</b> is functional in ruminants (herbivores)."])
+N.h2("Q4. Short notes")
+N.bullets([
+    "<b>Lamarckism:</b> Jean-Baptiste Lamarck (1744-1829) proposed use and disuse of organs and inheritance of acquired characters (e.g. long neck of giraffe, loss of limbs in snakes). Rejected because acquired characters (e.g. strong muscles of a wrestler, cut tails of rats) are not inherited.",
+    "<b>Darwin’s theory of natural selection:</b> Charles Darwin (1809-1882), book ‘Origin of Species’. Overproduction → struggle for existence → variation → survival of the fittest (natural selection) → new species.",
+    "<b>Embryology:</b> comparative study of embryonic stages; similar early embryos of vertebrates show common origin.",
+    "<b>Evolution:</b> gradual change in living organisms over a very long period, leading to formation of new species from existing ones.",
+    "<b>Connecting link:</b> organism showing characters of two groups, e.g. Peripatus (annelida–arthropoda), duck-billed platypus (reptiles–mammals), lungfish (fishes–amphibians)."], sym="▪")
+N.h2("Q5. Heredity and mechanism of hereditary changes")
+N.para("<b>Heredity</b> is the transfer of biological characters from parents to offspring through genes. Hereditary changes occur by (i) <b>mutation</b> – sudden change in the nucleotide sequence of a gene, which changes the mRNA codons and hence the amino acids in the protein (e.g. sickle cell anaemia); and (ii) recombination during sexual reproduction. The changed gene is copied in DNA replication and passed on through gametes.", after=4)
+N.h2("Q6. Vestigial organs in humans and animals in which they are functional")
+N.para("Appendix – ruminants/herbivores; coccyx (tail bone) – tailed animals; ear muscles – monkey, dog, cat; wisdom teeth – ancestors eating raw food; body hair – other mammals; nictitating membrane – birds, frogs.", after=4)
+N.h2("Q7. Answer in detail (points)")
+N.bullets([
+    "<b>(a) Hereditary changes and evolution:</b> mutations produce variations; useful variations are selected by nature; they accumulate over generations; isolated populations become new species.",
+    "<b>(b) How complex proteins are formed:</b> DNA → (transcription) mRNA → mRNA moves to cytoplasm → ribosome reads triplet codons → tRNA brings the matching amino acid (anticodon pairs with codon) → peptide bonds join amino acids → ribosome moves one codon at a time (translocation) → stop codon ends the chain → chain folds into a functional protein.",
+    "<b>(c) Theory of evolution with proof:</b> state Darwin’s theory (natural selection) and give evidences – morphological, anatomical, vestigial organs, fossils, connecting links, embryology.",
+    "<b>(d) Anatomical evidences:</b> homologous organs – same bone structure (humerus, radius–ulna, carpals, metacarpals, phalanges) in human hand, ox foreleg, bat wing and whale flipper → common ancestor.",
+    "<b>(e) Fossils:</b> definition, formation in sedimentary rocks, deeper layers older, carbon dating (Willard Libby, Nobel Prize 1960), invertebrates → fishes → amphibia → reptiles → birds / mammals.",
+    "<b>(f) Evolutionary history of modern man:</b> lemur-like ancestors → monkeys → apes (gibbon, orang-utan in Asia; gorilla, chimpanzee in Africa) → Ramapithecus → ape of South Africa → skilled man → erect man → Neanderthal man → Cro-Magnon man → modern man (Homo sapiens)."], sym="▪")
+N.box("act", "Project", ["Prepare a presentation on human evolution using pictures of the stages (Section 9).",
+      "Read the book ‘Pruthvivar Manus Uparach’ by Dr. Sureshchandra Nadkarni and summarise the stages of evolution of life on earth."])
+N.box("exam", "CET / NEET quick facts", ["DNA → RNA → protein is the <b>Central Dogma</b>; reverse transcription (RNA → DNA) occurs in retroviruses like HIV.",
+      "Start codon <b>AUG</b> (methionine); stop codons UAA, UAG, UGA. Codon is on mRNA, anticodon on tRNA.",
+      "Homologous organs → divergent evolution; analogous organs → convergent evolution.",
+      "Industrial melanism (peppered moth) is a classic example of natural selection."])
+
 # ---------------- revision ----------------
 N.h1("Quick Revision – One-line Answers")
 N.table([["Question", "Answer"], ["Process of mRNA formation from DNA", "Transcription"], ["Sudden change in a gene", "Mutation"],
@@ -211,7 +269,16 @@ N.mcqs([("Which base is present in RNA but not in DNA?", ["Adenine", "Thymine", 
         ("Inheritance of acquired characters was proposed by", ["Darwin", "Lamarck", "Mendel", "de Vries"], "b"),
         ("Half-life of <sup>14</sup>C is about", ["573 years", "5730 years", "57,300 years", "1600 years"], "b"),
         ("Sickle cell anaemia is caused by replacement of glutamic acid by", ["valine", "lysine", "glycine", "alanine"], "a"),
-        ("Which is the oldest era?", ["Cenozoic", "Mesozoic", "Palaeozoic", "Quaternary"], "c")])
+        ("Which is the oldest era?", ["Cenozoic", "Mesozoic", "Palaeozoic", "Quaternary"], "c"),
+        ("Peripatus is a connecting link between", ["annelida & arthropoda", "fish & amphibia", "reptiles & birds", "reptiles & mammals"], "a"),
+        ("The process of mRNA formation from DNA is", ["translation", "transcription", "translocation", "replication"], "b"),
+        ("Carbon dating method was developed by", ["Libby", "Khorana", "Sutton", "Darwin"], "a"),
+        ("The book ‘Origin of Species’ was written by", ["Lamarck", "Mendel", "Darwin", "de Vries"], "c")])
 N.answer_key()
+N.coverage(["Heredity", "Gene", "Mendel", "Hugo de Vries", "Sutton", "Avery", "Jacob", "Monod", "Khorana", "Central Dogma", "transcription", "translation",
+    "translocation", "codon", "anticodon", "mRNA", "tRNA", "rRNA", "uracil", "ribosome", "Mutation", "sickle cell", "Evolution", "Morphological", "Anatomical",
+    "homologous", "analogous", "Vestigial", "appendix", "coccyx", "Fossils", "carbon dating", "Libby", "Connecting link", "Peripatus", "platypus", "Lungfish",
+    "Embryolog", "Darwin", "natural selection", "Origin of Species", "Lamarck", "acquired characters", "Speciation", "isolation", "Ramapithecus",
+    "Neanderthal", "Cro-Magnon", "Homo sapiens", "gibbon", "chimpanzee", "7 crore", "Beadle", "Tatum", "genetic disorders", "Nadkarni", "Archaeopteryx"])
 out = os.path.join(ROOT, "NOTES", "S2_Ch01_Heredity_and_Evolution", "S2_Ch01_Heredity_and_Evolution_Notes.docx")
 print(N.save(out, "Heredity and Evolution – Notes"))
