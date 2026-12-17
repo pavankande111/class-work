@@ -55,4 +55,5 @@ Algebra/Geometry = 1003000608/609 (check which), Chemistry XI = 1103030414, Chem
 | C12 | 10 Halogen Derivatives | done (10 pp) |
 | C12 | 11 Alcohols, Phenols and Ethers | done (9 pp) |
 | C12 | 12 Aldehydes, Ketones and Carboxylic Acids | done (10 pp) |
-| C12 | 13 Amines | next |
+| C12 | 13 Amines | done (8 pp) |
+| C12 | 14 Biomolecules | next |
