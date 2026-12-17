@@ -43,4 +43,5 @@ Algebra/Geometry = 1003000608/609 (check which), Chemistry XI = 1103030414, Chem
 | C11 | 14 Basic Principles of Organic Chemistry | done (11 pp) |
 | C11 | 15 Hydrocarbons | done (12 pp) |
 | C11 | 16 Chemistry in Everyday Life | done (8 pp) |
-| C12 | 1 (Chemistry XII, book 1203030414) | next |
+| C12 | 1 Solid State | done (11 pp) |
+| C12 | 2 Solutions | next |
