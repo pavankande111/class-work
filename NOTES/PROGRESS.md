@@ -58,4 +58,4 @@ Algebra/Geometry = 1003000608/609 (check which), Chemistry XI = 1103030414, Chem
 | C12 | 13 Amines | done (8 pp) |
 | C12 | 14 Biomolecules | done (9 pp) |
 | C12 | 15 Introduction to Polymer Chemistry | done (8 pp) |
-| C12 | 16 Green Chemistry and Nanochemistry | next |
+| C12 | 16 Green Chemistry and Nanochemistry | done (8 pp) |
