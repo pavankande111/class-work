@@ -47,4 +47,5 @@ Algebra/Geometry = 1003000608/609 (check which), Chemistry XI = 1103030414, Chem
 | C12 | 2 Solutions | done (9 pp) |
 | C12 | 3 Ionic Equilibria | done (11 pp) |
 | C12 | 4 Chemical Thermodynamics | done (11 pp) |
-| C12 | 5 Electrochemistry | next |
+| C12 | 5 Electrochemistry | done (11 pp) |
+| C12 | 6 Chemical Kinetics | next |
