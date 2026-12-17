@@ -44,4 +44,5 @@ Algebra/Geometry = 1003000608/609 (check which), Chemistry XI = 1103030414, Chem
 | C11 | 15 Hydrocarbons | done (12 pp) |
 | C11 | 16 Chemistry in Everyday Life | done (8 pp) |
 | C12 | 1 Solid State | done (11 pp) |
-| C12 | 2 Solutions | next |
+| C12 | 2 Solutions | done (9 pp) |
+| C12 | 3 Ionic Equilibria | next |
