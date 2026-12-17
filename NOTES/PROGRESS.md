@@ -39,4 +39,5 @@ Algebra/Geometry = 1003000608/609 (check which), Chemistry XI = 1103030414, Chem
 | C11 | 10 States of Matter | done (10 pp) |
 | C11 | 11 Adsorption and Colloids | done (11 pp) |
 | C11 | 12 Chemical Equilibrium | done (8 pp) |
-| C11 | 13 Nuclear Chemistry and Radioactivity | next |
+| C11 | 13 Nuclear Chemistry and Radioactivity | done (9 pp) |
+| C11 | 14 Basic Principles of Organic Chemistry | next |
