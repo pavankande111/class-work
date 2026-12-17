@@ -49,4 +49,5 @@ Algebra/Geometry = 1003000608/609 (check which), Chemistry XI = 1103030414, Chem
 | C12 | 4 Chemical Thermodynamics | done (11 pp) |
 | C12 | 5 Electrochemistry | done (11 pp) |
 | C12 | 6 Chemical Kinetics | done (9 pp) |
-| C12 | 7 Elements of Groups 16, 17 and 18 | next |
+| C12 | 7 Elements of Groups 16, 17 and 18 | done (17 pp) |
+| C12 | 8 Transition and Inner Transition Elements | next |
