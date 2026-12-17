@@ -53,4 +53,5 @@ Algebra/Geometry = 1003000608/609 (check which), Chemistry XI = 1103030414, Chem
 | C12 | 8 Transition and Inner Transition Elements | done (11 pp) |
 | C12 | 9 Coordination Compounds | done (9 pp) |
 | C12 | 10 Halogen Derivatives | done (10 pp) |
-| C12 | 11 Alcohols, Phenols and Ethers | next |
+| C12 | 11 Alcohols, Phenols and Ethers | done (9 pp) |
+| C12 | 12 Aldehydes, Ketones and Carboxylic Acids | next |
