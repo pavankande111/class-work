@@ -94,7 +94,7 @@ N.table([["Q", "Answer"], ["1", "(1) A.P., d = 2;  (2) 2, 5/2, 3, 7/2 → A.P., 
 N.h1("3. The nth Term of an A.P.")
 N.derivation("Formula for tₙ", ["t₁ = a", "t₂ = t₁ + d = a + d = a + (2 − 1)d", "t₃ = t₂ + d = a + 2d = a + (3 − 1)d", "t₄ = t₃ + d = a + 3d = a + (4 − 1)d", "Continuing, each term is a plus (position − 1) times d:", ("eq", r"$t_n = a + (n-1)\,d$")])
 N.bullets(["tₙ is also called the <b>general term</b>; n is always a <b>natural number</b> (1, 2, 3, …).", "To test whether a number k is a term: put tₙ = k and solve for n; if n is a natural number, k is in the A.P., otherwise not.",
-           "Same difference between terms n places apart: <b>t_m − tₙ = (m − n)d</b>."])
+           "Same difference between terms n places apart: <b>tₘ − tₙ = (m − n)d</b>."])
 N.example("5, 8, 11, 14, … : find t₁₀₀; is 61 a term? is 92 a term?", ["a = 5, d = 3. t₁₀₀ = 5 + 99 × 3 = 302.", "61 = 5 + (n − 1)3 → 3n = 59 → n = 59/3 not natural → 61 is <b>not</b> a term.", "92 = 5 + 3n − 3 → 3n = 90 → n = 30 → 92 is the 30th term."], "t₁₀₀ = 302; 61 no; 92 = t₃₀")
 N.example("Kabir's heights 70, 80, 90 cm at ages 1, 2, 3 (A.P.): height at 15", ["a = 70, d = 10: t₁₅ = 70 + 14 × 10 = 210 cm (an absurd value – real growth is not an A.P.; the model is only valid for a few years)."], "210 cm (model breaks down)")
 N.example("A.P. 3, 8, 13, 18, …: find tₙ and t₃₀", ["a = 3, d = 5: tₙ = 3 + (n − 1)5 = 5n − 2.", "t₃₀ = 150 − 2 = 148."], "tₙ = 5n − 2; t₃₀ = 148")
