@@ -29,7 +29,8 @@ Algebra/Geometry = 1003000608/609 (check which), Chemistry XI = 1103030414, Chem
 | A1 | 1 Linear Equations in Two Variables | done (12 pp, 7 graph figs, all practice + problem set answers verified) |
 | A1 | 2 Quadratic Equations | done (10 pp, all practice + problem set answers verified) |
 | A1 | 3 Arithmetic Progression | done (8 pp, practice sets 3.1–3.4, problem set, MCQs) |
-| A1 | 4 Financial Planning | next |
+| A1 | 4 Financial Planning | done (12 pp, GST, ITC, shares, brokerage, MF, SIP) |
+| A1 | 5 Probability | next |
 | C11 | 1 Some Basic Concepts of Chemistry | done (11 pp) |
 | C11 | 2 Introduction to Analytical Chemistry | done (10 pp) |
 | C11 | 3 Some Analytical Techniques | done (9 pp) |
