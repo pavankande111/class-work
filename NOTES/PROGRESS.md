@@ -27,6 +27,8 @@ Algebra/Geometry = 1003000608/609 (check which), Chemistry XI = 1103030414, Chem
 | S2 | 9 Social Health | done v2 (11 pp, 7 figs, exercise Q1–Q7) |
 | S2 | 10 Disaster Management | done v2 (14 pp, 8 figs, exercise Q1–Q11) |
 | A1 | 1 Linear Equations in Two Variables | done (12 pp, 7 graph figs, all practice + problem set answers verified) |
+| A1 | 2 Quadratic Equations | done (10 pp, all practice + problem set answers verified) |
+| A1 | 3 Arithmetic Progression | next |
 | C11 | 1 Some Basic Concepts of Chemistry | done (11 pp) |
 | C11 | 2 Introduction to Analytical Chemistry | done (10 pp) |
 | C11 | 3 Some Analytical Techniques | done (9 pp) |
