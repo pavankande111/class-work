@@ -66,4 +66,5 @@ Algebra/Geometry = 1003000608/609 (check which), Chemistry XI = 1103030414, Chem
 | C12 | 16 Green Chemistry and Nanochemistry | done (8 pp) |
 | G1 | 1 Similarity | done (9 pp, BPT, bisector theorem, tests, areas; all sets) |
 | G1 | 2 Pythagoras Theorem | done (8 pp) |
-| G1 | 3 Circle | next |
+| G1 | 3 Circle | done (13 pp) |
+| G1 | 4 Geometric Constructions | next |
