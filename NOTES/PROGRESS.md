@@ -68,3 +68,4 @@ Algebra/Geometry = 1003000608/609 (check which), Chemistry XI = 1103030414, Chem
 | G1 | 2 Pythagoras Theorem | done (8 pp) |
 | G1 | 3 Circle | done (13 pp) |
 | G1 | 4 Geometric Constructions | next |
+| P11 | 1 Units and Measurements | done (Physics XI; 15 pp, 7 figs, exercise solved) |
