@@ -1,0 +1,222 @@
+{
+ "P136": {
+  "y": "",
+  "q": "Identify the correct statements about biomolecules. A. Lipids are generally water soluble. B. Proteins are polypeptides. C. Polysaccharides are long chains of sugars. D. Adenine and guanine are substituted pyrimidines. E. Almost all enzymes are proteins. Choose the correct answer from the options given below :",
+  "o": [
+   "B, D and E only",
+   "B, C and E only",
+   "A, B and C only",
+   "C, D and E only"
+  ],
+  "a": "2"
+ },
+ "2018-117": {
+  "y": "2018",
+  "q": "The two functional groups characteristic of sugars are",
+  "o": [
+   "carbonyl and phosphate",
+   "carbonyl and methyl",
+   "hydroxyl and methyl",
+   "carbonyl and hydroxyl"
+  ],
+  "a": "4"
+ },
+ "2022-155": {
+  "y": "2022",
+  "q": "A dehydration reaction links two glucose molecules to product maltose. If the formula for glucose is C6H12O6\nthen what is the formula for maltose?",
+  "o": [
+   "C12H24O12",
+   "C12H22O11",
+   "C12H24O11",
+   "C12H20O10"
+  ],
+  "a": "2"
+ },
+ "2023-104": {
+  "y": "2023",
+  "q": "Cellulose does not form blue colour with Iodine because",
+  "o": [
+   "It breaks down when iodine reacts with it",
+   "It is a disaccharide",
+   "It is a helical molecule",
+   "It does not contain complex helices and hence cannot hold iodine molecules"
+  ],
+  "a": "4"
+ },
+ "2013-144": {
+  "y": "2013",
+  "q": "Macro molecule chitin is",
+  "o": [
+   "Nitrogen containing polysaccharide",
+   "Phosphorus containing polysaccharide",
+   "Sulphur containing polysaccharide",
+   "Simple polysaccharide"
+  ],
+  "a": null
+ },
+ "2021-198": {
+  "y": "2021",
+  "q": "Following are the statements with reference to\n'lipids'.\n(a) Lipids having only single bonds are called\nunsaturated fatty acids\n(b) Lecithin is a phospholipid.\n(c) Trihydroxy propane is glycerol.\n(d) Palmitic acid has 20 carbon atoms including\ncarboxyl carbon.\n(e) Arachidonic acid has 16 carbon atoms.\nChoose the correct answer from the options given\nbelow.",
+  "o": [
+   "(b) and (c) only",
+   "(b) and (e) only",
+   "(a) and (b) only",
+   "(c) and (d) only"
+  ],
+  "a": "1"
+ },
+ "2022-138": {
+  "y": "2022",
+  "q": "Read the following statements on lipids and find out correct set of statements:\n(a) Lecithin found in the plasma membrane is a glycolipid\n(b) Saturated fatty acids possess one or more c = c bonds\n(c) Gingely oil has lower melting point, hence remains as oil in winter\n(d) Lipids are generally insoluble in water but soluble in some organic solvents\n(e) When fatty acid is esterified with glycerol, monoglycerides are formed\nChoose the correct answer from the option given below:",
+  "o": [
+   "(a), (d) and (e) only",
+   "(c), (d) and (e) only",
+   "(a), (b) and (d) only",
+   "(a), (b) and (c) only"
+  ],
+  "a": "2"
+ },
+ "P146": {
+  "y": "",
+  "q": "Which of the following are not fatty acids? A. Glutamic acid B. Arachidonic acid C. Palmitic acid D. Lecithin E. Aspartic acid Choose the correct answer from the options given below :",
+  "o": [
+   "C, D and E only",
+   "A and B only",
+   "A, D and E only",
+   "B and C only"
+  ],
+  "a": "3"
+ },
+ "2020-79": {
+  "y": "2020",
+  "q": "Identify the basic amino acid from the\nfollowing.",
+  "o": [
+   "Tyrosine",
+   "Glutamic Acid",
+   "Lysine",
+   "Valine"
+  ],
+  "a": "3"
+ },
+ "2020-82": {
+  "y": "2020",
+  "q": "Which one of the following is the most\nabundant protein in the animals?",
+  "o": [
+   "Haemoglobin",
+   "Collagen",
+   "Lectin",
+   "Insulin"
+  ],
+  "a": "2"
+ },
+ "P148": {
+  "y": "",
+  "q": "Match List-I with List-II. List-I – List-II (A) Primary structure of protein – (I) Human haemoglobin (B) Secondary structure of protein – (II) Disulphide bonds (C) Tertiary structure of protein – (III) Polypeptide chain (D) Quaternary structure of protein – (IV) Alpha helix and β sheet Choose the correct answer from the options given below :",
+  "o": [
+   "A-III, B-IV, C-II, D-I",
+   "A-III, B-II, C-I, D-IV",
+   "A-I, B-III, C-II, D-IV",
+   "A-IV, B-III, C-II, D-I"
+  ],
+  "a": "1"
+ },
+ "P141": {
+  "y": "",
+  "q": "Match List-I with List-II List - I List - II A Adenosine I Nitrogen base B Adenylic acid II Nucleotide C Adenine III Nucleoside D Alanine IV Amino acid Choose the option with all correct matches.",
+  "o": [
+   "A-III, B-II, C-I, D-IV",
+   "A-II, B-III, C-I, D-IV",
+   "A-III, B-IV, C-II, D-I",
+   "A-III, B-II, C-IV, D-I"
+  ],
+  "a": "1"
+ },
+ "2021-136": {
+  "y": "2021",
+  "q": "Match List-I with List-II.\nList-I List-II\n(a) Protein (i) C = C double bonds\n(b) Unsaturated (ii) Phosphodiester\nfatty acid bonds\n(c) Nucleic acid (iii) Glycosidic bonds\n(d) Polysaccharide (iv) Peptide bonds\nChoose the correct answer from the options given\nbelow.\n(a) (b) (c) (d)",
+  "o": [
+   "(ii) (i) (iv) (iii)",
+   "(iv) (iii) (i) (ii)",
+   "(iv) (i) (ii) (iii)",
+   "(i) (iv) (iii) (ii)"
+  ],
+  "a": "3"
+ },
+ "2019-157": {
+  "y": "2019",
+  "q": "Consider the following statements : (A) Coenzyme or metal ion that is tightly bound to enzyme protein is called prosthetic group. (B) A complete catalytic active enzyme with its bound prosthetic group is called apoenzyme. Select the correct option.",
+  "o": [
+   "Both (A) and (B) are true.",
+   "(A) is true and (B) is false.",
+   "Both (A) and (B) are false.",
+   "(A) is false and (B) is true."
+  ],
+  "a": "2"
+ },
+ "P147": {
+  "y": "",
+  "q": "Enzymes that catalyse the removal of groups from substrates by mechanisms other than hydrolysis leaving double bonds, are known as :",
+  "o": [
+   "Transferases",
+   "Oxidoreductases",
+   "Dehydrogenases",
+   "Lyases"
+  ],
+  "a": "4"
+ },
+ "P154": {
+  "y": "",
+  "q": "Regarding catalytic cycle of an enzyme action, select the correct sequential steps : A. Substrate enzyme complex formation. B. Free enzyme ready to bind with another substrate. C. Release of products. D. Chemical bonds of the substrate broken. E. Substrate binding to active site. Choose the correct answer from the options given below :",
+  "o": [
+   "E, A, D, C, B",
+   "A, E, B, D, C",
+   "B, A, C, D, E",
+   "E, D, C, B, A"
+  ],
+  "a": "1"
+ },
+ "2023-148": {
+  "y": "2023",
+  "q": "Melonate inhibits the growth of pathogenic bacteria by inhibiting the activity of",
+  "o": [
+   "Dinitrogenase",
+   "Succinic dehydrogenase",
+   "Amylase",
+   "Lipase"
+  ],
+  "a": "2"
+ },
+ "P185": {
+  "y": "",
+  "q": "Which one of the following statements is incorrect?",
+  "o": [
+   "The presence of the competitive inhibitor decreases the Km of the enzyme for the substrate",
+   "A competitive inhibitor reacts reversibly with the enzyme to form an enzyme-inhibitor complex",
+   "In competitive inhibition, the inhibitor molecule is not chemically changed by the enzyme",
+   "The competitive inhibitor does not affect the rate of breakdown of the enzyme-substrate complex"
+  ],
+  "a": "1"
+ },
+ "2020-41": {
+  "y": "2020",
+  "q": "Secondary metabolites such as nicotine,\nstrychnine and caffeine are produced by\nplants for their",
+  "o": [
+   "Nutritive value",
+   "Growth response",
+   "Defence action",
+   "Effect on reproduction"
+  ],
+  "a": "3"
+ },
+ "2021-184": {
+  "y": "2021",
+  "q": "Identify the incorrect pair",
+  "o": [
+   "Lectins – Concanavalin A",
+   "Drugs – Ricin",
+   "Alkaloids – Codeine",
+   "Toxin – Abrin"
+  ],
+  "a": "2"
+ }
+}
