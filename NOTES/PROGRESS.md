@@ -90,3 +90,4 @@ Algebra/Geometry = 1003000608/609 (check which), Chemistry XI = 1103030414, Chem
 | P12 | 6 Superposition of Waves | done (Physics XII; 21 pp, 18 figs, exercise solved) |
 | P12 | 7 Wave Optics | done (Physics XII; 22 pp, 24 figs, exercise solved) |
 | P12 | 8 Electrostatics | done (Physics XII; 26 pp, 31 figs, exercise solved) |
+| P12 | 9 Current Electricity | done (Physics XII; 18 pp, 25 figs, exercise solved) |
