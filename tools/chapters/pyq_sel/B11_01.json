@@ -1,0 +1,222 @@
+{
+ "P15": {
+  "y": "",
+  "q": "Which one of the following aspects is an exclusive characteristic of living things?",
+  "o": [
+   "Perception of events happening in the environment and their memory",
+   "Increase in mass by accumulation of material both on surface as well as internally",
+   "Isolated metabolic reactions occur in vitro",
+   "Increase in mass from inside only"
+  ],
+  "a": "1"
+ },
+ "P20": {
+  "y": "",
+  "q": "The living organisms can be unexceptionally distinguished from the non-living things on the basis of their ability for",
+  "o": [
+   "interaction with the environment and progressive evolution",
+   "reproduction",
+   "growth and movement",
+   "responsiveness to touch"
+  ],
+  "a": "1"
+ },
+ "P19": {
+  "y": "",
+  "q": "Biological organisation starts with",
+  "o": [
+   "cellular level",
+   "organismic level",
+   "atomic level",
+   "submicroscopic molecular level"
+  ],
+  "a": "4"
+ },
+ "P4": {
+  "y": "",
+  "q": "Which one of the following statements refers to Reductionist Biology?",
+  "o": [
+   "Chemical approach to study and understand living organisms",
+   "Behavioural approach to study and understand living organisms",
+   "Physico-chemical approach to study and understand living organisms",
+   "Physiological approach to study and understand living organisms"
+  ],
+  "a": "3"
+ },
+ "P12": {
+  "y": "",
+  "q": "Study the four statements (A–D) given below and select the two correct ones out of them: A. Definition of biological species was given by Ernst Mayr. B. Photoperiod does not affect reproduction in plants. C. Binomial nomenclature system was given by R. H. Whittaker. D. In unicellular organisms, reproduction is synonymous with growth. The two correct statements are",
+  "o": [
+   "B and C",
+   "C and D",
+   "A and D",
+   "A and B"
+  ],
+  "a": "3"
+ },
+ "P21": {
+  "y": "",
+  "q": "Two plants can be conclusively said to belong to the same species if they",
+  "o": [
+   "have more than 90 per cent similar genes",
+   "look similar and possess identical secondary metabolites",
+   "have same number of chromosomes",
+   "can reproduce freely with each other and form seeds"
+  ],
+  "a": "4"
+ },
+ "2013-92": {
+  "y": "2013",
+  "q": "Which one of the following is not a correct statement?",
+  "o": [
+   "Herbarium houses dried, pressed and preserved plant specimens",
+   "Botanical gardens have collection of living plants for reference.",
+   "A museum has collection of photographs of plants and animals.",
+   "Key is a taxonomic aid for identification of specimens."
+  ],
+  "a": null
+ },
+ "2018-133": {
+  "y": "2018",
+  "q": "Match the items given in Column I with those in Column II and select the correct option: a. Herbarium b. Key c. Museum d. Catalogue with (i) It is a place having a collection of preserved plants and animals. (ii) A list that enumerates methodically all the species found in an area with brief description aiding identification. (iii) Is a place where dried and pressed plant specimens mounted on sheets are kept. (iv) A booklet containing a list of characters and their alternates which are helpful in identification of various taxa. Codes:",
+  "o": [
+   "ii iv iii i",
+   "iii ii i iv",
+   "i iv iii ii",
+   "iii iv i ii"
+  ],
+  "a": "4"
+ },
+ "P9": {
+  "y": "",
+  "q": "Given below are defined the various taxonomic aids used in taxonomy which facilitate identification and classification of organisms. Which one of the following is wrong?",
+  "o": [
+   "Herbarium is created to house live specimens of plant material.",
+   "Museums are established to keep preserved specimens of animals and plants.",
+   "Botanical gardens and Zoological parks are established to conserve and preserve live plants and animals respectively.",
+   "Keys, floras, manuals, monographs and catalogues are useful aids for identification of plants and animals."
+  ],
+  "a": "1"
+ },
+ "P10": {
+  "y": "",
+  "q": "The label of a herbarium sheet does not carry information on",
+  "o": [
+   "date of collection",
+   "name of collector",
+   "local names",
+   "height of the plant"
+  ],
+  "a": "4"
+ },
+ "P988": {
+  "y": "",
+  "q": "One of the most important functions of botanical gardens is that :",
+  "o": [
+   "one can observe tropical plants there",
+   "they allow ex situ conservation of germplasm",
+   "they provide the natural habitat for wild life",
+   "they provide a beautiful area for recreation"
+  ],
+  "a": "2"
+ },
+ "2013-133": {
+  "y": "2013",
+  "q": "Which one of the following is not used for ex situ plant conservation?",
+  "o": [
+   "Field gene banks",
+   "Seed banks",
+   "Shifting cultivation",
+   "Botanical Gardens"
+  ],
+  "a": null
+ },
+ "2019-97": {
+  "y": "2019",
+  "q": "Which one of the following is not a method of in situ conservation of biodiversity?",
+  "o": [
+   "Biosphere Reserve",
+   "Wildlife Sanctuary",
+   "Botanical Garden",
+   "Sacred Grove"
+  ],
+  "a": "3"
+ },
+ "2018-154": {
+  "y": "2018",
+  "q": "All of the following are included in 'Ex-situ conservation' except",
+  "o": [
+   "Botanical gardens",
+   "Sacred groves",
+   "Wildlife safari parks",
+   "Seed banks"
+  ],
+  "a": "2"
+ },
+ "P963": {
+  "y": "",
+  "q": "In which of the following both pairs have correct combination?",
+  "o": [
+   "In situ conservation: Tissue culture Ex situ conservation: Sacred groves",
+   "In situ conservation: National Park Ex situ conservation: Botanical Garden",
+   "In situ conservation: Cryopreservation Ex situ conservation: Wildlife Sanctuary",
+   "In situ conservation: Seed Bank Ex situ conservation: National Park"
+  ],
+  "a": "2"
+ },
+ "P3": {
+  "y": "",
+  "q": "Which one of the following statements is not true about the universal rules of binomial nomenclature?",
+  "o": [
+   "Biological names are generally in Latin",
+   "Both the words in a biological name, when handwritten, are separately underlined or printed in italics",
+   "The specific epithet in the biological name starts with a small letter",
+   "The first word in the biological name represents the specific epithet, while the second component denotes the genus"
+  ],
+  "a": "4"
+ },
+ "P13": {
+  "y": "",
+  "q": "Nomenclature is governed by certain universal rules. Which one of the following is contrary to the rules of nomenclature?",
+  "o": [
+   "Biological names can be written in any language",
+   "The first word in a biological name represents the genus name, and the second is a specific epithet",
+   "The names are written in Latin and are italicised",
+   "When written by hand, the names are to be underlined"
+  ],
+  "a": "1"
+ },
+ "P6": {
+  "y": "",
+  "q": "'X' and 'Y' are the components of Binomial nomenclature. This naming system was proposed by 'Z' :",
+  "o": [
+   "X-Generic name, Y-Specific epithet, Z-Carolus Linnaeus",
+   "X-Specific epithet, Y-Generic name, Z-R.H. Whittaker",
+   "X-Specific epithet, Y-Generic name, Z-Carolus Linnaeus",
+   "X-Generic name, Y-Specific epithet, Z-R.H. Whittaker"
+  ],
+  "a": "1"
+ },
+ "2019-180": {
+  "y": "2019",
+  "q": "Select correctly written scientific name of Mango which was first described by Carolus Linnaeus:",
+  "o": [
+   "Mangifera indica Car. Linn.",
+   "Mangifera indica Linn.",
+   "Mangifera indica",
+   "Mangifera Indica"
+  ],
+  "a": "2"
+ },
+ "P14": {
+  "y": "",
+  "q": "Which one of the following organisms is scientifically correctly named, correctly printed according to the International Rules of Nomenclature and correctly described?",
+  "o": [
+   "Musca domestica – The common house lizard, a reptile",
+   "Plasmodium falciparum – A protozoan pathogen causing the most serious type of malaria",
+   "Felis tigris – The Indian tiger, well protected in Gir forests",
+   "E. coli – Full name Entamoeba coli, a commonly occurring bacterium in human intestine"
+  ],
+  "a": "2"
+ }
+}

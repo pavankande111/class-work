@@ -1,0 +1,222 @@
+{
+ "P1": {
+  "y": "",
+  "q": "Arrange the following taxonomic categories in ascending order. (a) Genus (b) Class (c) Order (d) Phylum (e) Family (f) Kingdom (g) Species Choose the correct answer from the options given below:",
+  "o": [
+   "(f), (c), (b), (g), (d), (e), (a)",
+   "(g), (a), (e), (c), (b), (d), (f)",
+   "(a), (c), (d), (g), (f), (b), (e)",
+   "(g), (c), (d), (b), (e), (a), (f)"
+  ],
+  "a": "2"
+ },
+ "P11": {
+  "y": "",
+  "q": "Match Column-I with Column-II for housefly classification and select the correct option using the codes given below: Column-I: a. Family; b. Order; c. Class; d. Phylum Column-II: (i) Diptera; (ii) Arthropoda; (iii) Muscidae; (iv) Insecta",
+  "o": [
+   "a-(iii), b-(i), c-(iv), d-(ii)",
+   "a-(iii), b-(ii), c-(iv), d-(i)",
+   "a-(iv), b-(iii), c-(ii), d-(i)",
+   "a-(iv), b-(ii), c-(i), d-(iii)"
+  ],
+  "a": "1"
+ },
+ "P2": {
+  "y": "",
+  "q": "Match List-I with List-II. List-I A. Family B. Genus C. Class D. Phylum E. Order List-II I. Sapindales II. Dicotyledonae III. Anacardiaceae IV. Angiospermae V. Mangifera Choose the correct answer from the options given below:",
+  "o": [
+   "A-III, B-V, C-II, D-IV, E-I",
+   "A-I, B-V, C-II, D-IV, E-III",
+   "A-II, B-I, C-III, D-IV, E-V",
+   "A-II, B-III, C-V, D-I, E-IV"
+  ],
+  "a": "1"
+ },
+ "P995": {
+  "y": "",
+  "q": "The main criteria used for Five Kingdom Classification proposed by R.H. Whittaker (1969) included : A. Cell structure B. Body organization C. Presence of flagellum D. Reproduction E. Phylogenetic relationships Choose the correct answer from the options given below :",
+  "o": [
+   "A, B, C, D and E",
+   "B, C and D only",
+   "A, B, D and E only",
+   "A, B and E only"
+  ],
+  "a": "3"
+ },
+ "P1054": {
+  "y": "",
+  "q": "In the light of recent classification of living organisms into three domains of life (bacteria, archaea and eukarya), which one of the following statements is true about archaea?",
+  "o": [
+   "Archaea completely differ from prokaryotes",
+   "Archaea resemble eukarya in all respects",
+   "Archaea have some novel features that are absent in other prokaryotes and eukaryotes",
+   "Archaea completely differ from both prokaryotes and eukaryotes"
+  ],
+  "a": "3"
+ },
+ "P992": {
+  "y": "",
+  "q": "Match List-I with List-II. List-I A. Spherical B. Rod C. Comma D. Spirillum List-II I. Vibrio II. Cocci III. Spirilla IV. Bacilli Choose the correct answer from the options given below:",
+  "o": [
+   "A-II, B-IV, C-I, D-III",
+   "A-I, B-III, C-II, D-IV",
+   "A-III, B-II, C-I, D-IV",
+   "A-II, B-I, C-IV, D-III"
+  ],
+  "a": "1"
+ },
+ "P1045": {
+  "y": "",
+  "q": "Select the correct combination of the statements (a-d) regarding the characteristics of certain organisms (a) Methanogens are Archaebacteria which produce methane in marshy areas (b) Nostoc is a filamentous blue-green alga which fixes atmospheric nitrogen (c) Chemosynthetic autotrophic bacteria synthesize cellulose from glucose (d) Mycoplasma lack a cell wall and can survive without oxygen The correct statement are",
+  "o": [
+   "(b), (c)",
+   "(a), (b), (c)",
+   "(b), (c), (d)",
+   "(a), (b), (d)"
+  ],
+  "a": "4"
+ },
+ "2022-198": {
+  "y": "2022",
+  "q": "Which of the following is a correct statement?",
+  "o": [
+   "Bacteria are exclusively heterotrophic organisms.",
+   "Slime moulds are saprophytic organisms classified under Kingdom Monera.",
+   "Mycoplasma have DNA, ribosome and cell wall.",
+   "Cyanobacteria are a group of autotrophic organisms classified under kingdom Monera."
+  ],
+  "a": "4"
+ },
+ "2022-178": {
+  "y": "2022",
+  "q": "Given below are two statements :\nStatement I : Mycoplasma can pass through less than 1 micron filter size.\nStatement II : Mycoplasma are bacteria with cell wall.\nIn the light of the above statements, choose the most appropriate answer from the options given below",
+  "o": [
+   "Both Statement I and Statement II are incorrect",
+   "Statement I is correct but Statement II is incorrect",
+   "Statement I is incorrect but Statement II is correct",
+   "Both Statement I and Statement II are correct"
+  ],
+  "a": "2"
+ },
+ "2018-118": {
+  "y": "2018",
+  "q": "Which among the following is not a prokaryote?",
+  "o": [
+   "Nostoc",
+   "Mycobacterium",
+   "Saccharomyces",
+   "Oscillatoria"
+  ],
+  "a": "3"
+ },
+ "P998": {
+  "y": "",
+  "q": "Match List-I with List-II: List-I (Organisms) – List-II (Mode of Nutrition) (A) Euglenoid – (I) Parasitic (B) Dinoflagellate – (II) Saprophytic (C) Slime mould – (III) Photosynthetic (D) Plasmodium – (IV) Switching between photosynthetic and heterotrophic mode Choose the correct answer from the options given below:",
+  "o": [
+   "A-III, B-IV, C-II, D-I",
+   "A-IV, B-II, C-I, D-III",
+   "A-IV, B-III, C-II, D-I",
+   "A-IV, B-II, C-III, D-I"
+  ],
+  "a": "3"
+ },
+ "2018-152": {
+  "y": "2018",
+  "q": "Which of the following organisms are known as chief producers in the oceans?",
+  "o": [
+   "Cyanobacteria",
+   "Diatoms",
+   "Dinoflagellates",
+   "Euglenoids"
+  ],
+  "a": "2"
+ },
+ "2018-147": {
+  "y": "2018",
+  "q": "Ciliates differ from all other protozoans in",
+  "o": [
+   "using pseudopodia for capturing prey",
+   "having a contractile vacuole for removing excess water",
+   "using flagella for locomotion",
+   "having two types of nuclei"
+  ],
+  "a": "4"
+ },
+ "2018-131": {
+  "y": "2018",
+  "q": "Select the wrong statement:",
+  "o": [
+   "Pseudopodia are locomotory and feeding structures in Sporozoans.",
+   "Mushrooms belong to Basidiomycetes.",
+   "Cell wall is present in members of Fungi and Plantae.",
+   "Mitochondria are the powerhouse of the cell in all kingdoms except Monera."
+  ],
+  "a": "1"
+ },
+ "P999": {
+  "y": "",
+  "q": "Match List I with List II List - I | List - II A. Rhizopus | I. Mushroom B. Ustilago | II. Smut fungus C. Puccinia | III. Bread mould D. Agaricus | IV. Rust fungus Choose the correct answer from the options given below:",
+  "o": [
+   "A-III, B-II, C-IV, D-I",
+   "A-I, B-III, C-II, D-IV",
+   "A-III, B-II, C-I, D-IV",
+   "A-IV, B-III, C-II, D-I"
+  ],
+  "a": "1"
+ },
+ "2018-132": {
+  "y": "2018",
+  "q": "After karyogamy followed by meiosis, spores are produced exogenously in",
+  "o": [
+   "Agaricus",
+   "Alternaria",
+   "Neurospora",
+   "Saccharomyces"
+  ],
+  "a": "1"
+ },
+ "2019-131": {
+  "y": "2019",
+  "q": "Which of the following statements is incorrect?",
+  "o": [
+   "Morels and truffles are edible delicacies.",
+   "Claviceps is a source of many alkaloids and LSD.",
+   "Conidia are produced exogenously and ascospores endogenously.",
+   "Yeasts have filamentous bodies with long thread-like hyphae."
+  ],
+  "a": "4"
+ },
+ "2019-91": {
+  "y": "2019",
+  "q": "Which of the following statements is incorrect?",
+  "o": [
+   "Viroids lack a protein coat",
+   "Viruses are obligate parasites",
+   "Infective constituent in viruses is the protein coat",
+   "Prions consist of abnormally folded proteins"
+  ],
+  "a": "3"
+ },
+ "2020-57": {
+  "y": "2020",
+  "q": "Which of the following is correct about\nviroids?",
+  "o": [
+   "They have RNA with protein coat",
+   "They have free RNA without protein coat",
+   "They have DNA with protein coat",
+   "They have free DNA without protein coat"
+  ],
+  "a": "2"
+ },
+ "P991": {
+  "y": "",
+  "q": "Mad cow disease is caused by ____",
+  "o": [
+   "Mycoplasma sp.",
+   "prions",
+   "viroids",
+   "Aspergillus sp."
+  ],
+  "a": "2"
+ }
+}

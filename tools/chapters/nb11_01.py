@@ -1,0 +1,141 @@
+"""Gurukul NOTES – Biology XI, Ch 1 Living World."""
+import tempfile
+from bn import *
+import nb11_01_figs as F
+T = tempfile.mkdtemp(); fig = {k: f(f"{T}/{k}.png") for k, f in F.ALL.items()}
+N = BNotes("BIOLOGY – XI", "Ch1", class_label="11")
+N.title("Chapter 1 : Living World", "Complete notes for NEET  •  Maharashtra Board (Std XI) topics explained inside each topic")
+N.box("key", "Chapter at a glance", ["<b>Part 1 – What is living?</b> The basic principles of life, and which of them is found in <i>all</i> living beings.", "<b>Part 2 – How do we study so many organisms?</b> The taxonomical aids: herbarium, botanical garden, museum, zoological park, biodiversity park, key, flora, manual, monograph and catalogue.", "<b>Part 3 – How do we protect them?</b> <i>In situ</i> and <i>ex situ</i> conservation.", "<b>NEET weight:</b> usually 1 question. It comes from taxonomical aids, features of living beings, or rules of naming. These are easy marks."])
+
+N.h1("1. Living and Non-living")
+N.para("The Earth is made up of <b>abiotic</b> (non-living) and <b>biotic</b> (living) components. A dog, a mango tree and a bacterium look very different, but we call all of them living. So they must share some properties which a stone or a car does not have. These shared properties are the <b>basic principles of life</b>.")
+N.figure(fig["features"], 15, "The basic principles of life")
+N.box("def", "Biology", "The science that deals with the study of living beings: their structure, working, development, diversity and relations with the surroundings.")
+
+N.h1("2. Basic Principles of Life")
+N.h2("A. Metabolism")
+N.para("To survive, a living being needs energy and many kinds of molecules. It gets both through chemical reactions. All the chemical reactions that take place in the body are together called <b>metabolism</b>.")
+N.figure(fig["metab"], 12.5, "The two sides of metabolism")
+N.tbl([["Point", "Catabolism", "Anabolism"], ["Meaning", "Breaking of complex molecules into simple ones", "Making of complex molecules from simple ones"], ["Energy", "Released", "Used"], ["Example", "Respiration: glucose → CO_2 + H_2O", "Photosynthesis: CO_2 + H_2O → glucose; making proteins from amino acids"], ["Effect on the body", "Loss of mass", "Gain of mass (growth)"]], [3.4, 6.8, 6.8])
+N.bullets(["Metabolism occurs in <b>all</b> living beings, unicellular or multicellular. No non-living object shows it. So it is a <b>defining feature</b> of life, without exception.", "When the body loses its capacity to carry out metabolism, the organism <b>dies</b>."])
+N.box("remember", "Think about it: are reactions in a test tube living?", ["A metabolic reaction can be carried out outside the body, in a cell-free system. This is called an <b><i>in vitro</i></b> reaction (in glass). One inside the body is <b><i>in vivo</i></b>.", "An isolated reaction in a test tube is <b>neither living nor non-living</b>. It is not a living thing, but it is surely a <b>living reaction</b>, because the enzymes and molecules come from living beings."])
+
+N.h2("B. Growth and development")
+N.para("From birth onwards an organism increases in <b>mass</b> and in <b>number of cells</b>. Growth is well controlled: each organ grows at the right time and up to the right size. <b>Development</b> means all the changes in an organism from the zygote up to its death, for example a tadpole becoming a frog.")
+N.figure(fig["growth"], 15, "Growth from outside and growth from inside")
+N.tbl([["Living beings: intrinsic growth", "Non-living objects: extrinsic growth"], ["From inside, by cell division and by adding new protoplasm", "From outside, by material collecting on the surface"], ["Cannot be reversed", "Can be reversed; the sand can be removed"], ["Example: seedling to tree", "Example: sand mound, boulder, mountain, crystal, snowball"]], [8.5, 8.5])
+N.bullets(["In <b>plants</b> growth continues throughout life, because meristems keep on dividing (indeterminate growth). In most <b>animals</b> it stops at a certain age (determinate growth).", "In <b>unicellular organisms</b> cell division means both growth and reproduction. In multicellular organisms the two are different processes.", "A dead organism does not grow. But non-living objects can also increase in mass. So growth <b>alone</b> cannot be used to define life. We must say <i>growth from inside</i>."])
+
+N.h2("C. Ageing")
+N.para("Growth and development do not go on for an unlimited time. At a certain point the molecules, organs and systems begin to lose their effective working, and the body becomes old. This is <b>ageing</b>. It ends in death. Each species therefore has a limited <b>life span</b>.")
+
+N.h2("D. Reproduction")
+N.para("An individual dies, but life has to continue. So an organism produces young ones like itself. This is <b>reproduction</b>. It may be <b>asexual</b> (one parent: fission, budding, spores, fragmentation, regeneration) or <b>sexual</b> (fusion of gametes). It ensures the continuity of the race.")
+N.box("board", "Can reproduction be called an all-inclusive feature of life?", ["<b>No.</b> <b>Mules, sterile worker bees</b> and infertile human couples do not reproduce, but they are living.", "So reproduction is a <b>characteristic</b> of living beings but not a <b>defining</b> one.", "Still, no non-living object can reproduce by itself."])
+
+N.h2("E. Death")
+N.para("Death is the permanent stopping of metabolism. After it there is no growth, no response and no reproduction. Decay is then caused by microbes. So <b>decay is not a property of a living being</b>.")
+
+N.h2("F. Responsiveness (irritability)")
+N.para("A living being senses thermal, chemical, physical or biological changes in its surroundings and responds to them. This is <b>responsiveness</b> or <b>irritability</b>. It is a unique property of living beings.")
+N.bullets(["The leaves of <i>Mimosa</i> (touch-me-not) fold when they are touched. A stem bends towards light. Many plants flower only when the day length is right (photoperiod).", "A bacterium moves away from a harmful chemical. A dog runs towards food.", "This ability to sense the surroundings is also called <b>consciousness</b>. It is present in all organisms, from prokaryotes to humans. So it is a <b>defining feature</b> of life.", "Only human beings have <b>self-consciousness</b>: awareness of oneself."])
+N.box("remember", "Think about it: is a brain dead patient living?", ["Such a patient is in a coma and is kept alive by machines, which replace the work of the heart and lungs. There is no self-consciousness and no chance of recovery.", "The cells still carry out metabolism. So the body is living in the biological sense. But in medicine and in law brain death is taken as the death of the person. That is why the organs can be donated. There is no simple answer, and you should write both sides in the examination."])
+
+N.h2("Cellular organisation and levels of organisation")
+N.para("Every living being is made up of one or more <b>cells</b>. This too is a defining feature. A free-living cell can carry out all the activities of life, but its parts cannot.")
+N.figure(fig["levels"], 16.2, "Levels of biological organisation")
+N.para("The properties of a tissue are not present in its separate cells. They appear because the cells <b>interact</b>. In the same way the properties of an organelle are not found in its molecules. So life is a result of interactions. Living organisms are <b>self-replicating, evolving and self-regulating interactive systems capable of responding to external stimuli</b>.")
+N.tbl([["Feature", "Found in all living beings?", "Found in non-living objects?", "Defining feature?"], ["Metabolism", "Yes", "No", "<b>Yes</b>"], ["Cellular organisation", "Yes", "No", "<b>Yes</b>"], ["Consciousness / responsiveness", "Yes", "No", "<b>Yes</b>"], ["Growth (increase in mass)", "Yes", "Yes, from outside", "No"], ["Reproduction", "No (mule, worker bee)", "No", "No"]], [5, 4.4, 4.4, 3.2])
+N.box("exam", "NEET point", ["“Reductionist biology” tries to explain life with the laws of physics and chemistry (<b>physico-chemical approach</b>).", "“Exclusive feature of living beings” in an option usually means perception of the surroundings, metabolism or cellular organisation. An increase in mass and reproduction are the traps."])
+
+N.h1("3. Diversity and the Need for Systematic Study")
+N.para("About <b>1.7 to 1.8 million</b> species are known and described, and new ones are found every year. No one can study each organism separately. So organisms are identified, named and placed in groups. By studying one member of a group we come to know about the others.")
+N.bullets(["The study tells us the relation between living beings, and between living and non-living things.", "It is important for industries, medicine and agriculture. We must know the correct species before we use it.", "The work needs intensive laboratory and field studies."])
+N.tbl([["Term", "Meaning"], ["Identification", "Finding whether an organism is already known, and which one it is"], ["Nomenclature", "Giving a correct scientific name"], ["Classification", "Placing organisms in convenient groups, on the basis of characters which are easily observed"], ["Characterisation", "Describing the characters of an organism"], ["Taxonomy", "Characterisation + identification + nomenclature + classification"], ["Systematics", "Taxonomy + evolutionary relationships"]], [4, 13])
+N.h2("Naming of organisms, in brief")
+N.para("One plant may have many local names, and one name may be used for many plants. So each organism has one scientific name. Carolus Linnaeus gave the <b>binomial nomenclature</b>: a name with two parts. NEET asks about its rules very often. Details are given in Chapter 2.")
+N.bullets(["Names are generally in <b>Latin</b>, or are Latinised, whatever their origin.", "The first word is the <b>genus</b> (generic name) and starts with a capital letter. The second is the <b>specific epithet</b> and starts with a small letter.", "Handwritten: each word is <b>underlined separately</b>. Printed: in <b><i>italics</i></b>.", "The author’s name is written after it in short, e.g. <i>Mangifera indica</i> Linn.", "Plants were named under the <b>ICBN</b> (International Code of Botanical Nomenclature, now ICN or ICNafp) and animals under the <b>ICZN</b> (International Code of Zoological Nomenclature)."])
+
+N.h1("4. Taxonomical Aids")
+N.box("def", "Taxonomical aids", "Collections of preserved or living organisms, and written records, which help in the identification, naming and classification of organisms.")
+N.figure(fig["aids"], 16, "Taxonomical aids")
+N.h2("4.1 Herbarium")
+N.para("The word <b>herbarium</b> (plural <b>herbaria</b>) was coined by <b>Pitton de Tournefort</b> in his book <i>Elemens</i>. The art of making a herbarium was started by the Italian taxonomist <b>Luca Ghini</b> (1490–1556).")
+N.box("def", "Herbarium", "A collection of dried plant specimens which are pressed, treated and mounted on sheets of standard size, and arranged according to an accepted system of classification.")
+N.figure(fig["steps"], 16.6, "Preparation of a herbarium sheet")
+N.figure(fig["herb"], 10.5, "A herbarium sheet")
+N.box("board", "What is written on the label?", ["The label is at the <b>lower right corner</b> of the sheet.", "It carries the <b>date and place of collection</b>, the scientific name with detailed classification (family), the ecological peculiarities, and the characters of the plant.", "The <b>local names</b> and the <b>name of the collector</b> may be added.", "The <b>height of the plant</b> is not a part of the label information asked in NEET."])
+N.h2("Essentials of a good herbarium (Can you tell?)")
+N.bullets(["The specimen is complete: root, stem, leaves, and also a flower or a fruit.", "It is pressed flat and dried fully, so that fungus does not grow on it. It is treated with a fungicide and insecticide.", "The parts do not overlap. Both surfaces of the leaves can be seen.", "The sheet has the standard size and a complete, correct label.", "The sheets are arranged by family and are kept in a dry place."])
+N.para("<b>Uses:</b> it is a ready reference for identification. A seasonal plant can be studied all the year round. It also shows which plants grew in a place in the past.")
+N.h2("4.2 Botanical gardens")
+N.para("Places where plants of different varieties, collected from different parts of the world, are grown in a scientific and systematic manner. The plants are <b>living</b> (<i>in vivo</i>). Each plant has a label-board with its scientific and common name.")
+N.box("act", "Know these gardens and scientists", ["The <b>first botanical garden</b> of the world was set up in <b>1543</b> at <b>Pisa, Italy</b> by Prof. <b>Luca Ghini</b>.", "The Royal Botanic Garden at <b>Kew, England</b> is known for the largest collection: more than 30,000 kinds of plants and more than 7 million herbarium specimens.", "The Indian Botanic Garden at Howrah (<b>Kolkata</b>) has the Great Banyan tree (<i>Ficus benghalensis</i>), about 255 years old.", "The National Botanical Research Institute (NBRI) is at Lucknow."])
+N.bullets(["Importance: they help in identification and research, save rare and endangered plants (<b><i>ex situ</i> conservation of germplasm</b>), supply seeds, and give beauty and awareness to the public.", "A <b>green house</b> in a botanical garden gives controlled temperature, humidity and light. So plants of other climates, such as orchids and ferns, can be grown there."])
+N.h2("4.3 Museum")
+N.para("Museums are places where collections of <b>preserved</b> plant and animal specimens are kept for study and reference. They are found in schools, colleges and other institutes.")
+N.figure(fig["jar"], 7, "A wet-preserved museum specimen")
+N.tbl([["Method", "Used for"], ["<b>Formalin</b> (10% to 40% formaldehyde) in transparent, labelled jars", "Small animals, plant parts, internal organs"], ["<b>Taxidermy</b>: the skin is removed, treated and stuffed", "Larger animals such as birds and mammals"], ["Dried and pinned in <b>insect boxes</b>", "Insects, after they are collected and killed"], ["Dry collection", "Shells, skeletons of animals"]], [10, 7])
+N.h2("4.4 Zoological parks")
+N.para("A zoo is a place where <b>wild animals are kept in captivity</b>. They are protected by human care, in conditions made as similar as possible to their natural habitat. It is a form of <b><i>ex situ</i></b> conservation. Here we can study the food habits and behaviour of the animals.")
+N.h2("4.5 Biodiversity parks")
+N.para("A biodiversity park is an ecological assemblage of species that form <b>self-sustaining communities on a degraded or barren landscape</b>. Example: the Late Uttamrao Patil Biodiversity Park at Gureghar, <b>Mahabaleshwar</b>. It is the best model for conserving natural heritage in an urban landscape.")
+N.h2("4.6 Key")
+N.box("def", "Key", "A taxonomical aid used to identify plants and animals on the basis of their similarities and dissimilarities. It uses pairs of contrasting characters.")
+N.bullets(["Two contrasting statements make a <b>couplet</b>. One of them is accepted and the other is rejected.", "Each statement in the key is called a <b>lead</b>.", "Keys are generally <b>analytical</b> in nature. Separate keys are needed for each category, such as family, genus and species."])
+N.figure(fig["key"], 15, "A simple dichotomous key for four kinds of vertebrates")
+N.h2("4.7 Flora, manual, monograph and catalogue")
+N.tbl([["Aid", "What it contains", "How to remember"], ["<b>Flora</b>", "The plant life of a particular area at a particular time: habitat, distribution, index of species", "One <b>area</b>, all plants"], ["<b>Manual</b>", "Information and keys for identifying the names of species found in an area", "A <b>handbook</b> to identify"], ["<b>Monograph</b>", "Full information on any <b>one taxon</b> (one selected group)", "<b>Mono</b> = one group"], ["<b>Catalogue</b>", "A complete list of species, with short descriptions", "A <b>list</b>"]], [3, 9, 5])
+N.box("exam", "NEET trap", ["Herbarium = <b>dried</b> plants, never live ones. A botanical garden has <b>living</b> plants. A museum has <b>preserved specimens</b>, not photographs.", "The key is a set of alternate characters. The catalogue is a list."])
+
+N.h1("5. Conservation of Biodiversity")
+N.para("<b>Biodiversity</b> is the degree of variation of life forms in an ecosystem. It is a measure of the <b>health of the ecosystem</b> and keeps it stable. It is being lost at an alarming rate because of <b>population explosion</b> and <b>over-exploitation of resources</b>. Conservation means slowing down, stopping or even reversing this loss.")
+N.figure(fig["situ"], 15.5, "Two methods of conservation")
+N.tbl([["Point", "<i>In situ</i> conservation", "<i>Ex situ</i> conservation"], ["Place", "In the natural habitat (on site)", "Away from the natural habitat (off site)"], ["What is protected", "The whole ecosystem with all its species", "Selected threatened species"], ["Evolution", "Continues naturally", "Is limited"], ["Examples", "National park, sanctuary, biosphere reserve, sacred grove", "Zoo, botanical garden, seed bank, safari park"]], [3.4, 6.8, 6.8])
+N.h2("Why does the loss of biodiversity matter?")
+N.bullets(["<b>Moral reason:</b> we share the planet with many other organisms and have no right to harm them.", "<b>Practical reason:</b> loss of one kind of organism can disturb the whole ecosystem. Food, medicine and raw materials are also lost."])
+N.box("key", "Do you know? Sacred groves (devrai)", "When the plants of a forest locality are conserved in the name of a holy place, it is called a <b>sacred grove</b>. IUCN also recognises them as sacred natural sites. They are an example of <b><i>in situ</i></b> conservation by the people.")
+N.box("act", "Know the scientist: Dr. S. P. Agharkar", ["A leading botanist of India, born in November 1884 at Malvan, Maharashtra.", "He explored the biodiversity of the Western Ghats and found a <b>freshwater jellyfish</b>, which was known only from Africa until then. The finding was published in the journal <i>Nature</i> in 1912.", "The <b>Agharkar Research Institute (ARI), Pune</b> is named after this scientist."])
+N.h2("Find out: laws and projects")
+N.bullets(["<b>Laws in India:</b> Wild Life (Protection) Act 1972, Forest (Conservation) Act 1980, Environment (Protection) Act 1986, Biological Diversity Act 2002.", "<b>Joining rivers or building long roads</b> breaks forests into small pieces (fragmentation), blocks the paths of animals, and brings alien species to new places.", "<b>Bauxite mining in the Western Ghats</b> removes the top soil of the plateaus. The black panther, <i>Ceropegia</i> species and <i>Eriocaulon</i> species lose their habitat. Many of them are endemic, so they are found nowhere else."])
+
+N.h1("6. Exercise Answers")
+N.h2("Q1. Choose the correct option")
+N.qa([("A. Which is not a property of a living being?", "(b) Decay. It occurs after death."), ("B. A strictly seasonal plant is to be studied in the laboratory. Which is best suited?", "(a) Herbarium. The pressed plant is available in all seasons."), ("C. Two cockroaches are found. Which life property tells whether they are alive or dead?", "(c) Irritability. If touched, a living cockroach moves at once.")])
+N.h2("Q2. Distinguish between botanical garden, zoological park and biodiversity park")
+N.tbl([["Point", "Botanical garden", "Zoological park", "Biodiversity park"], ["Organisms", "Living plants", "Living wild animals", "Plants and animals living together"], ["Purpose", "Reference, research, education, saving rare plants", "Protection, study of behaviour, recreation", "To bring back a natural community on degraded land"], ["Condition", "Grown and cared for by people", "In captivity", "Self-sustaining"], ["Example", "Kew; Kolkata", "Jijamata Udyan, Mumbai", "Gureghar, Mahabaleshwar"]], [2.6, 4.8, 4.8, 4.8])
+N.h2("Q3. Answer the following")
+N.qa([("A. Why should Humboldt penguins at Jijamata Udyan be acclimatised?", "They come from the cool coasts of Chile and Peru. Mumbai is hot and humid, with other microbes and other food. If they are not made used to the change slowly, in a cooled enclosure, they may fall ill or die. Acclimatisation lets their metabolism and behaviour adjust."), ("B. Riya found a peculiar plant in Himachal Pradesh. How can she show it to her teacher?", "She can take clear photographs with details of the place and habitat, collect a small twig with leaves and flowers (if the plant is not protected), and press it to make a herbarium sheet with a full label. The teacher can identify it with a key, flora or manual, or compare it with a herbarium."), ("C. Why are tourists in the Andamans not allowed to collect shells?", "Shells are homes for animals such as hermit crabs, and give calcium carbonate back to the sea and beach. Some still hold living molluscs. Mass collection would harm the coastal ecosystem and rare species."), ("D. Why is there a green house in botanical gardens?", "To grow plants of other climates under controlled temperature, humidity and light, and to protect tender seedlings and rare plants."), ("E. What are in situ and ex situ conservation?", "See section 5: <i>in situ</i> is conservation in the natural habitat; <i>ex situ</i> is conservation outside it.")])
+N.h2("Q4. Short notes")
+N.qa([("A. Role of human beings in biodiversity conservation", ["Human beings cause most of the loss: deforestation, pollution, hunting, alien species, climate change. They are also the only species that can repair it.", "They can set up protected areas, zoos and gene banks, make and follow laws, protect sacred groves, plant native trees, use resources with care, and spread awareness."]), ("B. Importance of botanical gardens", "They keep living plants for reference and research, save endangered plants <i>ex situ</i>, introduce new useful plants, supply seeds, and give education and recreation.")])
+N.h2("Q5. How can you, as an individual, prevent the loss of biodiversity?")
+N.bullets(["Plant native trees; do not pluck rare plants or disturb nests.", "Do not buy ivory, fur, shells, corals or wild pets.", "Save water, paper and electricity. Avoid single use plastic and excess pesticides.", "Do not release alien species in ponds and forests.", "Join tree plantation and wildlife week programmes, and tell others."])
+N.h2("Can you tell? and Can you recall?")
+N.qa([("How can we study a large number of organisms at a glance?", "By taxonomical aids: herbaria, museums, gardens and zoos hold many organisms at one place."), ("Do all organisms prepare their own food?", "No. Only autotrophs (green plants, algae, some bacteria) do so. Animals, fungi and most bacteria are heterotrophs."), ("Which feature is all-inclusive? Why?", "Metabolism (with cellular organisation and responsiveness). It occurs in every living being and in no non-living object."), ("Why should we visit botanical gardens, museums and zoos?", "To see living and preserved organisms closely, to learn their names and habits, and to understand the need for conservation.")])
+
+N.h1("7. Quick Revision")
+N.tbl([["Fact", "Answer"], ["Word ‘herbarium’ coined by", "Pitton de Tournefort (book <i>Elemens</i>)"], ["Art of herbarium; first botanical garden (Pisa, 1543)", "Luca Ghini"], ["Largest botanical collection", "Kew, England"], ["Position of the herbarium label", "Lower right corner"], ["Stuffing of birds and mammals", "Taxidermy"], ["Preservative in museum jars", "Formalin"], ["Statement in a key; pair of statements", "Lead; couplet"], ["One area; one group", "Flora; monograph"], ["Living but not reproducing", "Mule, sterile worker bee"], ["Self-consciousness", "Only in human beings"], ["Growth from inside; from outside", "Intrinsic (living); extrinsic (non-living)"], ["Sacred grove", "<i>In situ</i> conservation"]], [8.5, 8.5])
+
+N.pyqs("B11_01", [
+    ("P15", 1, "Perception of events is shown only by living beings. Non-living things can increase in mass. An isolated reaction <i>in vitro</i> is not a living being."),
+    ("P20", 1, "Every living being interacts with its surroundings and evolves. Mules do not reproduce, and objects can also ‘grow’ or move."),
+    ("P19", 4, "Atoms are common to all matter. Biological organisation begins with the submicroscopic molecular level, and then come organelles and cells."),
+    ("P4", 3, "Reductionist biology explains life through physics and chemistry: a physico-chemical approach."),
+    ("P12", 3, "A: Ernst Mayr gave the biological species concept. D: a unicellular organism reproduces by dividing, which is also its growth. Binomial naming was given by Linnaeus."),
+    ("P21", 4, "Members of one species interbreed freely and give fertile offspring. Similar genes, looks or chromosome number do not prove it."),
+    ("2013-92", 3, "A museum has preserved specimens of plants and animals, not a collection of photographs."),
+    ("2018-133", 4, "Herbarium: dried, pressed plants (iii). Key: list of alternate characters (iv). Museum: preserved plants and animals (i). Catalogue: list of species (ii).", {"q": "Match Column I with Column II and select the correct option:", "m": [["Column I", "Column II"], ["a. Herbarium", "(i) A place having a collection of preserved plants and animals"], ["b. Key", "(ii) A list that enumerates methodically all the species found in an area, with brief description aiding identification"], ["c. Museum", "(iii) A place where dried and pressed plant specimens mounted on sheets are kept"], ["d. Catalogue", "(iv) A booklet containing a list of characters and their alternates, helpful in identification of various taxa"]], "w": [4, 13], "o": ["a-ii, b-iv, c-iii, d-i", "a-iii, b-ii, c-i, d-iv", "a-i, b-iv, c-iii, d-ii", "a-iii, b-iv, c-i, d-ii"]}),
+    ("P9", 1, "A herbarium houses <b>dried and pressed</b> plants, not live specimens."),
+    ("P10", 4, "The label has the date, place, names and collector. The height of the plant is not given on it."),
+    ("P988", 2, "The main scientific role of a botanical garden is <i>ex situ</i> conservation of germplasm. The other options are minor uses, or are not true."),
+    ("2013-133", 3, "Shifting (jhum) cultivation destroys forest. The other three conserve plants outside their habitat."),
+    ("2019-97", 3, "A botanical garden is <i>ex situ</i>. The other three protect species in their own habitat."),
+    ("2018-154", 2, "Sacred groves protect plants in their natural place, so they are <i>in situ</i>."),
+    ("P963", 2, "National park: natural habitat (<i>in situ</i>). Botanical garden: away from it (<i>ex situ</i>)."),
+    ("P3", 4, "It is the reverse: the first word is the genus and the second is the specific epithet."),
+    ("P13", 1, "The names must be in Latin (or Latinised), not in any language."),
+    ("P6", 1, "The generic name comes first and the specific epithet second. The system was given by Carolus Linnaeus."),
+    ("2019-180", 2, "The author’s name is written in short after the specific epithet: Linn. The epithet starts with a small letter.", {"o": ["<i>Mangifera indica</i> Car. Linn.", "<i>Mangifera indica</i> Linn.", "<i>Mangifera indica</i>", "<i>Mangifera Indica</i>"]}),
+    ("P14", 2, "<i>Musca domestica</i> is the house fly. The tiger is <i>Panthera tigris</i>. <i>E. coli</i> is <i>Escherichia coli</i>. <i>Plasmodium falciparum</i> causes the most serious malaria.", {"o": ["<i>Musca domestica</i> – the common house lizard, a reptile", "<i>Plasmodium falciparum</i> – a protozoan pathogen causing the most serious type of malaria", "<i>Felis tigris</i> – the Indian tiger, well protected in Gir forests", "<i>E. coli</i> – full name <i>Entamoeba coli</i>, a commonly occurring bacterium in human intestine"]}),
+])
+finish(N, "B11_Ch01_Living_World", "Living World", "metabolism;catabolism;anabolism;growth;ageing;reproduction;mules;irritability;in vitro;brain dead;Herbarium;Pitton de Tournefort;Luca Ghini;label;Botanical gardens;Kew;Pisa;banyan;Museum;Formalin;Taxidermy;insect boxes;Zoological parks;Biodiversity parks;Mahabaleshwar;Key;lead;couplet;Flora;Manual;Monograph;Catalogue;In situ;Ex situ;Sacred grove;IUCN;Agharkar;jellyfish;green house;penguins;Bauxite;self-consciousness;health of the ecosystem".split(";"))

@@ -98,3 +98,4 @@ Algebra/Geometry = 1003000608/609 (check which), Chemistry XI = 1103030414, Chem
 | P12 | 14 Dual Nature of Radiation and Matter | done (Physics XII; 15 pp, 18 figs, exercise solved) |
 | P12 | 15 Structure of Atoms and Nuclei | done (Physics XII; 19 pp, 22 figs, exercise solved) |
 | P12 | 16 Semiconductor Devices | done (Physics XII; 18 pp, 28 figs, exercise solved) |
+| B11 | 1 Living World | done (Biology XI; NEET-focused; 14 pp, 10 figs, exercise + 20 NEET PYQs) |
