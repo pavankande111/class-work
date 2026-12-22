@@ -3,6 +3,8 @@ import os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from opt import *
 W, PI = 7.2, np.pi
+_ang = ang
+def ang(ax, c, r, a1, a2, s="", k=0, **kw): _ang(ax, c, r, a1, a2, s, (k or r) / r, **kw)   # k = distance of the label from c
 def dash(ax, *p, c=GREY, lw=1.0, z=1): L(ax, *p, c=c, ls="--", lw=lw, z=z)
 def pl(ax, x, y, c=BLUE, lw=2.2, ls="-", z=3): ax.plot(x, y, color=c, lw=lw, ls=ls, zorder=z)
 def arc(ax, c, r, a1, a2, col=BLUE, lw=1.5, ls="-", z=2): t = np.radians(np.linspace(a1, a2, 80)); pl(ax, c[0] + r * np.cos(t), c[1] + r * np.sin(t), col, lw, ls, z)
@@ -28,7 +30,7 @@ def wavefronts(path):
 
 
 def huygens(path):
-    fig, ax = canvas(W, None, (0, 15.4), (-3.6, 3.0)); x = 2.6; R = .9; L(ax, (x, -2.4), (x, 2.4), c=BLUE, lw=2.4); L(ax, (x + R, -2.4), (x + R, 2.4), c=RED, lw=2.4)
+    fig, ax = canvas(W, None, (0, 15.4), (-3.8, 3.0)); x = 2.6; R = .9; L(ax, (x, -2.4), (x, 2.4), c=BLUE, lw=2.4); L(ax, (x + R, -2.4), (x + R, 2.4), c=RED, lw=2.4)
     for y in np.linspace(-2, 2, 6): dot(ax, (x, y), r=4.5); arc(ax, (x, y), R, -90, 90, GREEN, 1.3)
     for y in (-1.6, 0, 1.6): V(ax, (x + R + .1, y), (x + R + 1.3, y), INK, 1.6, ms=10)
     for a, y in (("B", 2.7), ("A", -2.7)): T(ax, x, y, a); T(ax, x + R, y, a + "′")
@@ -85,7 +87,7 @@ def polaroid(ax, x, y, h, w=.55, a=90, s=""):
 def unpol(path):
     fig, ax = canvas(5.6, None, (0, 11.2), (-1.9, 1.7)); star(ax, 2.6, .2, 1.2, n=6); dot(ax, (2.6, .2)); T(ax, 2.6, -1.5, "(a) unpolarized light", fs=10.5); V(ax, (7.2, .2), (9.6, .2), BLUE, 2.2, style="<|-|>"); dot(ax, (8.4, .2)); T(ax, 8.4, -1.5, "(b) plane polarized light", fs=10.5); T(ax, 9.9, .55, "$\\vec{E}$", BLUE, 13); T(ax, 4.15, .55, "$\\vec{E}$", BLUE, 13); return save(fig, path)
 def polar(path):
-    fig, ax = canvas(W, None, (0, 15.6), (-2.7, 2.6)); circ(ax, (1.2, .1), .55, fc="#FFE9A3", ec=INK, lw=1.6); rect(ax, .95, -.85, .5, .5, fc=LGR); T(ax, 1.2, -1.3, "source", fs=10); L(ax, (1.8, .1), (14.4, .1), c=ORANGE, lw=1.4, z=1); V(ax, (14.2, .1), (15.0, .1), ORANGE, 1.6); star(ax, 3.4, .1, .85); T(ax, 3.4, 1.6, "unpolarized\n$I_0$", fs=10.5); polaroid(ax, 5.8, .1, 1.5, s="polarizer"); V(ax, (5.8, 1.6), (5.8, 2.4), RED, 1.6, ms=9); T(ax, 7.4, 2.2, "polarizing axis", RED, 9.8); V(ax, (8.0, -.8), (8.0, 1.0), BLUE, 2.2, style="<|-|>"); T(ax, 8.6, -1.1, "polarized\n$I_0/2$", fs=10.5); 
+    fig, ax = canvas(W, None, (0, 15.6), (-2.7, 2.6)); circ(ax, (1.2, .1), .55, fc="#FFE9A3", ec=INK, lw=1.6); rect(ax, .95, -.85, .5, .5, fc=LGR); T(ax, 1.2, -1.3, "source", fs=10); L(ax, (1.8, .1), (14.4, .1), c=ORANGE, lw=1.4, z=1); V(ax, (14.2, .1), (15.0, .1), ORANGE, 1.6); star(ax, 3.4, .1, .85); T(ax, 3.4, 1.6, "unpolarized\n$I_0$", fs=10.5); polaroid(ax, 5.8, .1, 1.5, s="polarizer"); V(ax, (5.8, 1.6), (5.8, 2.4), RED, 1.6, ms=9); T(ax, 7.4, 2.2, "polarizing axis", RED, 9.8); V(ax, (8.0, -.8), (8.0, 1.0), BLUE, 2.2, style="<|-|>"); T(ax, 8.6, -1.5, "polarized\n$I_0/2$", fs=10.5); 
     poly(ax, [(10.2, -1.5), (12.6, -1.5), (12.6, 1.7), (10.2, 1.7)], fc="#E3EEFB", ec=BLUE, lw=1.4, z=0); x = np.linspace(10.2, 12.6, 80); pl(ax, x, .1 + 1.1 * np.sin(2 * PI * (x - 10.2) / 1.2), BLUE, 2); poly(ax, [(10.0, -.35), (12.2, -.35), (13.0, .45), (10.8, .45)], fc="#F7D9A8", ec=ORANGE, lw=1.3, z=1, ls="--"); T(ax, 11.4, 2.1, "plane of vibration ABCD", BLUE, 9.8); T(ax, 11.6, -2.0, "plane of polarization\n(perpendicular to it)", ORANGE, 9.8); return save(fig, path)
 def malus(path):
     fig, ax = canvas(W, None, (0, 15.8), (-2.6, 2.4)); L(ax, (.6, 0), (15.2, 0), c=ORANGE, lw=1.4, z=1); V(ax, (14.8, 0), (15.5, 0), ORANGE, 1.6); star(ax, 1.5, 0, .85); T(ax, 1.5, -1.5, "$I_0$", fs=13)
@@ -100,7 +102,7 @@ def pol(ax, p, q, arrows=True, dots=True, n=5, c=RED):
         if dots: dot(ax, m + (.1 * (q - p) / n if arrows else 0), c=INK, r=4)
 def brewster(path):
     fig, ax = canvas(W, None, (0, 16.0), (-3.7, 3.6)); O = np.array((4.2, 0)); rect(ax, .6, -3.0, 7.2, 3.0, fc="#D9DDE3", ec="none", z=0); L(ax, (.6, 0), (7.8, 0), lw=2); tb = np.degrees(np.arctan(1.5)); a, b = np.radians(tb), np.radians(90 - tb); P = O - 3.7 * np.array((np.sin(a), -np.cos(a))); Q = O + 3.7 * np.array((np.sin(a), np.cos(a))); R = O + 3.3 * np.array((np.sin(b), -np.cos(b))); dash(ax, (4.2, 3.0), (4.2, -2.6), c=INK)
-    mid(ax, P, O, at=.95); mid(ax, O, Q, at=.97); mid(ax, O, R, at=.97); pol(ax, P, O); pol(ax, O, Q, arrows=False); pol(ax, O, R, n=4); ang(ax, O, 1.0, 90, 90 + tb, "$\\theta_B$", 1.45); ang(ax, O, 1.0, 90 - tb, 90, "$\\theta_B$", 1.45); ang(ax, O, 1.0, -90, -90 + 90 - tb, "$\\theta_r$", 1.5); ang(ax, O, .5, 270 + 90 - tb, 360 + 90 - tb, "", .5, col=GREEN); T(ax, 5.5, -.35, "90°", GREEN, 10); T(ax, 1.5, 2.95, "unpolarized", fs=9.8); T(ax, 6.9, 2.95, "reflected: plane\npolarized", fs=9.8); T(ax, 6.5, -2.4, "refracted: partly\npolarized", fs=9.8); T(ax, 1.3, .3, "$n_1$", fs=12); T(ax, 1.3, -.4, "$n_2$", fs=12); T(ax, 4.2, -3.4, "(a) reflection at Brewster’s angle", fs=10.5)
+    mid(ax, P, O, at=.95); mid(ax, O, Q, at=.97); mid(ax, O, R, at=.97); pol(ax, P, O); pol(ax, O, Q, arrows=False); pol(ax, O, R, n=4); ang(ax, O, 1.0, 90, 90 + tb, "$\\theta_B$", 1.45); ang(ax, O, 1.0, 90 - tb, 90, "$\\theta_B$", 1.45); ang(ax, O, 1.0, -90, -90 + 90 - tb, "$\\theta_r$", 1.5); ang(ax, O, .5, 270 + 90 - tb, 360 + 90 - tb, "", .5, col=GREEN); T(ax, 5.5, -.35, "90°", GREEN, 10); T(ax, 1.5, 2.95, "unpolarized", fs=9.8); T(ax, 6.9, 2.95, "reflected: plane\npolarized", fs=9.8); T(ax, 2.3, -2.3, "refracted: partly\npolarized", fs=9.8); T(ax, 1.3, .3, "$n_1$", fs=12); T(ax, 1.3, -.4, "$n_2$", fs=12); T(ax, 4.2, -3.4, "(a) reflection at Brewster’s angle", fs=10.5)
     M = np.array((12.4, .6)); circ(ax, M, .22, fc=LR, ec=INK); T(ax, 13.9, .1, "air molecule", fs=9.8); L(ax, (8.9, .6), (12.1, .6), c=RED, lw=1.6); mid(ax, (9.2, .6), (12.1, .6), at=.9); pol(ax, (8.9, .6), (12.2, .6), n=4); mid(ax, (12.4, .3), (12.4, -2.4), at=.95); pol(ax, (12.4, .4), (12.4, -2.4), arrows=False, n=4); ang(ax, M, .7, 270, 360, "90°", 1.15) if 0 else None; T(ax, 10.2, 1.35, "sunlight (unpolarized)", fs=9.8); T(ax, 14.1, -1.6, "scattered at 90°:\nplane polarized", fs=9.8); T(ax, 12.2, -3.4, "(b) scattering", fs=10.5); return save(fig, path)
 
 
@@ -127,8 +129,8 @@ def ydse(path):
     for a, b in ((2.6, d / 2 + .12), (d / 2 - .12, -d / 2 + .12), (-d / 2 - .12, -2.6)): L(ax, (xb, a), (xb, b), lw=4.5, z=6)
     T(ax, xb, 2.95, "A", fs=11); T(ax, xb, -2.95, "B", fs=11); lam = .5; f = 1.02
     for y, n in ((d / 2, "$S_1$"), (-d / 2, "$S_2$")):
-        for k in range(1, 12): arc(ax, (xb, y), k * lam, -38, 38, BLUE, .7, "-", 1); arc(ax, (xb, y), (k - .5) * lam, -38, 38, GREY, .5, "--", 1)
-        T(ax, xb - .42, y + .32 * np.sign(y), n, fs=11)
+        for k in range(1, 12): arc(ax, (xb, y), k * lam, -31, 31, BLUE, .7, "-", 1); arc(ax, (xb, y), (k - .5) * lam, -31, 31, GREY, .5, "--", 1)
+        T(ax, xb - .5, y + .32 * np.sign(y), n, fs=11, bg="white")
     L(ax, (xs, -2.9), (xs, 2.9), lw=3); T(ax, xs, 3.15, "P", fs=11); T(ax, xs, -3.15, "Q", fs=11); Wf = 1.12; O = np.array((xb, 0))
     for k in (-2, -1, 0, 1, 2): L(ax, (xb + .7, k * Wf * .7 / 6.4), (xs, k * Wf), c=GREEN, lw=1.7); T(ax, xs + .6, k * Wf, "Max", GREEN, 9.5)
     for k in (-1.5, -.5, .5, 1.5): dash(ax, (xb + .7, k * Wf * .7 / 6.4), (xs, k * Wf), c=RED, lw=1.2); T(ax, xs + .6, k * Wf, "Min", RED, 9.5)
@@ -145,7 +147,7 @@ def geom(path):
 
 def intens(path):
     fig, ax = canvas(6.8, None, (-7.6, 8.2), (-1.2, 4.0)); x = np.linspace(-7, 7, 500); Wf = 2.3; V(ax, (-7.2, 0), (7.6, 0), INK, 1.5, ms=10); V(ax, (0, 0), (0, 3.6), INK, 1.5, ms=10); pl(ax, x, 2.6 * np.cos(PI * x / Wf)**2, RED, 2.4); dash(ax, (-7, 2.6), (7, 2.6)); dash(ax, (-7, 1.3), (7, 1.3), c=BLUE); T(ax, .55, 2.9, "$4I_0$", fs=12); T(ax, 7.7, 1.3, "$2I_0$", BLUE, 11); T(ax, .3, 3.7, "I")
-    for k in range(-2, 3): T(ax, k * Wf, -.4, f"{k}W" if abs(k) > 1 else ("0" if k == 0 else "W" if k == 1 else "–W"), fs=10)
+    for k in range(-2, 3): T(ax, k * Wf, -.4, f"{k}W".replace("-", "–") if abs(k) > 1 else ("0" if k == 0 else "W" if k == 1 else "–W"), fs=10)
     T(ax, 7.4, -.4, "y", fs=11); T(ax, 0, -.95, "y = nW: bright (φ = 2nπ);   midway: dark (φ = odd multiple of π)", fs=9.8); return save(fig, path)
 
 
@@ -156,7 +158,7 @@ def film(path):
 
 
 def lloyd(path):
-    fig, ax = canvas(6.8, None, (-1.6, 13.6), (-2.0, 3.9)); Sx, sx = 1.0, 11.0; S, V1 = (0, Sx), (0, -Sx); m1, m2 = 2.8, 7.2; y1, y2 = Sx * (sx - m1) / m1, Sx * (sx - m2) / m2; rect(ax, m1, -.22, m2 - m1, .2, fc=GREY); poly(ax, [(sx, y2), (sx, y1), (0, 0)], fc="none", ec="none"); L(ax, (sx, -1.4), (sx, 3.5), lw=3)
+    fig, ax = canvas(6.8, None, (-2.2, 13.6), (-2.0, 3.9)); Sx, sx = 1.0, 11.0; S, V1 = (0, Sx), (0, -Sx); m1, m2 = 2.8, 7.2; y1, y2 = Sx * (sx - m1) / m1, Sx * (sx - m2) / m2; rect(ax, m1, -.22, m2 - m1, .2, fc=GREY); poly(ax, [(sx, y2), (sx, y1), (0, 0)], fc="none", ec="none"); L(ax, (sx, -1.4), (sx, 3.5), lw=3)
     for m, y in ((m1, y1), (m2, y2)): mid(ax, S, (m, 0), RED); mid(ax, (m, 0), (sx, y), RED); dash(ax, V1, (m, 0), c=RED)
     for y in (y1, y2): mid(ax, S, (sx, y), BLUE)
     img(ax, np.repeat((np.cos(np.linspace(0, 6 * PI, 200))**2)[:, None], 6, 1), sx + .15, sx + 1.0, y2, y1, "Greys_r"); dot(ax, S, r=8); circ(ax, V1, .12, fc="white"); T(ax, -.75, 1.35, "source S", fs=10); T(ax, -.6, -1.45, "virtual source S′", fs=10); T(ax, 5, -.65, "plane mirror", fs=10); T(ax, sx, -1.7, "screen", fs=10); T(ax, 12.7, 3.3, "fringes", fs=9.8); T(ax, 4.6, 2.6, "direct light", BLUE, 10); T(ax, 9.2, -.4, "reflected light", RED, 10); return save(fig, path)
@@ -173,7 +175,7 @@ def biprism(path):
 def plate(path):
     fig, ax = canvas(6.0, None, (-1.4, 11.0), (-2.4, 3.2)); D, d, y = 8.6, 2.2, 1.8
     for a, b in ((2.4, d / 2 + .1), (d / 2 - .1, -d / 2 + .1), (-d / 2 - .1, -1.9)): L(ax, (0, a), (0, b), lw=4.5)
-    L(ax, (D, -1.9), (D, 2.9), lw=3); rect(ax, .3, .6, .4, 1.3, fc="#BFD9F0", z=4); T(ax, 1.5, 2.45, "plate: thickness t, index n", BLUE, 9.8); L(ax, (0, d / 2), (D, y), c=RED, lw=2); L(ax, (0, -d / 2), (D, y), c=RED, lw=2); dash(ax, (0, 0), (D, 0), c=INK); T(ax, -.55, d / 2, "$S_1$", fs=12); T(ax, -.55, -d / 2, "$S_2$", fs=12); T(ax, D + .45, 0, "O′", fs=11); T(ax, D + 1.3, y + .55, "P: new central\nfringe", GREEN, 9.8); dim(ax, (D + .9, 0), (D + .9, y), "y"); dim(ax, (0, -2.15), (D, -2.15), "D"); return save(fig, path)
+    L(ax, (D, -1.9), (D, 2.9), lw=3); rect(ax, .3, .6, .4, 1.3, fc="#BFD9F0", z=4); T(ax, 3.1, 2.45, "plate: thickness t, index n", BLUE, 9.8); L(ax, (0, d / 2), (D, y), c=RED, lw=2); L(ax, (0, -d / 2), (D, y), c=RED, lw=2); dash(ax, (0, 0), (D, 0), c=INK); T(ax, -.55, d / 2, "$S_1$", fs=12); T(ax, -.55, -d / 2, "$S_2$", fs=12); T(ax, D + .45, 0, "O′", fs=11); T(ax, D + 1.3, y + .55, "P: new central\nfringe", GREEN, 9.8); dim(ax, (D + .9, 0), (D + .9, y), "y"); dim(ax, (0, -2.15), (D, -2.15), "D"); return save(fig, path)
 
 
 def fraun(path):
@@ -182,14 +184,14 @@ def fraun(path):
     for x in (4.0, 4.4, 4.8): L(ax, (x, -1.6), (x, 1.6), c=BLUE, lw=1.4)
     L(ax, (xs, 2.3), (xs, a), lw=4.5); L(ax, (xs, -a), (xs, -2.3), lw=4.5); L(ax, (xp, -2.3), (xp, 2.6), lw=3); th = .27
     for y in (a - .1, 0, -a + .1): L(ax, (xs, y), (x2, y), (xp, 0), c=RED, lw=1.4); L(ax, (xs, y), (x2, y + th * (x2 - xs)), (xp, th * (xp - x2) + .0), c=BLUE, lw=1.4)
-    T(ax, xs - .3, a + .35, "A", fs=11); T(ax, xs - .3, -a - .3, "B", fs=11); T(ax, xs - .3, .0, "O", fs=10); T(ax, xp + .5, 0, "$P_0$", fs=12); T(ax, xp + .4, th * (xp - x2), "P", fs=11); T(ax, 3.2, -2.35, "lens", fs=9.8); T(ax, xs, -2.65, "slit", fs=9.8); T(ax, 7.0, 2.3, "lens", fs=9.8); T(ax, xp, -2.65, "screen", fs=9.8); dim(ax, (x2, -2.2), (xp, -2.2), "F = D (D >> a)"); return save(fig, path)
+    T(ax, xs + .35, a + .5, "A", fs=11); T(ax, xs + .35, -a - .55, "B", fs=11); T(ax, xs - .3, .0, "O", fs=10); T(ax, xp + .5, 0, "$P_0$", fs=12); T(ax, xp + .4, th * (xp - x2), "P", fs=11); T(ax, 3.2, -2.35, "lens", fs=9.8); T(ax, xs, -2.65, "slit", fs=9.8); T(ax, 7.0, 2.3, "lens", fs=9.8); T(ax, xp, -2.65, "screen", fs=9.8); dim(ax, (x2, -2.2), (xp, -2.2), "F = D (D >> a)"); return save(fig, path)
 
 
 def slit(path):
     fig, ax = canvas(6.4, None, (-2.6, 10.0), (-3.6, 4.8)); a = 4.4; th = 22; u = np.array((np.cos(np.radians(th)), np.sin(np.radians(th)))); A, B, O = np.array((0, a / 2)), np.array((0, -a / 2)), np.array((0, 0.)); L(ax, (0, 3.6), A, lw=5); L(ax, B, (0, -3.4), lw=5)
     for p, l in ((A, 5.4), (O, 7.2), (B, 8.8), ((0, a / 4), 6.2), ((0, -a / 4), 8.0)): p = np.array(p); e = p + l * u; V(ax, p, e, RED if p[1] in (a / 2, 0, -a / 2) else ORANGE, 1.9 if p[1] in (a / 2, 0, -a / 2) else 1.2)
     C = B + a * np.sin(np.radians(th)) * u; L(ax, A, C, c=BLUE, lw=2); K = (A + C) / 2; right(ax, C, A - C, -u, .3) if 0 else None; w = unit(A - C); L(ax, C + .3 * w, C + .3 * w - .3 * u, C - .3 * u, c=INK, lw=1.2); dash(ax, O, (6.4, 0), c=INK); ang(ax, O, 3.0, 0, th, "θ", 3.4); ang(ax, A, 1.5, -90, -90 + th, "θ", 1.85, col=BLUE)
-    for p, s in ((A + (-.35, -.1), "A"), (B + (-.35, .1), "B"), (O + (-.35, 0), "O"), ((-.38, a / 4), "G"), ((-.38, -a / 4), "H"), (C + (.28, -.35), "C"), (K + (.3, -.35), "K")): T(ax, *p, s, fs=11)
+    for p, s in ((A + (-.35, -.1), "A"), (B + (-.35, .1), "B"), (O + (-.35, 0), "O"), ((-.38, a / 4), "G"), ((-.38, -a / 4), "H"), (C + (.28, -.35), "C"), (K + (.33, -.33), "K")): T(ax, *p, s, fs=11, bg="white")
     dim(ax, (-1.4, -a / 2), (-1.4, a / 2), "a"); T(ax, 7.5, -1.9, "path difference between\nextreme rays BC = a sin θ", BLUE, 9.8); T(ax, 7.6, 4.3, "to P", RED, 10); T(ax, 7.2, 0, "to $P_0$", fs=11) if 0 else T(ax, 6.9, 0, "$P_0$", fs=11); return save(fig, path)
 
 
@@ -205,7 +207,7 @@ def patterns(path):
 def rayleigh(path):
     fig, ax = canvas(W, None, (0, 16.0), (-1.1, 6.4)); x = np.linspace(-9, 9, 260); X, Y = np.meshgrid(x, np.linspace(-7, 7, 200))
     for x0, s, n in ((2.7, 2.2, "(a) unresolved"), (8.0, 3.832, "(b) just resolved"), (13.3, 7.0, "(c) well resolved")):
-        Z = airy(np.hypot(X - s / 2, Y)) + airy(np.hypot(X + s / 2, Y)); img(ax, np.clip(Z / Z.max(), 0, 1)**.6, x0 - 2.4, x0 + 2.4, 2.55, 2.55 + 4.8 * 14 / 18, "gray"); k = 4.8 / 18; a, b = airy(x - s / 2), airy(x + s / 2); m = 1.9; pl(ax, x0 + k * x, m * a, BLUE, 1.6); pl(ax, x0 + k * x, m * b, GREEN, 1.6); pl(ax, x0 + k * x, m * (a + b), RED, 1.8, "--"); L(ax, (x0 - 2.4, 0), (x0 + 2.4, 0), lw=1.3); T(ax, x0, -.65, n, fs=10.5)
+        Z = airy(np.hypot(X - s / 2, Y)) + airy(np.hypot(X + s / 2, Y)); img(ax, np.clip(Z / Z.max(), 0, 1)**.6, x0 - 2.4, x0 + 2.4, 2.55, 2.55 + 4.8 * 14 / 18, "gray"); k = 4.8 / 18; a, b = airy(x - s / 2), airy(x + s / 2); m = 1.25; pl(ax, x0 + k * x, m * a, BLUE, 1.6); pl(ax, x0 + k * x, m * b, GREEN, 1.6); pl(ax, x0 + k * x, m * (a + b), RED, 1.8, "--"); L(ax, (x0 - 2.4, 0), (x0 + 2.4, 0), lw=1.3); T(ax, x0, -.65, n, fs=10.5)
         if n[1] == "b": dash(ax, (x0 + k * s / 2, 0), (x0 + k * s / 2, 2.4), c=INK)
     return save(fig, path)
 
@@ -233,7 +235,7 @@ def tele(path):
         q = (xs, -g * th * (xs - xl))
         for y in (-1.7, 0, 1.7): p = (0, y + g * th * xl); L(ax, p, (xl, y), q, c=c, lw=1.5); mid(ax, p, (xl, y), c, at=.4, lw=1.5)
         circ(ax, q, abs(2 * q[1]) , fc="none", ec=c, lw=1.4) if 0 else None; dot(ax, q, c=c, r=7); T(ax, xs + .5, q[1], n, c, 12)
-    T(ax, xl, 2.4, "A", fs=11); T(ax, xl, -2.4, "B", fs=11); T(ax, -.1, -2.75, "parallel light from two stars", fs=9.8); ang(ax, (xl, 0), 1.5, 180 - 9.1, 180 + 9.1, "θ", 1.85, col=INK); ang(ax, (xl, 0), 2.6, -9.1, 9.1, "θ", 3.0, col=INK); dim(ax, (-.7, -1.7), (-.7, 1.7), "D") if 0 else dim(ax, (xl + .75, -1.9), (xl + .75, 1.9), "D", bg="white"); T(ax, xs - 1.4, 2.4, "focal plane", fs=9.8); return save(fig, path)
+    T(ax, xl, 2.4, "A", fs=11); T(ax, xl, -2.4, "B", fs=11); T(ax, 1.0, -2.8, "parallel light from two stars", fs=9.8); ang(ax, (xl, 0), 1.5, 180 - 9.1, 180 + 9.1, "θ", 1.85, col=INK); ang(ax, (xl, 0), 2.6, -9.1, 9.1, "θ", 3.0, col=INK); dim(ax, (-.7, -1.7), (-.7, 1.7), "D") if 0 else dim(ax, (xl + .75, -1.9), (xl + .75, 1.9), "D", bg="white"); T(ax, xs - 1.4, 2.4, "focal plane", fs=9.8); return save(fig, path)
 
 
 ALL = {k: globals()[k] for k in "wavefronts huygens reflect refract wlen unpol polar malus brewster ripples ydse geom intens film lloyd biprism plate fraun slit patterns rayleigh airyfig micro tele".split()}
