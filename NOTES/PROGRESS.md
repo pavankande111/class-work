@@ -110,3 +110,4 @@ Algebra/Geometry = 1003000608/609 (check which), Chemistry XI = 1103030414, Chem
 | B11 | 10 Animal Tissue | done (Biology XI; NEET-focused; 16 pp, 13 figs, exercise + 20 NEET PYQs) |
 | B11 | 11 Study of Animal Type: Cockroach | done (Biology XI; NEET-focused; 15 pp, 13 figs, exercise + 20 NEET PYQs) |
 | B11 | 12 Photosynthesis | done (Biology XI; NEET-focused; 17 pp, 15 figs, exercise + 20 NEET PYQs) |
+| B11 | 13 Respiration and Energy Transfer | done (Biology XI; NEET-focused; 15 pp, 10 figs, exercise + 20 NEET PYQs) |

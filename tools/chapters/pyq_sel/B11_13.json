@@ -1,0 +1,222 @@
+{
+ "2019-154": {
+  "y": "2019",
+  "q": "Conversion of glucose to glucose-6-phosphate, the first irreversible reaction of glycolysis, is catalyzed by :",
+  "o": [
+   "Aldolase",
+   "Hexokinase",
+   "Enolase",
+   "Phosphofructokinase"
+  ],
+  "a": "2"
+ },
+ "2023-130": {
+  "y": "2023",
+  "q": "Given below are two statements : One is labelled as Assertion A and the other is labelled as Reason R :\nAssertion A : ATP is used at two steps in glycolysis.\nReason R : First ATP is used in converting glucose into glucose-6-phosphate and second ATP is used in\nconversion of fructose-6-phosphate into fructose-1, 6-diphosphate.\nIn the light of the above statements, choose the correct answer from the options given below :",
+  "o": [
+   "A is false but R is true.",
+   "Both A and R are true and R is the correct explanation of A.",
+   "Both A and R are true but R is NOT the correct explanation of A.",
+   "A is true but R is false."
+  ],
+  "a": "2"
+ },
+ "P319": {
+  "y": "",
+  "q": "How many molecules of pyruvic acid are produced at the end of glycolysis from 206 molecules of glucose?",
+  "o": [
+   "412",
+   "206",
+   "309",
+   "103"
+  ],
+  "a": "1"
+ },
+ "2022-110": {
+  "y": "2022",
+  "q": "What is the net gain of ATP when each molecule of glucose is converted to two molecules of pyruvic acid?",
+  "o": [
+   "Six",
+   "Two",
+   "Eight",
+   "Four"
+  ],
+  "a": "2"
+ },
+ "2022-126": {
+  "y": "2022",
+  "q": "What amount of energy is released from glucose during lactic acid fermentation?",
+  "o": [
+   "More than 18%",
+   "About 10%",
+   "Less than 7%",
+   "Approximately 15%"
+  ],
+  "a": "3"
+ },
+ "P344": {
+  "y": "",
+  "q": "In which one of the following processes CO₂ is not released?",
+  "o": [
+   "Aerobic respiration in animals",
+   "Alcoholic fermentation",
+   "Lactate fermentation",
+   "Aerobic respiration in plants"
+  ],
+  "a": "3"
+ },
+ "P346": {
+  "y": "",
+  "q": "The energy releasing metabolic process in which substrate is oxidised without an external electron acceptor is called",
+  "o": [
+   "Photorespiration",
+   "Glycolysis",
+   "Fermentation",
+   "Aerobic respiration"
+  ],
+  "a": "3"
+ },
+ "2023-138": {
+  "y": "2023",
+  "q": "Match List I with List II :\nList I List II\nA. Oxidative decarboxylation I. Citrate synthase\nB. Glycolysis II. Pyruvate dehydrogenase\nC. Oxidative phosphorylation III. Electron transport system\nD. Tricarboxylic acid cycle IV. EMP pathway\nChoose the correct answer from the options given below :",
+  "o": [
+   "A – II, B – IV, C – III, D – I",
+   "A – III, B – IV, C – II, D – I",
+   "A – II, B – IV, C – I, D – III",
+   "A – III, B – I, C – II, D – IV"
+  ],
+  "a": "1"
+ },
+ "2013-113": {
+  "y": "2013",
+  "q": "Which of the metabolites is common to respiration mediated breakdown of fats,\ncarbohydrates and proteins?",
+  "o": [
+   "Glucose-6-phosphate",
+   "Fructose 1,6-bisphosphate",
+   "Pyruvic acid",
+   "Acetyl CoA"
+  ],
+  "a": null
+ },
+ "P327": {
+  "y": "",
+  "q": "How many times decarboxylation occurs during each TCA cycle?",
+  "o": [
+   "Thrice",
+   "Many",
+   "Once",
+   "Twice"
+  ],
+  "a": "4"
+ },
+ "P326": {
+  "y": "",
+  "q": "Identify the step in tricarboxylic acid cycle, which does not involve oxidation of substrate.",
+  "o": [
+   "Malic acid → Oxaloacetic acid",
+   "Succinic acid → Malic acid",
+   "Succinyl-CoA → Succinic acid",
+   "Isocitrate → α-ketoglutaric acid"
+  ],
+  "a": "3"
+ },
+ "2020-85": {
+  "y": "2020",
+  "q": "The number of substrate level\nphosphorylations in one turn of citric acid\ncycle is",
+  "o": [
+   "Zero",
+   "One",
+   "Two",
+   "Three"
+  ],
+  "a": "2"
+ },
+ "P339": {
+  "y": "",
+  "q": "Which statement is wrong for Krebs' cycle?",
+  "o": [
+   "There are three points in the cycle where NAD⁺ is reduced to NADH + H⁺",
+   "There is one point in the cycle where FAD⁺ is reduced to FADH₂",
+   "During conversion of succinyl CoA to succinic acid, a molecule of GTP is synthesised",
+   "The cycle starts with condensation of acetyl group (acetyl CoA) with pyruvic acid to yield citric acid"
+  ],
+  "a": "4"
+ },
+ "P350": {
+  "y": "",
+  "q": "All enzymes of TCA cycle are located in the mitochondrial matrix except one which is located in inner mitochondrial membranes in eukaryotes and in cytosol in prokaryotes. This enzyme is",
+  "o": [
+   "isocitrate dehydrogenase",
+   "malate dehydrogenase",
+   "succinate dehydrogenase",
+   "lactate dehydrogenase"
+  ],
+  "a": "3"
+ },
+ "P323": {
+  "y": "",
+  "q": "Match List-I with List-II: List-I – List-II (A) ETS Complex I – (I) NADH Dehydrogenase (B) ETS Complex II – (II) Cytochrome bC₁ (C) ETS Complex III – (III) Cytochrome C oxidase (D) ETS Complex IV – (IV) Succinate Dehydrogenase Choose the correct answer from the options given below :",
+  "o": [
+   "A-IV, B-I, C-III, D-II",
+   "A-I, B-IV, C-II, D-III",
+   "A-III, B-I, C-IV, D-II",
+   "A-I, B-II, C-IV, D-III"
+  ],
+  "a": "2"
+ },
+ "P345": {
+  "y": "",
+  "q": "In mitochondria, protons accumulate in the",
+  "o": [
+   "Intermembrane space",
+   "Matrix",
+   "Outer membrane",
+   "Inner membrane"
+  ],
+  "a": "1"
+ },
+ "2021-143": {
+  "y": "2021",
+  "q": "Which of the following statements is incorrect?",
+  "o": [
+   "ATP is synthesized through complex V",
+   "Oxidation-reducation reactions produce proton gradient in respiration",
+   "During aerobic respiration, role of oxygen is limited to the terminal stage",
+   "In ETC (Electron Transport Chain), one molecule of NADH + H+ gives rise to 2 ATP molecules, and one FADH2 gives rise to 3 ATP molecules"
+  ],
+  "a": "4"
+ },
+ "2018-170": {
+  "y": "2018",
+  "q": "Which of these statements is incorrect?",
+  "o": [
+   "Glycolysis operates as long as it is supplied with NAD that can pick up hydrogen atoms.",
+   "Glycolysis occurs in cytosol.",
+   "Enzymes of TCA cycle are present in mitochondrial matrix.",
+   "Oxidative phosphorylation takes place in outer mitochondrial membrane."
+  ],
+  "a": "4"
+ },
+ "2019-135": {
+  "y": "2019",
+  "q": "Respiratory Quotient (RQ) value of tripalmitin is :",
+  "o": [
+   "0.9",
+   "0.7",
+   "0.07",
+   "0.09"
+  ],
+  "a": "2"
+ },
+ "P347": {
+  "y": "",
+  "q": "Aerobic respiratory pathway is appropriately termed:",
+  "o": [
+   "Parabolic",
+   "Amphibolic",
+   "Anabolic",
+   "Catabolic"
+  ],
+  "a": "2"
+ }
+}
