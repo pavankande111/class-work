@@ -53,14 +53,14 @@ def layers(path):
     fig, ax = canvas(6.6, None, (-4.6, 7.4), (-.4, 7.9)); O = (0, -1.0); r = [1.6, 2.5, 3.5, 4.6, 6.2, 8.0]; c = ["#CFE3F7", "#DDEBFA", "#E7F1FB", "#EFE8F8", "#F7F3FB"]
     for i in range(4, -1, -1): ax.add_patch(Wedge(O, r[i + 1], 60, 120, width=r[i + 1] - r[i], fc=c[i], ec=INK, lw=1.2, zorder=2))
     ax.add_patch(Wedge(O, 1.6, 60, 120, fc="#8FC68A", ec=INK, lw=1.2, zorder=2)); T(ax, 0, .1, "Earth"); N_ = ["Troposphere", "Stratosphere", "Mesosphere", "Thermosphere", "Exosphere"]
-    for i, n in enumerate(N_): T(ax, 0, O[1] + (r[i] + r[i + 1]) / 2, n, fs=11)
+    for i, n in enumerate(N_): T(ax, 0, O[1] + (r[i] + r[i + 1]) / 2 + (.4 if i == 4 else 0), n, fs=11)
     for i, n in enumerate(("20 km", "50 km", "85 km", "690 km", "10,000 km")): p = pt(O, r[i + 1], 60); T(ax, p[0] + .85, p[1], n, GREY, 10)
     ax.add_patch(Wedge(O, 7.0, 60, 120, width=2.55, fc="none", ec=RED, lw=1.8, ls="--", zorder=5)); T(ax, 5.75, 4.45, "ionosphere\n(60 km – 1000 km)\nreflects sky waves", RED, 10); T(ax, 4.6, 1.3, "(not to scale)", GREY, 9); return save(fig, path)
 
 
 def modes(path):
     fig, ax = canvas(W, None, (-7.2, 7.2), (-.6, 7.9)); O = np.array([0, -13.0]); R = 14.0
-    ax.add_patch(Wedge(O, R, 62, 118, fc="#CFE6C4", ec=INK, lw=1.4)); ax.add_patch(Wedge(O, R + 4.4, 66, 114, width=.75, fc="#F6D9D6", ec="none", zorder=1)); T(ax, 0, 5.05, "ionosphere", RED, 10.5); T(ax, 0, .3, "Earth", GREEN)
+    ax.add_patch(Wedge(O, R, 62, 118, fc="#CFE6C4", ec=INK, lw=1.4)); ax.add_patch(Wedge(O, R + 4.4, 66, 114, width=.75, fc="#F6D9D6", ec="none", zorder=1)); T(ax, 4.6, 4.35, "ionosphere", RED, 10.5, rot=-14); T(ax, 0, .3, "Earth", GREEN)
     P = lambda a, r=R: np.array(pt(O, r, a)); A = tower(ax, P(112), 1.3, 112, .4); B = tower(ax, P(68), 1.3, 68, .4); C = tower(ax, P(100), 1.3, 100, .4); T(ax, -6.35, 1.5, "transmitter", fs=10); T(ax, 6.3, 1.5, "receiver", fs=10); sat = np.array([0, 7.2]); rect(ax, -.3, 7.0, .6, .4, fc=GREY, z=6); rect(ax, -1.15, 7.05, .75, .3, fc=BLUE, z=6); rect(ax, .4, 7.05, .75, .3, fc=BLUE, z=6); T(ax, 2.9, 7.25, "communication satellite", fs=10)
     M = P(90, R + 4.0); ray(ax, A, M, RED, 2.2); ray(ax, M, B, RED, 2.2); T(ax, 3.55, 3.1, "sky wave", RED, 11, bg="white"); ray(ax, A, (0, 6.95), PURPLE, 1.9, ls="--"); ray(ax, (0, 6.95), B, PURPLE, 1.9, ls="--"); T(ax, -4.1, 5.35, "space wave\nvia satellite", PURPLE, 10, bg="white"); ray(ax, A, C, BLUE, 2.2); T(ax, -3.3, 2.65, "space wave\n(line of sight)", BLUE, 10, bg="white")
     a = np.linspace(111, 69, 160); r = R + .22 + .12 * np.sin(a * 2.4); curve(ax, O[0] + r * np.cos(np.radians(a)), O[1] + r * np.sin(np.radians(a)), ORANGE, 2, arrow=.75); T(ax, 2.3, 1.7, "ground wave", ORANGE, 11); return save(fig, path)
@@ -74,14 +74,14 @@ def rng(path):
 
 
 def skip(path):
-    fig, ax = canvas(W, None, (-7.2, 7.2), (-.4, 5.4)); O = np.array([0, -29.0]); R = 30.0; P = lambda x: (x, O[1] + np.sqrt(R * R - x * x)); ax.add_patch(Wedge(O, R, 76, 104, fc="#CFE6C4", ec=INK, lw=1.4)); ax.add_patch(Wedge(O, R + 3.5, 78, 102, width=.8, fc="#F6D9D6", ec="none", zorder=1)); T(ax, 4.9, 3.75, "ionosphere", RED, 10); X = P(-5.2); top = tower(ax, X, .8, 95, .35); T(ax, -6.2, .1, "transmitter", fs=10); I = lambda x: (x, O[1] + np.sqrt((R + 2.95)**2 - x * x))
+    fig, ax = canvas(W, None, (-7.2, 7.2), (-.4, 5.4)); O = np.array([0, -29.0]); R = 30.0; P = lambda x: (x, O[1] + np.sqrt(R * R - x * x)); ax.add_patch(Wedge(O, R, 76, 104, fc="#CFE6C4", ec=INK, lw=1.4)); ax.add_patch(Wedge(O, R + 3.5, 78, 102, width=.8, fc="#F6D9D6", ec="none", zorder=1)); T(ax, 4.9, 3.75, "ionosphere", RED, 10); X = P(-5.2); top = tower(ax, X, .8, 95, .35); T(ax, -6.35, 1.0, "transmitter", fs=10); I = lambda x: (x, O[1] + np.sqrt((R + 2.95)**2 - x * x))
     V(ax, top, (-5.45, 4.9), PURPLE, 2); T(ax, -3.35, 5.1, "steep ray, ν above critical: escapes", PURPLE, 10); ray(ax, top, I(-1.9), RED, 2.2); D = P(1.7); ray(ax, I(-1.9), D, RED, 2.2); ray(ax, top, I(.4), BLUE, 1.8); ray(ax, I(.4), P(5.6), BLUE, 1.8); dot(ax, D, c=RED); T(ax, 1.7, .55, "first point\nreached", RED, 10); T(ax, 5.3, .15, "next points", BLUE, 10); dim(ax, (-5.2, .02), (1.7, .02), "skip distance: no sky wave here", off=(0, 0), fs=10); return save(fig, path)
 
 
 def blockd(path):
-    fig, ax = canvas(W, None, (0, 16.4), (-2.3, 3.4)); rect(ax, 3.55, -.5, 9.4, 3.3, fc="#F7F7F7"); T(ax, 8.2, 2.35, "Communication System", BLUE, 11)
+    fig, ax = canvas(W, None, (0, 16.4), (-2.3, 3.4)); rect(ax, 3.62, -.5, 9.15, 3.3, fc="#F7F7F7"); T(ax, 8.2, 2.35, "Communication System", BLUE, 11)
     for x, w, s, c in ((0, 2.1, "Information\nsource", LY), (4.0, 2.2, "Transmitter", LB), (7.3, 1.9, "Channel", LG), (10.4, 2.1, "Receiver", LB), (14.3, 2.1, "User of\ninformation", LY)): box(ax, x, .1, w, 1.4, s, c, 10)
-    for a, b, s in ((2.1, 4.0, "message\nsignal"), (6.2, 7.3, ""), (9.2, 10.4, ""), (12.5, 14.3, "message\nsignal")): V(ax, (a, .8), (b, .8), INK, 2); T(ax, (a + b) / 2, 1.6 if s else 0, s, GREY, 9) if s else None
+    for a, b, s in ((2.1, 4.0, "message\nsignal"), (6.2, 7.3, ""), (9.2, 10.4, ""), (12.5, 14.3, "message\nsignal")): V(ax, (a, .8), (b, .8), INK, 2); T(ax, 2.8 if a < 5 else 13.63, 1.6, s, GREY, 8.5) if s else None
     T(ax, 6.75, 1.75, "transmitted\nsignal", GREY, 8.5); T(ax, 9.8, 1.75, "received\nsignal", GREY, 8.5); box(ax, 7.3, -2.0, 1.9, .9, "Noise", LR, 10); V(ax, (8.25, -1.1), (8.25, .1), RED, 2); return save(fig, path)
 
 
