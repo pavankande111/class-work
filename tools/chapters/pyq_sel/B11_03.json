@@ -1,0 +1,222 @@
+{
+ "2021-129": {
+  "y": "2021",
+  "q": "Which of the following algae contains mannitol as\nreserve food material?",
+  "o": [
+   "Volvox",
+   "Ulothrix",
+   "Ectocarpus",
+   "Gracilaria"
+  ],
+  "a": "3"
+ },
+ "2022-114": {
+  "y": "2022",
+  "q": "Which of the following is incorrectly matched?",
+  "o": [
+   "Ulothrix – Mannitol",
+   "Porphyra – Floridian Starch",
+   "Volvox – Starch",
+   "Ectocarpus – Fucoxanthin"
+  ],
+  "a": "1"
+ },
+ "2020-50": {
+  "y": "2020",
+  "q": "Floridean starch has structure similar to",
+  "o": [
+   "Starch and cellulose",
+   "Amylopectin and glycogen",
+   "Mannitol and algin",
+   "Laminarin and cellulose"
+  ],
+  "a": "2"
+ },
+ "2022-112": {
+  "y": "2022",
+  "q": "Hydrocolloid carrageen is obtained from:",
+  "o": [
+   "Phaeophyceae and Rhodophyceae",
+   "Rhodophyceae only",
+   "Phaeophyceae only",
+   "Chlorophyceae and Phaeophyceae"
+  ],
+  "a": "2"
+ },
+ "2020-53": {
+  "y": "2020",
+  "q": "Which of the following pairs is of unicellular\nalgae?",
+  "o": [
+   "Laminaria and Sargassum",
+   "Gelidium and Gracilaria",
+   "Anabaena and Volvox",
+   "Chlorella and Spirulina"
+  ],
+  "a": "4"
+ },
+ "P1077": {
+  "y": "",
+  "q": "Read the following statements and choose the set of correct statements: In the members of Phaeophyceae, A. Asexual reproduction occurs usually by biflagellate zoospores. B. Sexual reproduction is by oogamous method only. C. Stored food is in the form of carbohydrates which is either mannitol or laminarin. D. The major pigments found are chlorophyll a, c and carotenoids and xanthophyll. E. Vegetative cells have a cellulosic wall, usually covered on the outside by gelatinous coating of algin. Choose the correct answer from the options given below:",
+  "o": [
+   "A, B, C and D only",
+   "B, C, D and E only",
+   "A, C, D and E only",
+   "A, B, C and E only"
+  ],
+  "a": "3"
+ },
+ "2018-135": {
+  "y": "2018",
+  "q": "Which one is wrongly matched?",
+  "o": [
+   "Gemma cups – Marchantia",
+   "Biflagellate zoospores – Brown algae",
+   "Uniflagellate gametes – Polysiphonia",
+   "Unicellular organism – Chlorella"
+  ],
+  "a": "3"
+ },
+ "2013-93": {
+  "y": "2013",
+  "q": "Isogamous condition with non-flagellated gametes is found in",
+  "o": [
+   "Chlamydomonas",
+   "Spirogyra",
+   "Volvox",
+   "Fucus"
+  ],
+  "a": null
+ },
+ "2021-109": {
+  "y": "2021",
+  "q": "Which of the following plants is monoecious?",
+  "o": [
+   "Marchantia polymorpha",
+   "Cycas circinalis",
+   "Carica papaya",
+   "Chara"
+  ],
+  "a": "4"
+ },
+ "2021-126": {
+  "y": "2021",
+  "q": "Gemmae are present in",
+  "o": [
+   "Some Gymnosperms",
+   "Some Liverworts",
+   "Mosses",
+   "Pteridophytes"
+  ],
+  "a": "2"
+ },
+ "2023-112": {
+  "y": "2023",
+  "q": "Given below are two statements : One labelled as Assertion A and the other labelled as Reason R:\nAssertion A : The first stage of gametophyte in the life cycle of moss is protonema stage.\nReason R : Protonema develops directly from spores produced in capsule.\nIn the light of the above statements, choose the most appropriate answer from options given below:",
+  "o": [
+   "A is not correct but R is correct",
+   "Both A and R are correct and R is the correct explanation of A",
+   "Both A and R are correct but R is NOT the correct explanation of A",
+   "A is correct but R is not correct"
+  ],
+  "a": "2"
+ },
+ "P1074": {
+  "y": "",
+  "q": "The correct sequence of events in the life cycle of bryophytes is A. Fusion of antherozoid with egg. B. Attachment of gametophyte to substratum. C. Reduction division to produce haploid spores. D. Formation of sporophyte. E. Release of antherozoids into water. Choose the correct answer from the options given below :",
+  "o": [
+   "B, E, A, D, C",
+   "D, E, A, B, C",
+   "D, E, A, C, B",
+   "B, E, A, C, D"
+  ],
+  "a": "1"
+ },
+ "P1078": {
+  "y": "",
+  "q": "Match List - I with List - II. List - I | List - II (A) Pteropsida (I) Psilotum (B) Lycopsida (II) Equisetum (C) Psilopsida (III) Adiantum (D) Sphenopsida (IV) Selaginella Choose the correct answer from the options given below :",
+  "o": [
+   "(A)-(II), (B)-(III), (C)-(I), (D)-(IV)",
+   "(A)-(III), (B)-(I), (C)-(IV), (D)-(II)",
+   "(A)-(II), (B)-(III), (C)-(IV), (D)-(I)",
+   "(A)-(III), (B)-(IV), (C)-(I), (D)-(II)"
+  ],
+  "a": "4"
+ },
+ "2020-71": {
+  "y": "2020",
+  "q": "Strobili or cones are found in",
+  "o": [
+   "Salvinia",
+   "Pteris",
+   "Marchantia",
+   "Equisetum"
+  ],
+  "a": "4"
+ },
+ "2023-132": {
+  "y": "2023",
+  "q": "Identify the pair of heterosporous pteridophytes among the following :",
+  "o": [
+   "Equisetum and Salvinia",
+   "Lycopodium and Selaginella",
+   "Selaginella and Salvinia",
+   "Psilotum and Salvinia"
+  ],
+  "a": "3"
+ },
+ "2019-141": {
+  "y": "2019",
+  "q": "From evolutionary point of view, retention of the female gametophyte with developing young embryo on the parent sporophyte for some time, is first observed in :",
+  "o": [
+   "Liverworts",
+   "Mosses",
+   "Pteridophytes",
+   "Gymnosperms"
+  ],
+  "a": "3"
+ },
+ "2018-130": {
+  "y": "2018",
+  "q": "Which of the following statements is correct?",
+  "o": [
+   "Horsetails are gymnosperms.",
+   "Selaginella is heterosporous, while Salvinia is homosporous.",
+   "Ovules are not enclosed by ovary wall in gymnosperms.",
+   "Stems are usually unbranched in both Cycas and Cedrus."
+  ],
+  "a": "3"
+ },
+ "2018-134": {
+  "y": "2018",
+  "q": "Winged pollen grains are present in",
+  "o": [
+   "Mango",
+   "Cycas",
+   "Mustard",
+   "Pinus"
+  ],
+  "a": "4"
+ },
+ "2013-96": {
+  "y": "2013",
+  "q": "Read the following statements (A-E) and answer the question which follows them\n(A) In liverworts, mosses, and ferns gametophytes are free-living\n(B) Gymnosperms and some ferns are heterosporous\n(C) Sexual reproduction in Fucus, Volvox and Albugo is oogamous\n(D) The sporophyte in liverworts is more elaboratethan that in mosses\n(E) Both, Pinus and Marchantia are dioecious\nHow many of the above statements are correct ?",
+  "o": [
+   "One",
+   "Two www.topperlearning.com 26",
+   "Three",
+   "Four"
+  ],
+  "a": null
+ },
+ "2022-144": {
+  "y": "2022",
+  "q": "Match the plant with the kind of life cycle it exhibits:\nList-I List-II\n(a) Spirogyra (i) Dominant diploid sporophyte vascular plant, with highly\nreduced male or female gametophyte\n(b) Fern (ii) Dominant haploid free-living gametophyte\n(c) Funaria (iii) Dominant diploid sporophyte alternating with reduced\ngametophyte called prothallus\n(d) Cycas (iv) Dominant haploid leafy gametophyte alternating with\npartially dependent multicellular sporophyte\nChoose the correct answer from the options given below :",
+  "o": [
+   "(a)-(ii), (b)-(iii), (c)-(iv), (d)-(i)",
+   "(a)-(iii), (b)-(iv), (c)-(i), (d)-(ii)",
+   "(a)-(ii), (b)-(iv), (c)-(i), (d)-(iii)",
+   "(a)-(iv), (b)-(i), (c)-(ii), (d)-(iii)"
+  ],
+  "a": "1"
+ }
+}

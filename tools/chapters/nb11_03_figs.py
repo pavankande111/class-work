@@ -13,14 +13,14 @@ def chart(p):
 
 def chlamy(p):
     fig, ax = canvas(6, None, (0, 12), (0, 8)); q = [(6 + 2.3 * np.cos(t), 3.2 + 2.9 * np.sin(t)) for t in np.linspace(0, 2 * np.pi, 40)[:-1]]; blob(ax, q, fc="#F7FBEF", lw=2.4)
-    blob(ax, [(3.95, 4.3), (3.95, 2.6), (4.9, .9), (6, .5), (7.1, .9), (8.05, 2.6), (8.05, 4.3), (7.4, 4.4), (7.1, 3.0), (6, 2.35), (4.9, 3.0), (4.6, 4.4)], fc="#7DBB5B", z=3); circ(ax, (6, 3.9), .75, fc="#C9B3E0", z=4); circ(ax, (6, 3.9), .25, fc=PURPLE, z=5); circ(ax, (6, 1.4), .48, fc="#EAF3C5", lw=1.4, z=5)
+    blob(ax, [(4.0, 4.1), (4.05, 2.6), (4.9, 1.1), (6, .6), (7.1, 1.1), (7.95, 2.6), (8.0, 4.1), (7.4, 4.35), (7.1, 3.0), (6, 2.35), (4.9, 3.0), (4.6, 4.4)], fc="#7DBB5B", z=3); circ(ax, (6, 3.9), .75, fc="#C9B3E0", z=4); circ(ax, (6, 3.9), .25, fc=PURPLE, z=5); circ(ax, (6, 1.4), .48, fc="#EAF3C5", lw=1.4, z=5)
     for s in (-1, 1): wire(ax, [(6 + s * .25, 6.0), (6 + s * 1.0, 7.1), (6 + s * 2.0, 6.9), (6 + s * 2.8, 7.7)], INK, 1.8); circ(ax, (6 + s * .5, 5.45), .2, fc="white", lw=1.2, z=5)
     ell(ax, (4.35, 3.9), .45, .22, 80, fc=RED, z=6)
     lab(ax, "flagella (2)", (8.0, 6.92), (9.0, 7.2)); lab(ax, "contractile\nvacuole", (6.6, 5.4), (8.6, 5.7)); lab(ax, "nucleus", (6.6, 3.9), (9.0, 4.2)); lab(ax, "cup-shaped\nchloroplast", (7.6, 2.4), (9.0, 2.5)); lab(ax, "pyrenoid\n(starch)", (6.3, 1.3), (9.0, .9)); lab(ax, "eye spot", (4.3, 3.9), (3.0, 4.2)); lab(ax, "cell wall", (3.85, 2.2), (3.0, 1.8)); return save(fig, p)
 
 
 def spiro(p):
-    fig, ax = canvas(8.4, None, (0, 16.8), (0, 6)); rect(ax, .6, .9, 15.4, 3.6, fc="#DDF0E4", ec="#7FB79A", lw=1.2); rect(ax, .6, 1.2, 15.4, 3.0, fc="#F8FCF2", lw=2.2)
+    fig, ax = canvas(8.4, None, (0, 16.8), (-.2, 6)); rect(ax, .6, .9, 15.4, 3.6, fc="#DDF0E4", ec="#7FB79A", lw=1.2); rect(ax, .6, 1.2, 15.4, 3.0, fc="#F8FCF2", lw=2.2)
     for x in (3.4, 12.9): L(ax, (x, 1.2), (x, 4.2), lw=2.2)
     for x0, x1, n in ((3.6, 12.7, 2.5), (.6, 3.2, .8), (13.1, 16, .8)):
         for ph in (0, np.pi):
@@ -28,7 +28,7 @@ def spiro(p):
             for i in range(12, 250, 26 if n > 1 else 80): dot(ax, (x[i], y[i]), c="#F4F2C0", r=4, z=4); ax.plot(x[i], y[i], "o", ms=4, mfc="#F4F2C0", mec=INK, mew=.6, zorder=4)
     circ(ax, (8.15, 2.7), .42, fc="#C9B3E0", z=6)
     for a in (25, 80, 155, 205, 280, 335): L(ax, pt((8.15, 2.7), .42, a), pt((8.15, 2.7), 1.45, a), c=GREY, lw=1.3)
-    lab(ax, "mucilage sheath", (2, 4.35), (1.6, 5.4)); lab(ax, "cell wall", (4.6, 4.2), (5.2, 5.4)); lab(ax, "spiral chloroplast", (9.0, 3.8) if 0 else (6.55, 3.55), (8.6, 5.4)); lab(ax, "pyrenoid", (11.2, 2.4) if 0 else (3.6 + 9.1 * 194 / 259, 2.7 + 1.18 * np.sin(5 * np.pi * 194 / 259)), (13.0, 5.4)); lab(ax, "nucleus", (8.2, 2.4), (7.0, .35), ha="center"); lab(ax, "cytoplasmic strand", (9.1, 2.35), (11.0, .35), ha="center"); lab(ax, "vacuole", (5.0, 2.0), (4.2, .35), ha="center"); return save(fig, p)
+    lab(ax, "mucilage sheath", (2.4, 4.35), (2.6, 5.4), ha="center"); lab(ax, "cell wall", (4.6, 4.2), (5.2, 5.4)); lab(ax, "spiral chloroplast", (9.0, 3.8) if 0 else (6.55, 3.55), (8.6, 5.4)); lab(ax, "pyrenoid", (11.2, 2.4) if 0 else (3.6 + 9.1 * 194 / 259, 2.7 + 1.18 * np.sin(5 * np.pi * 194 / 259)), (13.0, 5.4)); lab(ax, "nucleus", (8.2, 2.4), (7.0, .35), ha="center"); lab(ax, "cytoplasmic strand", (9.1, 2.35), (11.0, .35), ha="center"); lab(ax, "vacuole", (5.0, 2.0), (4.2, .35), ha="center"); return save(fig, p)
 
 
 def green(p):
@@ -47,7 +47,7 @@ def green(p):
     for y in (2.4, 3.8, 5.2):
         for s in (-1, 1):
             for a, l in ((25, 1.7), (50, 1.4)): wire(ax, [(15.6, y), pt((15.6, y), l * .5, 90 - s * (90 - a) if 0 else (a if s > 0 else 180 - a)), pt((15.6, y), l, (a + 12) if s > 0 else 168 - a)], "#6BB04E", 3)
-    ell(ax, (16.45, 4.55), .36, .62, -20, fc="#E9C46A", z=6); circ(ax, (16.5, 3.92), .19, fc="#E76F51", z=6); lab(ax, "oogonium\n(nucule), above", (16.6, 4.65), (17.0, 5.7), fs=9.5); lab(ax, "antheridium\n(globule), below", (16.65, 3.88), (17.0, 2.6), fs=9.5); T(ax, 15.6, .8, "Chara\n(monoecious)", RED, 11); return save(fig, p)
+    ell(ax, (16.45, 4.55), .36, .62, -20, fc="#E9C46A", z=6); circ(ax, (16.5, 3.92), .19, fc="#E76F51", z=6); lab(ax, "oogonium\n(above)", (16.6, 4.65), (17.0, 5.7), fs=9.5); lab(ax, "antheridium\n(below)", (16.65, 3.88), (17.0, 2.6), fs=9.5); T(ax, 15.6, .8, "Chara\n(monoecious)", RED, 11); return save(fig, p)
 
 
 def brown(p):
@@ -56,14 +56,14 @@ def brown(p):
         t = np.linspace(0, 1, 40); w = .55 * np.sin(np.pi * t**.7) * (1 + .1 * np.sin(24 * t)); u = np.array([np.sin(np.radians(-a)), np.cos(np.radians(a))]); n = np.array([u[1], -u[0]]); P = np.array([3, 2.4]) + np.outer(t * 4.5, u); poly(ax, np.vstack([P + np.outer(w, n), (P - np.outer(w, n))[::-1]]), fc="#C79A55", ec="#6E4A1E")
     L(ax, (3, 1.3), (3, 2.45), c="#6E4A1E", lw=5)
     for a in (200, 225, 250, 275, 300, 335): wire(ax, [(3, 1.35), pt((3, 1.35), .45, a), pt((3, 1.3), .85, a + 5)], "#6E4A1E", 2)
-    lab(ax, "frond\n(lamina)", (3.9, 5.4), (5.2, 5.6)); lab(ax, "stipe", (3.05, 1.9), (4.6, 2.3)); lab(ax, "holdfast", (3.5, .85), (4.6, .95)); T(ax, 1.3, 6.9, "Laminaria", RED, 12)
+    lab(ax, "frond\n(lamina)", (3.9, 5.4), (5.2, 5.6)); lab(ax, "stipe", (3.05, 1.9), (4.6, 2.3)); lab(ax, "holdfast", (3.5, .85), (4.6, .95)); T(ax, 1.0, 5.0, "Laminaria", RED, 12)
     def br(x, y, a, l, d):
         q = pt((x, y), l, a); L(ax, (x, y), q, c="#6E4A1E", lw=7.5 - d); L(ax, (x, y), q, c="#C79A55", lw=5.5 - d)
         if d < 3: br(*q, a + 24, l * .82, d + 1); br(*q, a - 24, l * .82, d + 1)
         else: ell(ax, pt(q, .18, a), .62, .34, a, fc="#E0B96B", ec="#6E4A1E", z=5)
         if d == 1:
             m = pt((x, y), l * .55, a); [circ(ax, pt(m, .22, a + s * 90), .17, fc="#F1D9A0", ec="#6E4A1E", lw=1, z=5) for s in (-1, 1)]
-    br(9.6, 1.4, 90, 1.7, 0); ell(ax, (9.6, 1.25), 1.0, .35, 0, fc="#6E4A1E"); lab(ax, "receptacle", (11.6, 5.9), (12.0, 6.7), ha="left"); lab(ax, "air bladder", (9.3, 4.25) if 0 else (10.35, 3.6), (11.7, 3.4)); T(ax, 8.0, 6.9, "Fucus", RED, 12)
+    br(9.6, 1.4, 90, 1.7, 0); ell(ax, (9.6, 1.25), 1.0, .35, 0, fc="#6E4A1E"); lab(ax, "receptacle", (11.05, 6.15), (12.0, 6.9), ha="left"); lab(ax, "air bladder", (9.3, 4.25) if 0 else (10.1, 3.75), (11.7, 3.4)); T(ax, 9.6, .6, "Fucus", RED, 12)
     L(ax, (15.4, 1.2), (15.4, 6.4), c="#6E4A1E", lw=2.4)
     for i, y in enumerate(np.arange(1.9, 6.2, .55)):
         s = 1 if i % 2 else -1; wire(ax, [(15.4, y), (15.4 + s * .6, y + .5), (15.4 + s * 1.2, y + .7)], "#8A5E2A", 1.7); wire(ax, [(15.4 + s * .6, y + .5), (15.4 + s * .8, y + .9)], "#8A5E2A", 1.3)
@@ -132,12 +132,12 @@ def pter(p):
         if d: sel(*q, a + 28, l * .8, d - 1); sel(*q, a - 28, l * .8, d - 1)
         else: ell(ax, pt(q, .22, a), .55, .24, a, fc="#D9A441", z=6)
     sel(9, 2.4, 90, 1.2, 2); L(ax, (9, 2.4), (8.6, 1.4), c=BRN, lw=2); L(ax, (9, 2.4), (9.5, 1.4), c=BRN, lw=2)
-    lab(ax, "microphylls", (9.15, 3.2), (10.6, 2.9), fs=9.5); lab(ax, "strobilus", (9.0, 5.7) if 0 else (10.2, 5.55), (11.0, 6.2), fs=9.5); lab(ax, "rhizophore", (9.4, 1.6), (10.6, 1.7), fs=9.5); T(ax, 9, .7, "Selaginella (heterosporous)", RED, 11)
+    lab(ax, "microphylls", (9.15, 3.2), (10.6, 2.9), fs=9.5); lab(ax, "strobilus", (9.0, 5.7) if 0 else (10.03, 4.95), (11.0, 6.0), fs=9.5); lab(ax, "rhizophore", (9.4, 1.6), (10.6, 1.7), fs=9.5); T(ax, 9, .7, "Selaginella (heterosporous)", RED, 11)
     q = blob(ax, [(15.4, 2.4), (14.0, 3.2), (13.7, 4.5), (14.6, 5.4), (15.4, 4.9), (16.2, 5.4), (17.1, 4.5), (16.8, 3.2)], fc="#B9DE9C", ec=DG)
     for i in range(4): circ(ax, (15.1 + .22 * i, 4.55 - .08 * abs(i - 1.5)), .12, fc=RED, lw=.7, z=5)
     for i in range(5): circ(ax, (14.8 + .3 * i, 3.0 + .15 * (i % 2)), .11, fc=ORANGE, lw=.7, z=5)
     for x in np.arange(14.7, 16.3, .3): wire(ax, [(x, 2.75), (x + .06, 2.2), (x - .05, 1.6)], BRN, 1)
-    lab(ax, "archegonia", (15.5, 4.5), (15.4, 6.3), fs=9.5, ha="center"); lab(ax, "antheridia", (16.0, 3.05), (17.2, 2.4), fs=9.5, ha="left"); T(ax, 15.4, .7, "Prothallus of fern (n)", RED, 11); return save(fig, p)
+    lab(ax, "archegonia", (15.5, 4.5), (15.4, 6.3), fs=9.5, ha="center"); lab(ax, "antheridia", (16.0, 3.05), (17.0, 1.7), fs=9.5, ha="center"); T(ax, 15.4, .7, "Prothallus of fern (n)", RED, 11); return save(fig, p)
 
 
 def cycas(p):
@@ -200,14 +200,14 @@ def altern(p):
     fig, ax = canvas(7, None, (0, 14), (0, 9)); c = (7, 4.5); from matplotlib.patches import Wedge
     ax.add_patch(Wedge(c, 2.7, 0, 180, fc="#DCEAF7", ec="none")); ax.add_patch(Wedge(c, 2.7, 180, 360, fc="#FBE5D6", ec="none")); L(ax, (3.4, 4.5), (10.6, 4.5), c=GREY, ls="--", lw=1.2)
     P = [(7, 7.6), (11.2, 5.4), (11.0, 3.0), (7, 1.2), (3.0, 3.0), (2.8, 5.6)]; S = ["SPOROPHYTE\n(2n)", "Spore mother\ncell (2n)", "Spores (n)", "GAMETOPHYTE\n(n)", "Gametes (n)", "Zygote (2n)"]; F = [LB, LB, "#FBE5D6", "#FBE5D6", "#FBE5D6", LB]
-    for i, (q, s, f) in enumerate(zip(P, S, F)): block(ax, *q, 3.0, 1.15, s, f, 11)
+    for i, (q, s, f) in enumerate(zip(P, S, F)): block(ax, *q, 3.3, 1.2, s, f, 10.5)
     A = [((8.6, 7.4), (10.8, 6.1), RED, -.2), ((11.2, 4.75), (11.1, 3.65), RED, 0), ((10.6, 2.35), (8.6, 1.4), BLUE, -.2), ((5.4, 1.4), (3.4, 2.35), BLUE, -.2), ((2.9, 3.65), (2.8, 4.95), GREEN, 0), ((3.2, 6.25), (5.4, 7.4), BLUE, -.2)]
     for a, b, k, r in A: V(ax, a, b, k, 2.2, rad=r)
     T(ax, 10.3, 7.4, "mitosis", BLUE, 10) if 0 else None; T(ax, 12.55, 4.15, "MEIOSIS", RED, 11.5); T(ax, 10.6, 1.35, "mitosis", BLUE, 10.5); T(ax, 3.4, 1.35, "mitosis", BLUE, 10.5); T(ax, 1.2, 4.3, "FERTI-\nLISATION", GREEN, 11); T(ax, 3.2, 7.4, "mitosis", BLUE, 10.5); T(ax, 7, 5.5, "diploid phase", "#1F5FA8", 12); T(ax, 7, 3.4, "haploid phase", ORANGE, 12); return save(fig, p)
 
 
 def cycles(p):
-    fig, ax = canvas(9.8, None, (0, 19.6), (0, 7.2)); rect(ax, 1.2, 3.6, 18.3, 2.9, fc="#EAF4E2", ec="none", lw=0); rect(ax, 1.2, .7, 18.3, 2.9, fc="#FBE7DD", ec="none", lw=0); T(ax, .6, 5.0, "n", RED, 15); T(ax, .6, 2.1, "2n", BLUE, 15)
+    fig, ax = canvas(9.8, None, (0, 19.6), (-.3, 7.2)); rect(ax, 1.2, 3.6, 18.3, 2.9, fc="#EAF4E2", ec="none", lw=0); rect(ax, 1.2, .7, 18.3, 2.9, fc="#FBE7DD", ec="none", lw=0); T(ax, .6, 5.0, "n", RED, 15); T(ax, .6, 2.1, "2n", BLUE, 15)
     for x, s, n, d, e in ((4.2, "HAPLONTIC", 1, 0, "Volvox, Spirogyra,\nsome Chlamydomonas"), (10.4, "DIPLONTIC", 0, 1, "all seed plants, Fucus"), (16.5, "HAPLO-DIPLONTIC", 1, 1, "bryophytes, pteridophytes,\nEctocarpus, Polysiphonia, kelps")):
         t = np.linspace(0, 180, 60); [ax.plot(x + 1.5 * np.cos(np.radians(u)), 3.6 + 1.5 * np.sin(np.radians(u)), color=k, lw=2.6, zorder=3) for u, k in ((t, RED), (t + 180, BLUE))]
         circ(ax, (x, 5.1), .5 if n else .16, fc=RED, ec="#7a0000", z=5); circ(ax, (x, 2.1), .5 if d else .16, fc=BLUE, ec="#0a3a6a", z=5)
