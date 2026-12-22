@@ -21,7 +21,13 @@ class PNotes(_N):
         super().h1(""); p = self.doc.tables[-1].rows[0].cells[0].paragraphs[0]; self.rich(p, text, bold=True, size=12.5, color=RGBColor(255, 255, 255))
 
     def box(self, kind, heading, lines):
-        super().box(kind, "", lines); p = self.doc.tables[-1].rows[0].cells[0].paragraphs[0]; self.rich(p, heading, bold=True, size=11.5, color=RGBColor.from_string(BOX[kind][0]))
+        eq = []; ls = lines if isinstance(lines, list) else [lines]
+        super().box(kind, "", lines if not any("\\" in l for l in ls) else [(eq.append(l), f"@EQ{len(eq) - 1}@")[1] if "\\" in l else l for l in ls])
+        for q in list(self.doc.tables[-1].rows[0].cells[0].paragraphs) if eq else []:      # a line with a backslash is an equation
+            m = re.search(r"@EQ(\d+)@", q.text)
+            if m:
+                e = self.eqn(f"${eq[int(m[1])]}$"); im = e._p; im.getparent().remove(im); q._p.addprevious(im); q._p.getparent().remove(q._p)
+        p = self.doc.tables[-1].rows[0].cells[0].paragraphs[0]; self.rich(p, heading, bold=True, size=11.5, color=RGBColor.from_string(BOX[kind][0]))
 
     def figure(self, path, width_cm, caption):
         self.fig_no += 1; self.picture(path, width_cm); p = self.para("", align=WD_ALIGN_PARAGRAPH.CENTER, after=4)
