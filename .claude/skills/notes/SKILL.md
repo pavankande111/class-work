@@ -26,12 +26,15 @@ Always read `instructions.md` first, and `NOTES/PROGRESS.md` (which chapters are
 - `tools/notes.py` – `Notes(subject, "ChN", class_label)` (subclass of qbank.Paper): `title, h1, h2, para, bullets, numbered, box(kind, heading, lines)` with kinds `key, def, board, exam, remember, ex, act, deriv`; `table(rows, widths)` + `shade_header()`; `figure(path, width_cm, caption)`; `eqn(tex)`; `derivation(title, steps)` (str lines or `('eq', tex)`); `example(q, steps, ans)`; `activity(title, lines)`; `mcqs([(q, opts, ans)])` + `answer_key()`; `coverage(keywords)`; `save(docx)` → also PDF.
 - Inline markup everywhere: `<b> <i> <sub> <sup>` (nesting allowed).
 - `tools/chapters/nf.py` – `save, box, arr, mt` for figures; `eq(lhs, rhs, cond, note)` balanced-equation formatter; `rich(formula)`.
+- **Physics / maths-heavy chapters:** `tools/chapters/pn.py` (`PNotes`, `finish()`; best templates `np12_13.py`, `np12_15.py`) and `tools/chapters/pf.py` (vectors, circuits, axes, magnets; `test_all()` makes contact sheets with `python3 npXX_NN_figs.py OUTDIR`). A raw line is rendered as an equation only if it contains a backslash (add `\,`). Multi-letter subscripts need braces. `dot()` radius is in points.
+- LibreOffice cannot run twice at the same time: build one chapter after another (use `flock`).
+- Check a suspected book misprint on the page image, not only in the extracted text.
 - Older figure helpers worth reusing: `c12.py` (`mol`, `scheme`), `l.py` (`axes`, `dot`), `figs.py`.
 
 ## Files
 - Script `tools/chapters/nNN_<prefix>.py` and figures `tools/chapters/nNN_<prefix>_figs.py` (dict `ALL`).
 - Output `NOTES/<PREFIX>_ChNN_<Name>/<PREFIX>_ChNN_<Name>_Notes.docx/.pdf`.
-- Prefixes: `S1` Std 10 Science 1, `S2` Std 10 Science 2, `A1` Std 10 Algebra, `M2` Std 10 Geometry, `C11` Chemistry XI, `C12` Chemistry XII, `S9` Std 9 Science.
+- Prefixes: `S1` Std 10 Science 1, `S2` Std 10 Science 2, `A1` Std 10 Algebra, `M2` Std 10 Geometry, `C11` Chemistry XI, `C12` Chemistry XII, `P11` Physics XI, `P12` Physics XII (scripts `np11_NN.py`, `np12_NN.py`), `S9` Std 9 Science.
 
 ## Per-chapter workflow
 1. Locate the chapter in the extracted text (`pdftotext -layout`), read **all** of it including boxes and exercise.

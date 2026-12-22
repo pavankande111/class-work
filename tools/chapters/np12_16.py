@@ -67,7 +67,7 @@ N.figure(fig["zreg"], 9.6, "Voltage regulator using a Zener diode")
 N.para("The Zener diode is <b>reverse biased</b>, in parallel with the load R_L. A resistance R_S in series limits the current. The input must be greater than V_Z.")
 N.eqs(r"I_S=I_Z+I_L,\qquad V_{in}=I_SR_S+V_Z,\qquad V_0=V_Z")
 N.bullets(["<b>(a) Input voltage increases:</b> I_S and I_Z increase. The drop across R_S increases. The voltage across the Zener and the load stays V_Z.", "<b>(b) Load resistance decreases:</b> the load current I_L increases. I_Z decreases by the same amount. I_S does not change, so V_0 does not change.", "<b>(c) No load:</b> I_L = 0. All the current flows through the Zener. The power dissipated in it is maximum. R_S must be chosen for this case."])
-N.derivation("Working range (without load)", ["Smallest input, when the Zener current is minimum:", r"V_{in(low)}=I_{Z(min)}R_S+V_Z", "Largest input, when the Zener current is maximum:", r"V_{in(high)}=I_{Z(max)}R_S+V_Z", "Maximum power rating of the Zener:", r"P_Z=I_{Z(max)}V_Z"])
+N.derivation("Working range (without load)", ["Smallest input, when the Zener current is minimum:", r"V_{in(low)}=I_{Z(min)}\,R_S+V_Z", "Largest input, when the Zener current is maximum:", r"V_{in(high)}=I_{Z(max)}\,R_S+V_Z", "Maximum power rating of the Zener:", r"P_Z=I_{Z(max)}\,V_Z"])
 N.para("If the current exceeds I_{Z(max)}, the diode is damaged by heat. This is the limitation of the circuit.")
 N.para("<b>Applications:</b> voltage regulator; fixed reference voltage in transistor biasing circuits; peak clipper (limiter) in wave shaping; protecting a meter from accidental high voltage.")
 N.box("remember", "Zener impedance", "V_Z is not perfectly constant. The diode has a small internal resistance R_Z (Zener impedance), so V_Z changes slightly with the current.")
@@ -148,6 +148,7 @@ N.h2("Output characteristic: I_C against V_{CE} at constant I_B")
 N.bullets(["In the <b>active region</b> I_C hardly depends on V_{CE}. It depends on I_B.", "For small V_{CE} (saturation region) I_C rises quickly.", "For I_B = 0 the transistor is in cut-off.", "The <b>output resistance</b> r_o (dynamic) is large, because the curves are almost flat:"])
 N.eqs(r"r_o=\left(\frac{\Delta V_{CE}}{\Delta I_C}\right)_{I_B}")
 
+N.box("board", "Corrections to the textbook", ["Eq. (16.6) is printed as β = α/(α – 1). This would be negative. The correct relation is β = α/(1 – α).", "In Fig. 16.23 (input characteristic) the horizontal axis must be V_{BE}, not V_{CE}. Fig. 16.24 is the <b>output</b> characteristic.", "In the photodiode section, holes are the minority carriers in the <b>n-region</b>, not in the p-region."])
 N.h1("10. Transistor as an Amplifier")
 N.box("def", "Amplifier", "A device that increases the amplitude of an alternating signal (voltage, current or power).")
 N.figure(fig["amp"], 11, "Common emitter amplifier")
@@ -164,8 +165,8 @@ N.figure(fig["gates"], 13.6, "Symbols and Boolean expressions of the logic gates
 N.tbl([["Gate", "Rule", "Remember"], ["NOT", "Output is the opposite of the input", "Inverter"], ["OR", "1 if any input is 1", "Logical addition"], ["AND", "1 only if all inputs are 1", "Logical multiplication"], ["NAND", "0 only if all inputs are 1", "AND followed by NOT"], ["NOR", "1 only if all inputs are 0", "OR followed by NOT"], ["X-OR", "1 only if the two inputs are different", "Compares two inputs"]], [3, 8, 6])
 N.h2("Truth tables")
 N.tbl([["A", "B", "OR", "AND", "NAND", "NOR", "X-OR"]] + [[str(a), str(b)] + [str(TT[k][i]) for k in ("OR", "AND", "NAND", "NOR", "X-OR")] for i, (a, b) in enumerate(AB)], [2, 2, 2.6, 2.6, 2.6, 2.6, 2.6])
-N.para("<b>NOT gate:</b> A = 0 gives Y = 1; A = 1 gives Y = 0.")
-N.eqs(r"\mathrm{X-OR:}\quad Y=A\oplus B=\overline{A}\cdot B+A\cdot\overline{B}")
+N.para("<b>NOT gate:</b> A = 0 gives Y = 1; A = 1 gives Y = 0. <b>X-OR gate:</b> its full Boolean expression is")
+N.eqs(r"Y=A\oplus B=\overline{A}\cdot B+A\cdot\overline{B}")
 N.figure(fig["switches"], 9.6, "AND and OR explained with switches (1 = closed switch, glowing lamp)")
 N.h2("Universal gates")
 N.para("NAND and NOR are called <b>universal gates</b>, because every other gate can be made by using only NAND gates or only NOR gates.")
@@ -195,15 +196,15 @@ N.qa([("Q18. α = 0.967, I_E = 10 mA. Base current?", "I_C = αI_E = 9.67 mA. I_
 
 N.h1("13. Quick Revision")
 N.tbl([["Device", "Bias", "Main point"], ["Rectifier diode", "Forward in one half cycle", "AC → pulsating DC"], ["Zener diode", "Reverse (breakdown)", "V_0 = V_Z; I_S = I_Z + I_L"], ["Photodiode", "Reverse", "Current ∝ intensity"], ["Solar cell", "None", "Light → electricity; I_{sc}, V_{oc}"], ["LED", "Forward", "hν ≈ E_g"], ["Transistor", "E–B forward, C–B reverse", "I_E = I_B + I_C; β = α/(1 – α)"], ["CE amplifier", "Active region", "A_v = –βR_L/r_i; A_p = βA_v"]], [4, 5.5, 7.5])
-N.box("exam", "CET / NEET / JEE corner", ["Average output voltage: half wave V_P/π, full wave 2V_P/π.", "A bridge rectifier uses 4 diodes and needs no centre tap.", "β = 49 for α = 0.98 and β = 19 for α = 0.95.", "The minimum photon energy a photodiode can detect is E_g: λ_{max} (nm) = 1240/E_g (eV).", "An LED with E_g = 1.9 eV emits about 650 nm, which is red.", "Transistor as a switch: cut-off = OFF, saturation = ON. As an amplifier: active region.", "NAND with its inputs joined works as a NOT gate."])
+N.box("exam", "CET / NEET / JEE corner", ["Average output voltage: half wave V_P/π, full wave 2V_P/π. Bridge rectifier: 4 diodes, no centre tap.", "β = 49 for α = 0.98 and β = 19 for α = 0.95.", "The minimum photon energy a photodiode can detect is E_g: λ_{max} (nm) = 1240/E_g (eV). An LED with E_g = 1.9 eV emits 650 nm (red).", "Transistor as a switch: cut-off = OFF, saturation = ON. As an amplifier: active region."])
 
 N.h1("14. Practice MCQs"); N.n = 0
 N.mcqs([("The ripple frequency of a full wave rectifier for 50 Hz input is", ["25 Hz", "50 Hz", "100 Hz", "200 Hz"], "c"),
-        ("In a capacitor filter the capacitor is connected", ["in series with the load", "in parallel with the load", "in series with the diode", "across the mains"], "b"),
+        ("In a capacitor filter the capacitor is connected", ["series with load", "parallel to load", "before diode", "in the mains"], "b"),
         ("A Zener diode as a voltage regulator is used in", ["forward bias", "reverse bias", "no bias", "any bias"], "b"),
         ("Zener breakdown occurs in a diode that is", ["lightly doped", "heavily doped", "undoped", "heated"], "b"),
         ("A photodiode is used in", ["forward bias", "reverse bias", "no bias", "breakdown"], "b"),
-        ("The colour of an LED depends on the", ["current", "size", "band gap", "voltage of the battery"], "c"),
+        ("The colour of an LED depends on the", ["current", "size", "band gap", "battery"], "c"),
         ("The most heavily doped region of a transistor is the", ["emitter", "base", "collector", "junction"], "a"),
         ("If α = 0.98, then β is", ["0.49", "49", "98", "50"], "b"),
         ("In a CE amplifier the phase difference between input and output is", ["0°", "90°", "180°", "270°"], "c"),
