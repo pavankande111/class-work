@@ -95,3 +95,4 @@ Algebra/Geometry = 1003000608/609 (check which), Chemistry XI = 1103030414, Chem
 | P12 | 11 Magnetic Materials | done (Physics XII; 16 pp, 18 figs, exercise solved) |
 | P12 | 12 Electromagnetic Induction | done (Physics XII; 19 pp, 26 figs, exercise solved) |
 | P12 | 13 AC Circuits | done (Physics XII; 16 pp, 18 figs, exercise solved) |
+| P12 | 14 Dual Nature of Radiation and Matter | done (Physics XII; 15 pp, 18 figs, exercise solved) |

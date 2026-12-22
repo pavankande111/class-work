@@ -26,14 +26,14 @@ def geiger(path):
 
 
 def scatter(path):
-    fig, ax = canvas(5.8, None, (-5.4, 5.4), (-3.0, 3.4)); K = 1.0
+    fig, ax = canvas(5.8, None, (-5.4, 5.4), (-3.0, 3.4)); K = .28
     for b in (.06, .3, .65, 1.1, 1.7, 2.4, -.35, -.8, -1.5, -2.3):
         r, v = np.array([-9.0, b]), np.array([1.0, 0.0]); P_ = []
         for _ in range(4000):
             v = v + .5 * .008 * K * .5 * r / np.hypot(*r)**3; r = r + .008 * v; v = v + .5 * .008 * K * .5 * r / np.hypot(*r)**3; P_.append(r.copy())
             if r[0] > 5.2 or r[0] < -9.5 or abs(r[1]) > 3.1: break
         P_ = np.array(P_); m = P_[:, 0] > -5.0; Q = P_[m]; curve(ax, Q[:, 0], Q[:, 1], RED, 1.6, arrow=.93)
-    circ(ax, (0, 0), .2, fc="#E8C872", z=6); T(ax, 0, 0, "+", fs=11); T(ax, .9, -.5 + .1, "nucleus", fs=10); T(ax, -4.3, 3.1, "α particles", RED, 10.5); T(ax, 1.5, 3.15, "deflected", fs=10); T(ax, -2.6, .52 - .05, "", fs=9); return save(fig, path)
+    circ(ax, (0, 0), .2, fc="#E8C872", z=6); T(ax, 0, 0, "+", fs=11); T(ax, .9, -.5 + .1, "nucleus", fs=10); T(ax, -4.3, 3.1, "α particles", RED, 10.5); return save(fig, path)
 
 
 def collapse(path):
@@ -58,9 +58,9 @@ def series(path):
 
 
 def orbits(path):
-    fig, ax = canvas(4.8, None, (-4.4, 5.0), (-3.4, 3.4)); circ(ax, (0, 0), .22, fc=P, z=5); T(ax, 0, 0, "+", fs=11)
+    fig, ax = canvas(5.2, None, (-4.4, 6.6), (-3.4, 3.4)); circ(ax, (0, 0), .22, fc=P, z=5); T(ax, 0, 0, "+", fs=11)
     for n, r in ((1, .75), (2, 1.5), (3, 2.3), (4, 3.15)): circ(ax, (0, 0), r, fc="none", ec=GREY, lw=1.3); T(ax, *pt((0, 0), r + .02, 250), f"n={n}", fs=9.5, bg="white")
-    a, b = pt((0, 0), 2.3, 60), pt((0, 0), 1.5, 45); dot(ax, a, c=BLUE, r=6); V(ax, a, b, BLUE, 2); wavy(ax, (1.6, 1.4), (3.9, 2.5), 5, .11, c=RED); T(ax, 3.7, 1.7, r"$h\nu=E_m-E_n$", RED, 12); p = pt((0, 0), 3.15, 150); dot(ax, p, c=BLUE, r=6); V(ax, p, pt((0, 0), 2.2, 150), GREEN, 2); T(ax, -3.35, 2.4, "electron\n(attracted by\nthe nucleus)", GREEN, 9.5); return save(fig, path)
+    a, b = pt((0, 0), 2.3, 60), pt((0, 0), 1.5, 45); dot(ax, a, c=BLUE, r=6); V(ax, a, b, BLUE, 2); wavy(ax, (1.6, 1.4), (3.9, 2.5), 5, .11, c=RED); T(ax, 5.0, 1.8, r"$h\nu=E_m-E_n$", RED, 12); p = pt((0, 0), 3.15, 150); dot(ax, p, c=BLUE, r=6); V(ax, p, pt((0, 0), 2.2, 150), GREEN, 2); T(ax, -3.35, 2.4, "electron\n(attracted by\nthe nucleus)", GREEN, 9.5); return save(fig, path)
 
 
 def levels(path):
@@ -86,14 +86,14 @@ def force(path):
 
 
 def bind(path):
-    D = [(2, 1.112, "²H"), (3, 2.573, "³He"), (4, 7.074, "⁴He"), (6, 5.332, "⁶Li"), (7, 5.606, ""), (9, 6.463, ""), (12, 7.680, "¹²C"), (14, 7.476, "¹⁴N"), (16, 7.976, "¹⁶O"), (20, 8.032, ""), (24, 8.261, ""), (32, 8.493, "³²S"), (40, 8.551, ""), (56, 8.790, "⁵⁶Fe"), (75, 8.701, ""), (98, 8.635, "⁹⁸Mo"), (127, 8.445, "¹²⁷I"), (141, 8.354, ""), (184, 8.005, "¹⁸⁴W"), (197, 7.916, "¹⁹⁷Au"), (208, 7.867, ""), (238, 7.570, "²³⁸U")]
+    D = [(2, 1.112, "²H"), (3, 2.573, "³He"), (4, 7.074, "⁴He"), (6, 5.332, "⁶Li"), (7, 5.606, ""), (9, 6.463, ""), (12, 7.680, "¹²C"), (14, 7.476, "¹⁴N"), (16, 7.976, "¹⁶O"), (20, 8.032, ""), (24, 8.261, ""), (32, 8.493, "³²S"), (40, 8.551, ""), (56, 8.790, "⁵⁶Fe"), (75, 8.701, ""), (98, 8.635, "⁹⁸Mo"), (127, 8.445, "¹²⁷I"), (141, 8.354, ""), (184, 8.005, ""), (197, 7.916, "¹⁹⁷Au"), (208, 7.867, ""), (238, 7.570, "²³⁸U")]
     fig, ax = canvas(6.4, None, (-1.6, 10.8), (-1.2, 6.6)); s = lambda a, e: (a / 25, e * .6); V(ax, (0, 0), (10.6, 0), INK, 1.4); V(ax, (0, 0), (0, 6.3), INK, 1.4); [(L(ax, (0, .6 * e), (10, .6 * e), c="#DDDDDD", lw=.8, z=0), T(ax, -.35, .6 * e, str(e), fs=10)) for e in (2, 4, 6, 8)]; [T(ax, a / 25, -.35, str(a), fs=10) for a in (0, 50, 100, 150, 200, 250)]
-    rect(ax, 2, 0, 1.2, 5.6, fc="#E9F3E4", ec="none", z=0); Q = np.array([s(a, e) for a, e, _ in D]); ax.plot(Q[:, 0], Q[:, 1], color=RED, lw=1.9, zorder=4); ax.plot(Q[:, 0], Q[:, 1], "o", color=RED, ms=4.5, zorder=5); off = {"²H": (.4, 0), "³He": (.45, 0), "⁴He": (-.0, .28), "⁶Li": (.4, -.15), "¹²C": (-.12, .3), "¹⁴N": (.5, -.15), "¹⁶O": (.45, .02)}
-    [T(ax, *(s(a, e) + np.array(off.get(n, (0, .32)))), n, fs=10) for a, e, n in D if n]; T(ax, 5.2, -.85, "mass number A", fs=10.5); T(ax, -1.2, 3, r"$E_B/A$ (MeV)", fs=11, rot=90); T(ax, 2.6, 2.6, "most\nstable", GREEN, 9.5); V(ax, (.5, 1.6), (1.7, 1.6), BLUE, 1.8); T(ax, 1.2, 1.2, "fusion", BLUE, 10); V(ax, (9.4, 3.2), (6.6, 3.2), PURPLE, 1.8); T(ax, 8.0, 2.8, "fission", PURPLE, 10); return save(fig, path)
+    rect(ax, 2, 0, 1.2, 5.6, fc="#E9F3E4", ec="none", z=0); Q = np.array([s(a, e) for a, e, _ in D]); ax.plot(Q[:, 0], Q[:, 1], color=RED, lw=1.9, zorder=4); ax.plot(Q[:, 0], Q[:, 1], "o", color=RED, ms=4.5, zorder=5); off = {"²H": (.4, 0), "³He": (.5, .05), "⁴He": (-.55, 0), "⁶Li": (.4, -.15), "¹²C": (-.12, .3), "¹⁴N": (.5, -.4), "¹⁶O": (.62, -.22)}
+    [T(ax, *(s(a, e) + np.array(off.get(n, (0, .32)))), n, fs=10) for a, e, n in D if n]; T(ax, 5.2, -.85, "mass number A", fs=10.5); T(ax, -1.2, 3, r"$E_B/A$ (MeV)", fs=11, rot=90); T(ax, 2.6, 2.6, "most\nstable", GREEN, 9.5); V(ax, (.7, 2.6), (1.8, 2.6), BLUE, 1.8); T(ax, 1.25, 2.2, "fusion", BLUE, 10); V(ax, (9.4, 3.2), (6.6, 3.2), PURPLE, 1.8); T(ax, 8.0, 2.8, "fission", PURPLE, 10); return save(fig, path)
 
 
 def defect(path):
-    fig, ax = canvas(5.4, None, (-.6, 9.6), (-2.2, 2.4)); g = [(0.2, .9, 1), (1.1, 1.2, 0), (.4, 0, 0), (1.4, .1, 1)]; [circ(ax, (x, y), .28, fc=P if z else NN) for x, y, z in g]; V(ax, (2.3, .6), (4.0, .6), INK, 2); T(ax, 3.15, 1.0, "combine", fs=10); nuc(ax, 5.2, .6, 2, 2, .28, 2); wavy(ax, (6.1, .9), (8.0, 1.7), 5, .1, c=RED); T(ax, 8.1, 1.1, "energy\n" + r"$\Delta M\,c^2$", RED, 12); T(ax, .8, -1.0, "2p + 2n\n(more mass)", fs=10); T(ax, 5.2, -1.0, "helium nucleus\n(less mass)", fs=10); return save(fig, path)
+    fig, ax = canvas(5.4, None, (-.6, 9.6), (-2.2, 2.4)); g = [(0.2, .9, 1), (1.1, 1.2, 0), (.4, 0, 0), (1.4, .1, 1)]; [circ(ax, (x, y), .28, fc=P if z else NN) for x, y, z in g]; V(ax, (2.3, .6), (4.0, .6), INK, 2); T(ax, 3.15, 1.0, "combine", fs=10); nuc(ax, 5.2, .6, 2, 2, .28, 2); wavy(ax, (6.1, .9), (8.0, 1.7), 5, .1, c=RED); T(ax, 8.7, .7, "energy\n" + r"$\Delta M\,c^2$", RED, 12); T(ax, .8, -1.0, "2p + 2n\n(more mass)", fs=10); T(ax, 5.2, -1.0, "helium nucleus\n(less mass)", fs=10); return save(fig, path)
 
 
 def decays(path):
@@ -107,7 +107,7 @@ def decays(path):
 
 
 def abg(path):
-    fig, ax = canvas(5.0, None, (-4.4, 4.8), (-1.5, 4.4)); grid(ax, np.arange(-2.6, 2.7, .87), np.arange(.7, 3.6, .8), fin, .13); rect(ax, -.6, -1.3, 1.2, 1.2, fc=GREY); rect(ax, -.1, -.8, .2, .75, fc="white", z=5); dot(ax, (0, -.7), c=RED, r=5); T(ax, 2.2, -.8, "radioactive source\nin a lead block", fs=9.5); V(ax, (0, -.1), (0, 4.1), PURPLE, 2.2); k = np.linspace(0, .62, 40); curve(ax, -6 + 6 * np.cos(k), 6 * np.sin(k), RED, 2.2, arrow=.97); k = np.linspace(0, 1.55, 40); curve(ax, 2.2 - 2.2 * np.cos(k), 2.2 * np.sin(k), BLUE, 2.2, arrow=.97); T(ax, .3, 4.0, "γ", PURPLE, 13); T(ax, -1.35, 3.9, "α", RED, 13); T(ax, 2.6, 2.3, "β⁻", BLUE, 13); T(ax, -3.6, 2.0, "field into\nthe paper", BLUE, 9.5); return save(fig, path)
+    fig, ax = canvas(5.0, None, (-4.4, 4.8), (-1.5, 4.4)); grid(ax, np.arange(-2.6, 2.7, .87), np.arange(.7, 3.6, .8), fin, .13); rect(ax, -.6, -1.3, 1.2, 1.2, fc=GREY); rect(ax, -.1, -.8, .2, .75, fc="white", z=5); dot(ax, (0, -.7), c=RED, r=5); T(ax, 2.2, -.8, "radioactive source\nin a lead block", fs=9.5); V(ax, (0, -.1), (0, 4.1), PURPLE, 2.2); k = np.linspace(0, .62, 40); curve(ax, -6 + 6 * np.cos(k), 6 * np.sin(k), RED, 2.2, arrow=.97); k = np.linspace(0, 1.55, 40); curve(ax, 2.2 - 2.2 * np.cos(k), 2.2 * np.sin(k), BLUE, 2.2, arrow=.97); T(ax, .3, 4.0, "γ", PURPLE, 13); T(ax, -1.35, 3.9, "α", RED, 13); T(ax, 3.3, 2.3, "β⁻", BLUE, 13); T(ax, -3.6, 2.0, "field into\nthe paper", BLUE, 9.5); return save(fig, path)
 
 
 def co57(path):
@@ -117,12 +117,12 @@ def co57(path):
 
 
 def chain238(path):
-    seq = "αββααααα ββαββα".replace(" ", ""); fig, ax = canvas(6.4, None, (-1.5, 11.6), (-1.2, 8.6)); Z, A = 92, 238; X = lambda z: (z - 81) * .95; Y = lambda a: (a - 206) / 4; nm = {92: "U", 90: "Th", 91: "Pa", 88: "Ra", 86: "Rn", 84: "Po", 82: "Pb", 83: "Bi"}; pts = [(Z, A)]
+    seq = "αββααααα ββαββα".replace(" ", ""); fig, ax = canvas(6.4, None, (-1.2, 14.2), (-1.2, 8.6)); Z, A = 92, 238; X = lambda z: (z - 81) * 1.2; Y = lambda a: (a - 206) / 4; nm = {92: "U", 90: "Th", 91: "Pa", 88: "Ra", 86: "Rn", 84: "Po", 82: "Pb", 83: "Bi"}; pts = [(Z, A)]
     for k in seq: Z, A = (Z - 2, A - 4) if k == "α" else (Z + 1, A); pts.append((Z, A))
     assert (Z, A) == (82, 206) and seq.count("α") == 8 and seq.count("β") == 6
-    for (z0, a0), (z1, a1), k in zip(pts, pts[1:], seq): p, q = np.array((X(z0), Y(a0))), np.array((X(z1), Y(a1))); d = q - p; V(ax, p + .17 * d, q - .2 * d, RED if k == "α" else BLUE, 1.7, ms=9)
+    for (z0, a0), (z1, a1), k in zip(pts, pts[1:], seq): p, q = np.array((X(z0), Y(a0))), np.array((X(z1), Y(a1))); d = q - p; V(ax, p + (.17 if k == "α" else .32) * d, q - (.2 if k == "α" else .3) * d, RED if k == "α" else BLUE, 1.7, ms=9)
     for z, a in pts: T(ax, X(z), Y(a), rf"$^{{{a}}}{nm[z]}$", fs=9.5)
-    V(ax, (0, -.55), (11.2, -.55), INK, 1.3); T(ax, 5.6, -1.0, "atomic number Z increases", fs=10); T(ax, 1.6, 7.6, "red: α decay (8)", RED, 10.5); T(ax, 1.6, 7.0, "blue: β decay (6)", BLUE, 10.5); return save(fig, path)
+    V(ax, (0, -.55), (13.6, -.55), INK, 1.3); T(ax, 6.6, -1.0, "atomic number Z increases", fs=10); T(ax, 1.6, 7.6, "red: α decay (8)", RED, 10.5); T(ax, 1.6, 7.0, "blue: β decay (6)", BLUE, 10.5); return save(fig, path)
 
 
 def decaycurve(path):
@@ -136,14 +136,14 @@ def fission(path):
 
 
 def chain(path):
-    fig, ax = canvas(6.0, None, (-.6, 11.0), (-3.5, 3.5)); 
+    fig, ax = canvas(6.0, None, (-.6, 11.0), (-4.0, 3.5)); 
     def node(x, y): circ(ax, (x, y), .32, fc="#E8C872", z=5); T(ax, x, y, "U", fs=10)
     V(ax, (-.4, 0), (.6, 0), INK, 1.4); node(1, 0); l1 = [(4.2, y) for y in (2.2, 0, -2.2)]
     for x, y in l1: V(ax, (1.3, y * .1), (x - .35, y * .97), INK, 1.4, ms=9); node(x, y)
     for x, y in l1:
         for d in (.75, 0, -.75): q = (7.6, y + d); V(ax, (x + .32, y + d * .1), (q[0] - .35, q[1]), INK, 1.2, ms=8); circ(ax, q, .26, fc="#E8C872", z=5); [V(ax, (q[0] + .28, q[1]), (9.2, q[1] + e), GREY, 1, ms=7) for e in (.22, 0, -.22)]
-    for x, s in ((1, "1"), (4.2, "3"), (7.6, "9")): T(ax, x, -3.25, s, fs=12)
-    T(ax, 9.9, -3.25, "27 …", fs=12); T(ax, 9.9, 3.2, "neutrons", fs=10); return save(fig, path)
+    for x, s in ((1, "1"), (4.2, "3"), (7.6, "9")): T(ax, x, -3.65, s, fs=12)
+    T(ax, 9.9, -3.65, "27 …", fs=12); T(ax, 9.9, 3.2, "neutrons", fs=10); return save(fig, path)
 
 
 def reactor(path):
