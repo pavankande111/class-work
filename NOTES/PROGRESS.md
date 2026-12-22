@@ -75,3 +75,4 @@ Algebra/Geometry = 1003000608/609 (check which), Chemistry XI = 1103030414, Chem
 | P11 | 5 Gravitation | done (Physics XI; 22 pp, 16 figs, exercise solved) |
 | P11 | 6 Mechanical Properties of Solids | done (Physics XI; 16 pp, 12 figs, exercise solved) |
 | P11 | 7 Thermal Properties of Matter | done (Physics XI; 22 pp, 13 figs, exercise solved) |
+| P11 | 8 Sound | done (Physics XI; 16 pp, 9 figs, exercise solved) |
