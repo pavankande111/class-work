@@ -105,9 +105,9 @@ def areas(path):
 
 
 def paths(path):
-    fig, ax = canvas(W, None, (0, 17.6), (-1.7, 3.9)); v = np.linspace(.8, 2.8, 50); f = lambda v: 2.24 / v
+    fig, ax = canvas(W, None, (0, 18.2), (-1.7, 3.9)); v = np.linspace(.8, 2.8, 50); f = lambda v: 2.24 / v
     for i, x in enumerate((.8, 5.3, 9.8, 14.3)):
-        O = (x, 0); pv(ax, O, 3.3, 3.4); A, B, C, D = (x + .8, 2.8), (x + 2.8, .8), (x + 2.8, 2.8), (x + .8, .8)
+        O = (x, 0); pv(ax, O, 3.6, 3.4); A, B, C, D = (x + .8, 2.8), (x + 2.8, .8), (x + 2.8, 2.8), (x + .8, .8)
         if i == 1: fillu(ax, x + v, f(v), 0)
         if i == 2: fillu(ax, np.array([A[0], C[0]]), np.array([2.8, 2.8]), 0)
         if i == 3: fillu(ax, np.array([D[0], B[0]]), np.array([.8, .8]), 0)
@@ -141,9 +141,9 @@ def revirr(path):
 
 
 def four(path):
-    fig, ax = canvas(W, None, (0, 17.6), (-2.3, 3.9)); v = np.linspace(.8, 2.9, 60)
+    fig, ax = canvas(W, None, (0, 18.2), (-2.3, 3.9)); v = np.linspace(.8, 2.9, 60)
     for x, n, e in ((.8, "(a) isothermal", "ΔT = 0"), (5.3, "(b) isobaric", "Δp = 0"), (9.8, "(c) isochoric", "ΔV = 0"), (14.3, "(d) adiabatic", "Q = 0")):
-        O = (x, 0); pv(ax, O, 3.3, 3.4)
+        O = (x, 0); pv(ax, O, 3.6, 3.4)
         if "iso" in n and "therm" in n or "adia" in n:
             g = 1.0 if "therm" in n else 1.5; y = 2.9 * (.8 / v)**g; curve(ax, x + v, y, RED, 2.4, arrow=.45); A, B = (x + .8, 2.9), (x + 2.9, y[-1]); lab = ("$V_i$", "$V_f$", "$p_i$", "$p_f$")
         elif "bar" in n: A, B = (x + .8, 1.9), (x + 2.8, 1.9); ray(ax, A, B, RED, 2.4, .55); lab = ("$V_i$", "$V_f$", "p", "")
@@ -193,8 +193,8 @@ def flow(ax, x, y, wC, wW, th, tc, fr=False, h=1.4, r=.35, labs=("$Q_H$", "$W$",
 
 def engine(path):
     fig, ax = canvas(W, None, (0, 14.8), (-1.9, 4.2)); flow(ax, 2.8, .2, .65, .75, "hot reservoir $T_H$", "cold reservoir $T_C$", bw=3.2); circ(ax, (3.0, 1.6), .95, ec=INK, lw=1.4, z=5); T(ax, .9, 1.8, "engine", fs=10.5); L(ax, (1.45, 1.8), (2.05, 1.7), lw=1); T(ax, 3.2, -1.5, "(a) energy flow: $W=|Q_H|-|Q_C|$", fs=10.5)
-    O = (7.8, -.4); pv(ax, O, 6.4, 4.2); v = np.linspace(1.3, 4.3, 60); hi = 4.75 / v**1.15; lo = 2.0 / v**1.15; X = O[0] + v; ax.fill_between(X, O[1] + lo, O[1] + hi, color="#CFE0F2", zorder=0); curve(ax, X, O[1] + hi, RED, 2.3, arrow=.45); curve(ax, X[::-1], O[1] + lo[::-1], BLUE, 2.3, arrow=.5); A, B, C, D = (X[0], O[1] + lo[0]), (X[0], O[1] + hi[0]), (X[-1], O[1] + hi[-1]), (X[-1], O[1] + lo[-1]); ray(ax, A, B, ORANGE, 2.3, .55); ray(ax, C, D, GREEN, 2.3, .65); dot(ax, A, B, C, D)
-    T(ax, A[0] - .3, A[1], "A"); T(ax, B[0] - .1, B[1] + .3, "B"); T(ax, C[0] + .3, C[1] + .1, "C"); T(ax, D[0] + .3, D[1], "D"); T(ax, 8.45, 2.0, "heat\nabsorbed", ORANGE, 9.5) if 0 else T(ax, 8.75, 1.9, "heat\nabsorbed", ORANGE, 9.2, ha="right") if 0 else T(ax, 8.8, 2.05, "heat absorbed", ORANGE, 9.5, rot=90); T(ax, 11.4, 2.2, "work done by gas", RED, 10); T(ax, 13.3, .15, "heat rejected", GREEN, 9.5) if 0 else T(ax, 13.45, .28, "heat\nrejected", GREEN, 9.5); T(ax, 9.95, -.05, "work done on gas", BLUE, 9.2); T(ax, 10.7, 1.05, "area = W", fs=10.5); T(ax, 10.8, -1.5, "(b) p–V diagram of a heat engine", fs=10.5); return save(fig, path)
+    O = (7.8, -.4); pv(ax, O, 6.4, 4.2); v = np.linspace(1.3, 4.3, 60); hi = 4.75 / v**1.15; lo = 1.75 / v**1.15; X = O[0] + v; ax.fill_between(X, O[1] + lo, O[1] + hi, color="#CFE0F2", zorder=0); curve(ax, X, O[1] + hi, RED, 2.3, arrow=.45); curve(ax, X[::-1], O[1] + lo[::-1], BLUE, 2.3, arrow=.5); A, B, C, D = (X[0], O[1] + lo[0]), (X[0], O[1] + hi[0]), (X[-1], O[1] + hi[-1]), (X[-1], O[1] + lo[-1]); ray(ax, A, B, ORANGE, 2.3, .55); ray(ax, C, D, GREEN, 2.3, .65); dot(ax, A, B, C, D)
+    T(ax, A[0] - .1, A[1] - .33, "A"); T(ax, B[0] - .1, B[1] + .3, "B"); T(ax, C[0] + .3, C[1] + .15, "C"); T(ax, D[0] + .3, D[1] - .1, "D"); T(ax, 8.5, 2.1, "heat absorbed", ORANGE, 9.5, rot=90); T(ax, 12.0, 1.9, "work done by gas", RED, 10); T(ax, 13.75, .15, "heat rejected", GREEN, 9.5) if 0 else None; T(ax, 13.4, .62, "heat\nrejected", GREEN, 9.2); T(ax, 10.2, -.1, "work done on gas", BLUE, 9.2); T(ax, 9.75, 1.12, "W", fs=13); T(ax, 10.8, -1.5, "(b) p–V diagram of a heat engine", fs=10.5); return save(fig, path)
 
 
 def serp(ax, x, y, w, n, dy, c, lw=3.2):
@@ -204,11 +204,11 @@ def serp(ax, x, y, w, n, dy, c, lw=3.2):
     P.append((x, P[-1][1])); L(ax, *P, c=c, lw=lw, z=3); return P[-1]
 def fridge(path):
     fig, ax = canvas(W, None, (0, 14.8), (-1.6, 5.6)); rect(ax, .6, -.1, 4.0, 5.2, fc="#EAF2FB", lw=2.4); T(ax, 2.6, .4, "inside of refrigerator (cold)", BLUE, 9.5); B, R = BLUE, RED
-    e = serp(ax, 1.4, 4.2, 1.7, 6, .45, B); q = serp(ax, 12.0, 4.2, -1.7, 6, .45, R); L(ax, (1.4, 4.2), (1.4, 4.7), (6.6, 4.7), c=B, lw=3.2); L(ax, (7.4, 4.7), (12.0, 4.7), (12.0, 4.2), c=R, lw=3.2); L(ax, e, (1.4, .95), (6.0, .95), c=B, lw=3.2); L(ax, q, (12.0, .95), (8.0, .95), c=R, lw=3.2)
+    e = serp(ax, 1.4, 4.2, 1.1, 6, .45, B); q = serp(ax, 12.0, 4.2, -1.7, 6, .45, R); L(ax, (1.4, 4.2), (1.4, 4.7), (6.6, 4.7), c=B, lw=3.2); L(ax, (7.4, 4.7), (12.0, 4.7), (12.0, 4.2), c=R, lw=3.2); L(ax, e, (1.4, .95), (6.0, .95), c=B, lw=3.2); L(ax, q, (12.0, .95), (8.0, .95), c=R, lw=3.2)
     poly(ax, [(6.6, 5.0), (6.6, 4.4), (7.4, 5.0), (7.4, 4.4)], fc=LY, z=4); T(ax, 7.0, 5.3, "expansion valve", fs=10); circ(ax, (7.0, .95), .95, fc=LGR, lw=2, z=4); T(ax, 7.0, .95, "comp-\nressor", fs=9.5); V(ax, (7.0, -1.0), (7.0, -.02), GREEN, 3, ms=17); T(ax, 7.4, -.75, "work W", GREEN, 10.5, ha="left")
     V(ax, (9.4, 4.7), (8.8, 4.7), R, 3, ms=20); V(ax, (5.6, 4.7), (5.0, 4.7), B, 3, ms=20); V(ax, (4.9, .95), (5.6, .95), B, 3, ms=20); V(ax, (9.0, .95), (9.7, .95), R, 3, ms=20)
-    T(ax, 3.7, 3.5, "evaporator\ncoil", BLUE, 9.5); T(ax, 9.3, 3.4, "condenser\ncoil", RED, 9.5); T(ax, 6.0, 2.6, "low p", BLUE, 10); T(ax, 8.2, 2.6, "high p", RED, 10); fat(ax, (.0, 3.0), (1.25, 3.0), BLUE, 6); T(ax, .75, 2.45, "$Q_C$", BLUE, 13); fat(ax, (12.2, 3.0), (13.6, 3.0), RED, 7); T(ax, 13.9, 3.45, "$Q_H$ to room", RED, 11); 
-    for p, s in (((6.2, 4.2), "1"), ((2.25, 4.45), "2"), ((8.1, 1.7), "3"), ((11.2, 4.45), "4")): circ(ax, p, .2, fc="white", ec=INK, lw=1.2, z=6); T(ax, *p, s, fs=9, zorder=8)
+    T(ax, 3.55, 3.3, "evaporator\ncoil", BLUE, 9.5); T(ax, 9.3, 3.4, "condenser\ncoil", RED, 9.5); T(ax, 6.0, 2.6, "low p", BLUE, 10); T(ax, 8.2, 2.6, "high p", RED, 10); fat(ax, (.0, 3.0), (1.25, 3.0), BLUE, 6); T(ax, .25, 2.45, "$Q_C$", BLUE, 13); fat(ax, (12.2, 3.0), (13.6, 3.0), RED, 7); T(ax, 13.9, 3.45, "$Q_H$ to room", RED, 11); 
+    for p, s in (((6.2, 4.2), "1"), ((3.0, 4.35), "2"), ((8.1, 1.7), "3"), ((11.2, 4.45), "4")): circ(ax, p, .2, fc="white", ec=INK, lw=1.2, z=6); T(ax, *p, s, fs=9, zorder=8)
     return save(fig, path)
 
 
@@ -227,7 +227,7 @@ def limits(path):
 
 
 def second(path):
-    fig, ax = canvas(W, None, (0, 17.6), (-2.5, 4.2)); flow(ax, 2.0, .2, .6, .7, "hot", "cold", bw=2.6); flow(ax, 6.2, .2, 0, 1.1, "hot", "cold", bw=2.6); flow(ax, 10.6, .2, .75, .55, "hot", "cold", fr=True, bw=2.6); flow(ax, 15.2, .2, 1.0, 0, "hot", "cold", fr=True, bw=2.6)
+    fig, ax = canvas(W, None, (0, 17.6), (-2.5, 4.2)); flow(ax, 2.0, .2, .6, .7, "hot", "cold", bw=2.6); flow(ax, 6.2, .2, 0, .75, "hot", "cold", bw=2.6); flow(ax, 10.6, .2, .75, .55, "hot", "cold", fr=True, bw=2.6); flow(ax, 15.2, .2, 1.0, 0, "hot", "cold", fr=True, bw=2.6)
     for x, a, b, c in ((2.2, "(a) real engine", "possible", GREEN), (6.5, "(b) perfect engine", "impossible", RED), (10.9, "(c) real refrigerator", "possible", GREEN), (15.2, "(d) perfect refrigerator", "impossible", RED)):
         T(ax, x, -1.3, a, fs=10); T(ax, x, -2.0, b, c, 11)
     for x in (6.5, 15.2): L(ax, (x - 1.2, .4), (x + 1.2, 2.8), c=RED, lw=3, z=8, alpha=.75); L(ax, (x - 1.2, 2.8), (x + 1.2, .4), c=RED, lw=3, z=8, alpha=.75)
@@ -235,14 +235,15 @@ def second(path):
 
 
 def carnot(path):
-    fig, ax = canvas(6.4, None, (-.2, 12.4), (-1.0, 7.4)); g, TH, TC = 1.4, 13.0, 8.4; V1, V2 = 2.6, 5.4; k = (TH / TC)**(1 / (g - 1)); k = 1.75; TC = TH / k**(g - 1); V4, V3 = V1 * k, V2 * k; s = 1.0; O = (.8, 0); axes(ax, O, 11.2, 6.8, "V", "p"); iso = lambda v, T: T * 1.15 / v; adi = lambda v, v0, T0: T0 * 1.15 / v0 * (v0 / v)**g
+    fig, ax = canvas(6.4, None, (-.2, 12.4), (-1.0, 7.4)); g, TH = 1.67, 11.4; V1, V2 = 1.9, 4.8; k = 1.98; TC = TH / k**(g - 1); V4, V3 = V1 * k, V2 * k; O = (.8, 0); axes(ax, O, 11.2, 6.8, "V", "p"); iso = lambda v, T: T / v; adi = lambda v, v0, T0: T0 / v0 * (v0 / v)**g
     a = np.linspace(V1, V2, 50); b = np.linspace(V2, V3, 50); c = np.linspace(V3, V4, 50); d = np.linspace(V4, V1, 50); X = np.r_[a, b, c, d]; Y = np.r_[iso(a, TH), adi(b, V2, TH), iso(c, TC), adi(d, V1, TH)]; ax.fill(O[0] + X, Y, color="#E3EDF8", zorder=0)
-    curve(ax, O[0] + a, iso(a, TH), RED, 2.6, arrow=.5); curve(ax, O[0] + b, adi(b, V2, TH), GREEN, 2.6, arrow=.5); curve(ax, O[0] + c, iso(c, TC), BLUE, 2.6, arrow=.5); curve(ax, O[0] + d, adi(d, V1, TH), ORANGE, 2.6, arrow=.5)
-    e = np.linspace(2.3, V1, 10); L(ax, *zip(O[0] + e, iso(e, TH)), c=RED, ls=":", lw=1.4); e = np.linspace(V2, 7.6, 20); L(ax, *zip(O[0] + e, iso(e, TH)), c=RED, ls=":", lw=1.4); T(ax, O[0] + 8.0, iso(7.6, TH) + .05, "$T_H$", RED, 13); e = np.linspace(V3, 10.4, 10); L(ax, *zip(O[0] + e, iso(e, TC)), c=BLUE, ls=":", lw=1.4); T(ax, O[0] + 10.8, iso(10.4, TC), "$T_C$", BLUE, 13)
+    for v, y, cc in ((a, iso(a, TH), RED), (b, adi(b, V2, TH), GREEN), (c, iso(c, TC), BLUE), (d, adi(d, V1, TH), ORANGE)): curve(ax, O[0] + v, y, cc, 2.6, arrow=.5)
+    e = np.linspace(V2, 6.6, 20); L(ax, *zip(O[0] + e, iso(e, TH)), c=RED, ls=":", lw=1.4); T(ax, O[0] + 6.95, iso(6.6, TH) + .12, "$T_H$", RED, 13); e = np.linspace(V3, 10.3, 10); L(ax, *zip(O[0] + e, iso(e, TC)), c=BLUE, ls=":", lw=1.4); T(ax, O[0] + 10.7, iso(10.3, TC), "$T_C$", BLUE, 13)
     P = {"A": (V1, iso(V1, TH)), "B": (V2, iso(V2, TH)), "C": (V3, iso(V3, TC)), "D": (V4, iso(V4, TC))}
-    for (n, (v, p)), i, o in zip(P.items(), "1234", ((.55, .25), (.35, .3), (.1, .35), (-.3, -.3))): q = (O[0] + v, p); dot(ax, q); T(ax, q[0] + o[0], q[1] + o[1], n, fs=13); L(ax, (q[0], 0), q, c=GREY, ls="--", lw=.9, z=1); T(ax, q[0], -.35, f"$V_{i}$", fs=12)
-    V(ax, (O[0] + 4.3, 5.6), (O[0] + 4.0, 4.1), RED, 3, ms=17); T(ax, O[0] + 5.6, 5.9, "$Q_H$ absorbed from source", RED, 11.5); m = (V3 + V4) / 2; V(ax, (O[0] + m - .4, iso(m, TC) - .05), (O[0] + m - .6, .35), BLUE, 3, ms=17); T(ax, O[0] + m + .75, .55, "$Q_C$ to sink", BLUE, 11)
-    T(ax, O[0] + 5.35, 3.65, "isothermal\nexpansion", RED, 9.5); T(ax, O[0] + 7.7, 2.75 - .35, "adiabatic\nexpansion", GREEN, 9.5) if 0 else T(ax, O[0] + 8.0, 1.62 + .7, "", fs=9); T(ax, O[0] + 7.55, 1.4 + .0, "adiabatic expansion", GREEN, 9.5, ha="left") if 0 else None; T(ax, O[0] + 4.9, 2.55, "W", fs=14); T(ax, O[0] + 2.25, 3.0, "adiabatic\ncompression", ORANGE, 9.5); T(ax, O[0] + 7.2, 2.55 - .1, "", fs=9); T(ax, O[0] + 9.2, 2.5, "adiabatic\nexpansion", GREEN, 9.5); V(ax, (O[0] + 8.4, 2.3), (O[0] + 7.3, 1.75), GREEN, 1.2, ms=9); T(ax, O[0] + 5.9, 1.3, "isothermal\ncompression", BLUE, 9.5) if 0 else T(ax, O[0] + 3.4, 1.2, "isothermal\ncompression", BLUE, 9.5); V(ax, (O[0] + 4.3, 1.2), (O[0] + 5.8, 1.72), BLUE, 1.2, ms=9); return save(fig, path)
+    for (n, (v, p)), i, o in zip(P.items(), "1234", ((.4, .2), (.3, .3), (.1, .35), (-.32, -.25))):
+        q = (O[0] + v, p); dot(ax, q); T(ax, q[0] + o[0], q[1] + o[1], n, fs=13); L(ax, (q[0], 0), q, c=GREY, ls="--", lw=.9, z=1); T(ax, q[0] + (.2 if i == "4" else -.1 if i == "2" else 0), -.35, f"$V_{i}$", fs=12)
+    V(ax, (O[0] + 3.9, 5.7), (O[0] + 3.1, 4.0), RED, 3, ms=17); T(ax, O[0] + 5.6, 6.0, "$Q_H$ absorbed from source", RED, 11.5); m = 7.0; V(ax, (O[0] + m, iso(m, TC) - .05), (O[0] + m - .25, .3), BLUE, 3, ms=17); T(ax, O[0] + m + .95, .5, "$Q_C$ to sink", BLUE, 11)
+    T(ax, O[0] + 4.9, 4.0, "isothermal expansion", RED, 9.5); V(ax, (O[0] + 3.7, 3.85), (O[0] + 3.35, 3.55), RED, 1.2, ms=9); T(ax, O[0] + 9.6, 2.3, "adiabatic expansion", GREEN, 9.5); V(ax, (O[0] + 8.5, 2.05), (O[0] + 7.7, 1.2), GREEN, 1.2, ms=9); T(ax, O[0] + 1.0, 2.6, "adiabatic\ncompression", ORANGE, 9.5, bg="white"); V(ax, (O[0] + 1.9, 2.75), (O[0] + 2.7, 3.45), ORANGE, 1.2, ms=9); T(ax, O[0] + 3.05, .75, "isothermal\ncompression", BLUE, 9.5, bg="white"); V(ax, (O[0] + 4.0, .85), (O[0] + 5.1, 1.55), BLUE, 1.2, ms=9); T(ax, O[0] + 4.45, 2.1, "W", fs=14); return save(fig, path)
 
 
 def steps(path):
