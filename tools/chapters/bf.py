@@ -76,3 +76,38 @@ def flow(ax, boxes, y, x0, w, h, gap, fc=LB, fs=10, col=INK, fcs=None):
     for i, s in enumerate(boxes):
         x = x0 + i * (w + gap); block(ax, x + w / 2, y, w, h, s, (fcs or [fc] * 99)[i], fs)
         if i: V(ax, (x - gap + .02, y), (x - .02, y), col, 1.6, ms=11)
+
+
+def pack(ax, inside, box, size, fc="#E3F1D0", ec="#4E6B3A", lw=.8, jit=.18, shrink=.93, rnd=True, seed=3, z=3, dots=None, thick=None):
+    """fill the region inside(x,y) with irregular cells about `size` wide; returns the cell centres"""
+    from scipy.spatial import Voronoi
+    rs = np.random.RandomState(seed); x0, x1, y0, y1 = box; P = []; h = size * .87
+    for j, y in enumerate(np.arange(y0 - 2 * h, y1 + 2 * h, h)):
+        for x in np.arange(x0 - 2 * size + (j % 2) * size / 2, x1 + 2 * size, size): P.append((x + rs.uniform(-jit, jit) * size, y + rs.uniform(-jit, jit) * size))
+    P = np.array(P); v = Voronoi(P); out = []
+    for i, p in enumerate(P):
+        r = v.regions[v.point_region[i]]
+        if -1 in r or not r or not inside(*p): continue
+        q = v.vertices[r]; c = q.mean(0); q = c + (q - c) * shrink
+        if rnd: q = np.array([(q[k] * .5 + q[(k + 1) % len(q)] * .5) for k in range(len(q))]); q = spl(q, n=48)
+        f = fc[rs.randint(len(fc))] if isinstance(fc, (list, tuple)) else fc
+        ax.add_patch(Polygon(q, closed=True, fc=f, ec=ec, lw=lw, zorder=z)); out.append(c)
+        if dots: [circ(ax, (c[0] + rs.uniform(-.27, .27) * size, c[1] + rs.uniform(-.27, .27) * size), dots[1], fc=dots[0], lw=0, z=z + .2) for _ in range(dots[2])]
+        if thick: ax.add_patch(Polygon(c + (q - c) * thick[0], closed=True, fc=thick[1], ec=ec, lw=.4, zorder=z + .1))
+    return np.array(out)
+
+
+def ringc(ax, c, r0, r1, a0, a1, n, fc="#E3F1D0", ec="#4E6B3A", lw=.8, z=3, off=0):
+    """one ring (or arc) of n box-like cells between radii r0 and r1"""
+    st = (a1 - a0) / n; out = []
+    for k in range(n):
+        a = a0 + st * (k + off); b = a + st; t = np.linspace(a, b, 5)
+        q = np.array([pt(c, r0, x) for x in t] + [pt(c, r1, x) for x in t[::-1]]); ax.add_patch(Polygon(q, closed=True, fc=fc, ec=ec, lw=lw, zorder=z)); out.append(pt(c, (r0 + r1) / 2, (a + b) / 2))
+    return out
+
+
+def rowc(ax, x0, x1, y0, y1, n, fc="#E3F1D0", ec="#4E6B3A", lw=.8, z=3, seed=1, wav=0):
+    """a straight row of n cells"""
+    rs = np.random.RandomState(seed); X = np.linspace(x0, x1, n + 1); X[1:-1] += rs.uniform(-.12, .12, n - 1) * (x1 - x0) / n
+    for a, b in zip(X[:-1], X[1:]): d = .1 * (b - a); ax.add_patch(Polygon([(a, y0 + d * .3), (a + d, y0), (b - d, y0), (b, y0 + d * .3), (b, y1 - d * .3), (b - d, y1), (a + d, y1), (a, y1 - d * .3)], closed=True, fc=fc, ec=ec, lw=lw, zorder=z))
+    return X

@@ -17,6 +17,7 @@ def brk(q):
                 for c in seq: q = re.sub(pat.replace("{}", c), "\n", " " + q, count=1).lstrip(" ")
                 break
     q = re.sub(r"\s+(?=(Statement II?|Assertion|Reason)\s*(\([AR]\)\s*)?:|In the light of|Choose the (correct|most)|Select the correct option|The (two )?correct (statement|answer))", "\n", q)
+    if q.count("\n") >= 3: h, t = q.rsplit("\n", 1); q = h + "\n" + re.sub(r"\s+(?=(Identify|Arrange|Select|Choose|Which of|How many) )", "\n", t, count=1)
     return re.sub(r"\n+", "\n", q).strip()
 
 

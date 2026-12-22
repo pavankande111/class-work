@@ -1,0 +1,222 @@
+{
+ "P38": {
+  "y": "",
+  "q": "Match List - I with List - II. List - I | List - II (a) Cells with active cell division capacity | (i) Vascular tissues (b) Tissue having all cells similar in structure and function | (ii) Meristematic tissue (c) Tissue having different types of cells | (iii) Sclereids (d) Dead cells with highly thickened walls and narrow lumen | (iv) Simple tissue Select the correct answer from the options given below.",
+  "o": [
+   "(a)-(ii), (b)-(iv), (c)-(i), (d)-(iii)",
+   "(a)-(iv), (b)-(iii), (c)-(ii), (d)-(i)",
+   "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+   "(a)-(iii), (b)-(ii), (c)-(iv), (d)-(i)"
+  ],
+  "a": "1"
+ },
+ "P33": {
+  "y": "",
+  "q": "Consider the following plant tissues : (A) Axillary buds (B) Fascicular vascular cambium (C) Interfascicular cambium (D) Cork cambium (E) Intercalary meristem Identify the lateral meristems among the above.",
+  "o": [
+   "(A), (C) and (D) only",
+   "(B), (C) and (D) only",
+   "(A), (B), (C) and (E) only",
+   "(A), (B), (D) and (E) only"
+  ],
+  "a": "2"
+ },
+ "P76": {
+  "y": "",
+  "q": "The length of different internodes in a culm of sugarcane is variable because of",
+  "o": [
+   "Intercalary meristem",
+   "Shoot apical meristem",
+   "Position of axillary buds",
+   "Size of leaf lamina at the node below each internode"
+  ],
+  "a": "1"
+ },
+ "P29": {
+  "y": "",
+  "q": "Given below are two statements: Statement I : Parenchyma is living but collenchyma is dead tissue. Statement II : Gymnosperms lack xylem vessels but presence of xylem vessels is the characteristic of angiosperms. In the light of the above statements, choose the correct answer from the options given below:",
+  "o": [
+   "Both Statement I and Statement II are true",
+   "Both Statement I and Statement II are false",
+   "Statement I is true but Statement II is false",
+   "Statement I is false but Statement II is true"
+  ],
+  "a": "4"
+ },
+ "P25": {
+  "y": "",
+  "q": "Which of the following simple tissues are commonly found in the fruit walls of nuts and pulp of pear?",
+  "o": [
+   "Sclereids",
+   "Fibres",
+   "Parenchyma",
+   "Collenchyma"
+  ],
+  "a": "1"
+ },
+ "P56": {
+  "y": "",
+  "q": "Tracheids differ from other tracheary elements in:",
+  "o": [
+   "being imperforate",
+   "lacking nucleus",
+   "being lignified",
+   "having casparian strips"
+  ],
+  "a": "1"
+ },
+ "2019-160": {
+  "y": "2019",
+  "q": "Phloem in gymnosperms lacks :",
+  "o": [
+   "Albuminous cells and sieve cells",
+   "Sieve tubes only",
+   "Companion cells only",
+   "Both sieve tubes and companion cells"
+  ],
+  "a": "4"
+ },
+ "P27": {
+  "y": "",
+  "q": "Which of the following helps in maintenance of the pressure gradient in sieve tubes?",
+  "o": [
+   "Albuminous cells",
+   "Sieve cells",
+   "Phloem parenchyma",
+   "Companion cells"
+  ],
+  "a": "4"
+ },
+ "2018-124": {
+  "y": "2018",
+  "q": "Stomata in grass leaf are",
+  "o": [
+   "Rectangular",
+   "Kidney shaped",
+   "Dumb-bell shaped",
+   "Barrel shaped"
+  ],
+  "a": "3"
+ },
+ "P23": {
+  "y": "",
+  "q": "Match List-I with List-II : List-I: A. Conjunctive tissue B. Casparian strips C. Subsidiary cells D. Starch sheath List-II: I. Specialised cells in the vicinity of guard cells II. Endodermal cells rich in starch III. Tissue between xylem and phloem IV. Endodermal cells with suberin deposition Choose the correct answer from the options given below:",
+  "o": [
+   "A-IV, B-III, C-I, D-II",
+   "A-III, B-IV, C-II, D-I",
+   "A-III, B-IV, C-I, D-II",
+   "A-IV, B-III, C-II, D-I"
+  ],
+  "a": "3"
+ },
+ "2018-127": {
+  "y": "2018",
+  "q": "Casparian strips occur in",
+  "o": [
+   "Cortex",
+   "Pericycle",
+   "Epidermis",
+   "Endodermis"
+  ],
+  "a": "4"
+ },
+ "P31": {
+  "y": "",
+  "q": "The transverse section of a plant part showed polyarch, radial and exarch xylem, with endodermis and pericycle. The plant part is identified as :",
+  "o": [
+   "Monocot root",
+   "Dicot root",
+   "Dicot stem",
+   "Monocot stem"
+  ],
+  "a": "1"
+ },
+ "2020-36": {
+  "y": "2020",
+  "q": "The transverse section of a plant shows\nfollowing anatomical features :\n(a) Large number of scattered vascular\nbundles surrounded by bundle sheath\n(b) Large conspicuous parenchymatous\nground tissue\n(c) Vascular bundles conjoint and closed\n(d) Phloem parenchyma absent\nIdentify the category of plant and its part :",
+  "o": [
+   "Monocotyledonous stem",
+   "Monocotyledonous root",
+   "Dicotyledonous stem",
+   "Dicotyledonous root"
+  ],
+  "a": "1"
+ },
+ "P24": {
+  "y": "",
+  "q": "Find the statement that is NOT correct with regard to the structure of monocot stem.",
+  "o": [
+   "Vascular bundles are conjoint and closed.",
+   "Phloem parenchyma is absent.",
+   "Hypodermis is parenchymatous.",
+   "Vascular bundles are scattered."
+  ],
+  "a": "3"
+ },
+ "P32": {
+  "y": "",
+  "q": "Consider the following tissues in the stelar region of a stem showing secondary growth. (A) Primary xylem (B) Secondary xylem (C) Primary phloem (D) Secondary phloem Arrange these in the correct sequence of their position from pith towards cortex.",
+  "o": [
+   "(A), (B), (D), (C)",
+   "(B), (A), (C), (D)",
+   "(A), (B), (C), (D)",
+   "(B), (A), (D), (C)"
+  ],
+  "a": "1"
+ },
+ "2023-141": {
+  "y": "2023",
+  "q": "Identify the correct statements:\nA. Lenticels are the lens-shaped openings permitting the exchange of gases.\nB. Bark formed early in the season is called hard bark.\nC. Bark is a technical term that refers to all tissues exterior to vascular cambium.\nD. Bark refers to periderm and secondary phloem.\nE. Phellogen is single-layered in thickness.\nChoose the correct answer from the options given below:",
+  "o": [
+   "B and C only",
+   "B, C and E only",
+   "A and D only",
+   "A, B and D only"
+  ],
+  "a": "3"
+ },
+ "2021-134": {
+  "y": "2021",
+  "q": "Match List-I with List-II.\nList-I List-II\n(a) Lenticels (i) Phellogen\n(b) Cork cambium (ii) Suberin deposition\n(c) Secondary cortex (iii) Exchange of gases\n(d) Cork (iv) Phelloderm\nChoose the correct answer from the options given\nbelow.\n(a) (b) (c) (d)",
+  "o": [
+   "(ii) (iii) (iv) (i)",
+   "(iv) (ii) (i) (iii)",
+   "(iv) (i) (iii) (ii)",
+   "(iii) (i) (iv) (ii)"
+  ],
+  "a": "4"
+ },
+ "2022-139": {
+  "y": "2022",
+  "q": "The anatomy of springwood shows some peculiar features. Identify the correct set of statements about\nspringwood.\n(a) It is also called as the earlywood\n(b) In spring season cambium produces xylem elements with narrow vessels\n(c) It is lighter in colour\n(d) The springwood along with autumnwood shows alternate concentric rings forming annual rings\n(e) It has lower density\nChoose the correct answer from the options given below :",
+  "o": [
+   "(a), (c), (d) and (e) Only",
+   "(a), (b) and (d) Only",
+   "(c), (d) and (e) Only",
+   "(a), (b), (d) and (e) Only"
+  ],
+  "a": "1"
+ },
+ "2020-29": {
+  "y": "2020",
+  "q": "Identify the incorrect statement.",
+  "o": [
+   "Heart wood does not conduct water but gives mechanical support",
+   "Sapwood is involved in conduction of water and minerals from root to leaf",
+   "Sapwood is the innermost secondary xylem and is lighter in colour",
+   "Due to deposition of tannins, resins, oils etc., heart wood is dark in colour"
+  ],
+  "a": "3"
+ },
+ "2019-148": {
+  "y": "2019",
+  "q": "Grass leaves curl inwards during very dry weather. Select the most appropriate reason from the following :",
+  "o": [
+   "Closure of stomata",
+   "Flaccidity of bulliform cells",
+   "Shrinkage of air spaces in spongy mesophyll",
+   "Tyloses in vessels"
+  ],
+  "a": "2"
+ }
+}
