@@ -79,3 +79,4 @@ Algebra/Geometry = 1003000608/609 (check which), Chemistry XI = 1103030414, Chem
 | P11 | 9 Optics | done (Physics XI; 25 pp, 26 figs, exercise solved) |
 | P11 | 10 Electrostatics | done (Physics XI; 17 pp, 19 figs, exercise solved) |
 | P11 | 11 Electric Current Through Conductors | done (Physics XI; 15 pp, 14 figs, exercise solved) |
+| P11 | 12 Magnetism | done (Physics XI; 12 pp, 11 figs, exercise solved) |
