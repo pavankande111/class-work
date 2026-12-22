@@ -15,7 +15,7 @@ def crs(ax, x0, x1, y, h, lam, ph=0.0, c=BLUE, n=9):
 def progressive(path):
     fig, ax = canvas(W, None, (0, 15.4), (-3.9, 2.9)); x = np.linspace(.8, 12.8, 400); lam = 4.0; ph = lambda x: 1.2 * np.sin(2 * PI * (x - .8) / lam); V(ax, (.8, 0), (13.8, 0), INK, 1.4, ms=10); L(ax, (.8, -1.6), (.8, 2.0), lw=1.4); pl(ax, x, ph(x))
     for k in (1.8, 2.8, 3.8, 5.8, 7.8, 9.8, 11.8): dot(ax, (k, ph(k)), c=RED, r=5)
-    for k, d in ((2.35, -1), (4.4, 1), (6.35, -1), (8.4, 1)): V(ax, (k, ph(k)), (k, ph(k) + .75 * d), GREEN, 1.8, ms=10)
+    for k, d in ((2.35, 1), (4.4, -1), (6.35, 1), (8.4, -1)): V(ax, (k, ph(k)), (k, ph(k) + .75 * d), GREEN, 1.8, ms=10)
     dim(ax, (1.8, 1.75), (5.8, 1.75), "λ"); dim(ax, (9.8, 0), (9.8, 1.2), "A"); T(ax, 5.8, 2.35, "crest", fs=10); T(ax, 7.8, -1.6, "trough", fs=10); V(ax, (11.2, 2.3), (13.4, 2.3), RED, 2.8); T(ax, 12.3, 2.65, "wave, v", RED, 10); T(ax, 14.3, -.35, "x"); T(ax, 3.2, -1.75, "(a) transverse", fs=10.5)
     crs(ax, .8, 12.8, -3.2, .9, 4.0, 2 * PI * 1.8 / 4)
     for k, s in ((1.8, "C"), (3.8, "R"), (5.8, "C"), (7.8, "R"), (9.8, "C"), (11.8, "R")): T(ax, k, -2.05, s, RED if s == "C" else GREEN, 11)
@@ -51,7 +51,7 @@ def reflong(path):
         X = x0 + 5.4
         for y, d, c in ((2.5, 1, BLUE), (.2, -1, RED)):
             same = d > 0 or rigid; crs(ax, x0, X - .03, y, 1.0, 2.7, 2 * PI * (X - (0 if same else 1.35)) / 2.7, c)
-            for k in range(3): T(ax, X - .12 - 1.35 * k, y + 1.27, ("C" if k % 2 == 0 else "R") if same else ("R" if k % 2 == 0 else "C"), c, 11)
+            for k in range(3): T(ax, X - .28 - 1.35 * k, y + 1.27, ("C" if k % 2 == 0 else "R") if same else ("R" if k % 2 == 0 else "C"), c, 11)
             V(ax, (x0 + .2 if d > 0 else x0 + 1.5, y + 1.3), (x0 + 1.5 if d > 0 else x0 + .2, y + 1.3), INK, 1.8, ms=11)
         if rigid: hatch(ax, (X, 3.9), (X, -.2), 1, 14, .25)
         else: dash(ax, (X, 4.0), (X, -.3), c=INK, lw=1.8)
@@ -73,11 +73,11 @@ def pulses(path):
 
 
 def interf(path):
-    fig, ax = canvas(W, None, (0, 15.8), (-1.6, 5.0)); t = np.linspace(0, 1, 200)
+    fig, ax = canvas(W, None, (0, 15.8), (-2.0, 5.0)); t = np.linspace(0, 1, 200)
     for x, ph, s, f in ((.5, 0, "φ = 0: loud (maximum)", "$A=A_1+A_2$"), (5.7, PI, "φ = π: soft (minimum)", "$A=|A_1-A_2|$"), (10.9, PI, "noise + antisound", "silence")):
         a, b = (.8, .5) if x < 10 else (.7, .7)
         for y, w, c in ((4.0, a * np.sin(4 * PI * t), BLUE), (2.5, b * np.sin(4 * PI * t + ph), GREEN), (.6, a * np.sin(4 * PI * t) + b * np.sin(4 * PI * t + ph), RED)): V(ax, (x, y), (x + 4.4, y), GREY, 1, ms=8); pl(ax, x + 4 * t, y + w, c, 2.4)
-        T(ax, x + 2.1, -.95, s, fs=10); T(ax, x + 2.1, -1.4 if 0 else -.95 - .0, "", fs=8); T(ax, x + 3.4, 1.7, f, RED, 11.5)
+        T(ax, x + 2.1, -.95, s, fs=10); T(ax, x + 2.1, -1.4 if 0 else -.95 - .0, "", fs=8); T(ax, x + 2.1, -1.6, f, RED, 11.5)
     return save(fig, path)
 
 
@@ -86,14 +86,14 @@ def ex62(path):
     for x0, f, a, b, s in ((.8, np.sin, "displacement", "time", "(a) one particle"), (7.2, np.cos, "displacement", "position", "(b) the string at one instant")):
         V(ax, (x0, 0), (x0 + 5.3, 0), INK, 1.5, ms=10); V(ax, (x0, -1.3), (x0, 1.8), INK, 1.5, ms=10); pl(ax, x0 + 4 * t, 1.1 * f(2 * PI * t)); T(ax, x0 + 1.25, 1.95, a, fs=9.5); T(ax, x0 + 4.95, .35, b, fs=9.5); T(ax, x0 + 2.4, -2.0, s, fs=10.5)
     dash(ax, (1.8, 0), (1.8, 1.1)); dim(ax, (.8, -.3), (1.8, -.3), "", bg=None); T(ax, 1.3, -.62, "4 ms", RED, 10); 
-    for k, s in ((1, "A"), (3, "B"), (5, "C")): x = 7.2 + k; dot(ax, (x, 0)) if k < 5 else None; T(ax, x + (.28 if k == 3 else -.25), -.3 if k == 1 else .3, s, fs=10.5) if k < 5 else None
+    for k, s in ((1, "A"), (3, "B"), (5, "C")): x = 7.2 + k; dot(ax, (x, 0)) if k < 5 else None; T(ax, x + (.3 if k == 3 else -.25), -.3, s, fs=10.5) if k < 5 else None
     dim(ax, (8.2, .0 - 1.45), (10.2, -1.45), "2 cm = λ/2"); return save(fig, path)
 
 
 def standing(path):
     fig, ax = canvas(W, None, (0, 15.4), (-3.4, 3.4)); x = np.linspace(0, 12, 400); k = PI / 3.0; X = 1.4 + x
     for a, c, lw, ls in ((1, RED, 2.6, "-"), (.6, GREY, 1.1, "-"), (0, GREY, 1.1, "-"), (-.6, GREY, 1.1, "-"), (-1, BLUE, 2.6, "--")): pl(ax, X, 1.5 * a * np.sin(k * x), c, lw, ls)
-    for i in range(5): dot(ax, (1.4 + 3 * i, 0), r=8, c=INK); T(ax, 1.4 + 3 * i, -.5 if i not in (0, 4) else -.55, "N", fs=11)
+    for i in range(5): dot(ax, (1.4 + 3 * i, 0), r=8, c=INK); T(ax, 1.4 + 3 * i + (.4 if i == 0 else -.4 if i == 4 else 0), -.55 if 0 < i < 4 else -.95, "N", fs=11)
     for i in range(4): V(ax, (2.9 + 3 * i, -1.45), (2.9 + 3 * i, 1.45), GREEN, 1.8, style="<|-|>", ms=10); T(ax, 2.9 + 3 * i, 1.8, "A", GREEN, 11)
     dim(ax, (1.4, 2.55), (7.4, 2.55), "λ"); dim(ax, (7.4, 2.55), (10.4, 2.55), "λ/2"); dim(ax, (10.4, 2.55), (11.9, 2.55), "λ/4"); hatch(ax, (1.4, 1.0), (1.4, -1.0), -1, 6, .25); hatch(ax, (13.4, 1.0), (13.4, -1.0), 1, 6, .25); T(ax, 7.4, -2.15, "one loop: all particles in phase; next loop: opposite phase", fs=10); T(ax, 7.4, -2.95, "N = node (always at rest)     A = antinode (largest amplitude)", fs=10); return save(fig, path)
 
@@ -103,7 +103,7 @@ def pipe(ax, x, y, w, l, closed=True):
     if closed: L(ax, (x, y), (x + w, y), lw=2.6)
 def longst(path):
     fig, ax = canvas(6.0, None, (0, 11.4), (-.9, 6.6)); l = 5.4; pipe(ax, 1.4, .2, 1.5, l); pipe(ax, 5.6, .2, 1.5, l); y = np.linspace(0, l, 200); s = .7 * np.sin(2 * PI * y / (4 * l / 3)); pl(ax, 2.15 + s, .2 + y, RED); pl(ax, 2.15 - s, .2 + y, BLUE, ls="--")
-    for q, n in ((0, "N"), (l / 3, "A"), (2 * l / 3, "N"), (l, "A")): T(ax, 3.4, .25 + q, n, INK if n == "N" else GREEN, 11); T(ax, 7.6, .25 + q, n, INK if n == "N" else GREEN, 11); dash(ax, (2.9, .2 + q), (5.6, .2 + q), lw=.8)
+    for q, n in ((0, "N"), (l / 3, "A"), (2 * l / 3, "N"), (l, "A")): T(ax, 3.4, .25 + q, n, INK if n == "N" else GREEN, 11, bg="white"); T(ax, 7.6, .25 + q, n, INK if n == "N" else GREEN, 11); dash(ax, (2.9, .2 + q), (5.6, .2 + q), lw=.8)
     for q in np.linspace(0, l, 13): a = .38 * abs(np.sin(2 * PI * q / (4 * l / 3))); (V(ax, (6.35, .2 + q - a), (6.35, .2 + q + a), GREEN, 1.8, style="<|-|>", ms=7) if a > .08 else None); dot(ax, (6.35, .2 + q), r=3.4)
     T(ax, 2.15, -.5, "(a) drawn as loops", fs=10); T(ax, 6.35, -.5, "(b) real motion", fs=10); T(ax, 9.5, 3.4, "air layers move\nalong the pipe,\nnot across it", fs=10); return save(fig, path)
 
@@ -115,11 +115,11 @@ def modes(ax, x, y, l, ends, nq, lab, fr, nm, w=1.3, e=.32):
     dim(ax, (x - .45, y), (x - .45, y + l), "l"); T(ax, x + w + .85, y + l / 2, lab, fs=12); T(ax, c, y - 1.15, fr, RED, 10.5); T(ax, c, y - 1.75, nm, fs=9.8)
 def closed(path):
     fig, ax = canvas(W, None, (0, 14.6), (-2.1, 6.0))
-    for i, (n, lb, f, m) in enumerate(((1, "$L=\\frac{\\lambda}{4}$", "n", "(a) fundamental\n1st harmonic"), (3, "$L=\\frac{3\\lambda_1}{4}$", "3n", "(b) 1st overtone\n3rd harmonic"), (5, "$L=\\frac{5\\lambda_2}{4}$", "5n", "(c) 2nd overtone\n5th harmonic"))): modes(ax, 1.4 + 4.8 * i, .4, 4.8, 1, n, lb, f, m)
+    for i, (n, lb, f, m) in enumerate(((1, "$L=\\dfrac{\\lambda}{4}$", "n", "(a) fundamental\n1st harmonic"), (3, "$L=\\dfrac{3\\lambda_1}{4}$", "3n", "(b) 1st overtone\n3rd harmonic"), (5, "$L=\\dfrac{5\\lambda_2}{4}$", "5n", "(c) 2nd overtone\n5th harmonic"))): modes(ax, 1.4 + 4.8 * i, .4, 4.8, 1, n, lb, f, m)
     return save(fig, path)
 def openp(path):
     fig, ax = canvas(W, None, (0, 14.6), (-2.1, 6.2))
-    for i, (n, lb, f, m) in enumerate(((2, "$L=\\frac{\\lambda}{2}$", "n", "(a) fundamental\n1st harmonic"), (4, "$L=\\lambda_1$", "2n", "(b) 1st overtone\n2nd harmonic"), (6, "$L=\\frac{3\\lambda_2}{2}$", "3n", "(c) 2nd overtone\n3rd harmonic"))): modes(ax, 1.4 + 4.8 * i, .6, 4.6, 2, n, lb, f, m)
+    for i, (n, lb, f, m) in enumerate(((2, "$L=\\dfrac{\\lambda}{2}$", "n", "(a) fundamental\n1st harmonic"), (4, "$L=\\lambda_1$", "2n", "(b) 1st overtone\n2nd harmonic"), (6, "$L=\\dfrac{3\\lambda_2}{2}$", "3n", "(c) 2nd overtone\n3rd harmonic"))): modes(ax, 1.4 + 4.8 * i, .6, 4.6, 2, n, lb, f, m)
     return save(fig, path)
 
 
@@ -133,7 +133,7 @@ def restube(path):
 
 def strings(path):
     fig, ax = canvas(6.6, None, (0, 13.4), (-1.0, 8.2)); l = 6.6; x0 = 1.0; x = np.linspace(0, l, 300)
-    for i, (y, s, f, m) in enumerate(((6.4, "$l=\\frac{\\lambda}{2}$", "$n=\\frac{1}{2l}\\sqrt{\\frac{T}{m}}$", "fundamental, 1st harmonic"), (3.6, "$l=\\lambda_1$", "$n_1=2n$", "1st overtone, 2nd harmonic"), (.8, "$l=\\frac{3\\lambda_2}{2}$", "$n_2=3n$", "2nd overtone, 3rd harmonic"))):
+    for i, (y, s, f, m) in enumerate(((6.4, "$l=\\dfrac{\\lambda}{2}$", "$n=\\dfrac{1}{2l}\\sqrt{\\dfrac{T}{m}}$", "fundamental, 1st harmonic"), (3.6, "$l=\\lambda_1$", "$n_1=2n$", "1st overtone, 2nd harmonic"), (.8, "$l=\\dfrac{3\\lambda_2}{2}$", "$n_2=3n$", "2nd overtone, 3rd harmonic"))):
         a = .8 * np.sin(PI * (i + 1) * x / l); pl(ax, x0 + x, y + a, RED); pl(ax, x0 + x, y - a, BLUE, ls="--"); L(ax, (x0, y - .9), (x0, y + .9), lw=3); L(ax, (x0 + l, y - .9), (x0 + l, y + .9), lw=3)
         for j in range(i + 2): dot(ax, (x0 + l * j / (i + 1), y), r=6)
         T(ax, 8.7, y + .1, s, fs=13); T(ax, 11.4, y + .15, f, RED, 14); T(ax, x0 + l / 2, y - 1.25, f"({'abc'[i]}) " + m, fs=10)

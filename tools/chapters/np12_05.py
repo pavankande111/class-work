@@ -50,7 +50,7 @@ N.figure(fig["floats"], 10.8, "A floating hydrometer and a mercury column perfor
 N.bullets(["<b>Hydrometer:</b> push it down by x. The extra upthrust is Axρg upwards (A = area of the stem), so F = –(Aρg)x. Here k = Aρg.", "<b>U-tube:</b> if one level goes down by x, the other goes up by x. The difference 2x gives the restoring force F = –(2Aρg)x. For a column of total length L, T = 2π√(L/2g)."])
 
 N.h1("3. Differential Equation of S.H.M.")
-N.derivation("d²x/dt² + ω²x = 0", ["By Newton’s second law, f = ma. For S.H.M. f = –kx.", r"ma=-kx", "But v = dx/dt and a = dv/dt = d^2x/dt^2. So", r"m\frac{d^2x}{dt^2}=-kx\qquad\Rightarrow\qquad \frac{d^2x}{dt^2}+\frac{k}{m}x=0", "Put k/m = ω^2, where ω is the angular frequency:", r"\frac{d^2x}{dt^2}+\omega^2x=0"])
+N.derivation("d²x/dt² + ω²x = 0", ["By Newton’s second law, f = ma. For S.H.M. f = –kx.", r"ma=-kx\,", "But v = dx/dt and a = dv/dt = d^2x/dt^2. So", r"m\frac{d^2x}{dt^2}=-kx\qquad\Rightarrow\qquad \frac{d^2x}{dt^2}+\frac{k}{m}x=0", "Put k/m = ω^2, where ω is the angular frequency:", r"\frac{d^2x}{dt^2}+\omega^2x=0"])
 N.box("act", "Can you tell? Why the word “angular” frequency for a linear motion?", "Every S.H.M. can be seen as the projection of a uniform circular motion (section 7). ω is the angular velocity of that circular motion.")
 N.example("A body of mass 0.2 kg performs linear S.H.M. The restoring force is 0.2 N when its displacement is 4 cm. Find (i) the force constant, (ii) the period, (iii) the acceleration when the displacement is 1 cm.", [r"k=\frac{f}{x}=\frac{0.2}{0.04}=5\;\mathrm{N/m}", r"T=2\pi\sqrt{\frac{m}{k}}=2\pi\sqrt{\frac{0.2}{5}}=0.4\pi\;\mathrm{s}", r"a=-\frac{k}{m}x=-\frac{5}{0.2}\times 0.01=-0.25\;\mathrm{m/s^2}", "(The book puts x = 0.04 m in the last step and gets –1 m/s^2. That is the acceleration at 4 cm, not at 1 cm.)"], "5 N/m; 0.4π s; 0.25 m/s^2 towards the mean position")
 
@@ -81,7 +81,7 @@ N.box("remember", "Note", "The period does <b>not</b> depend on the amplitude. A
 N.h1("6. Combination of Springs")
 N.figure(fig["combos"], 13.6, "Springs in series and in parallel")
 N.derivation("Series combination", ["The springs form a single chain. Each light spring is stretched by the <b>same force</b> f. The extensions add:", r"e=e_1+e_2=\frac{f}{k_1}+\frac{f}{k_2}", "A single spring of constant k_s giving the same extension has e = f/k_s:", r"\frac{1}{k_s}=\frac{1}{k_1}+\frac{1}{k_2}\qquad\Rightarrow\qquad k_s=\frac{k_1k_2}{k_1+k_2}", "For n identical springs, k_s = k/n."])
-N.derivation("Parallel combination", ["All the springs are joined between the same two points. Each has the <b>same extension</b> e. The forces add:", r"f=f_1+f_2=k_1e+k_2e=k_pe", r"k_p=k_1+k_2", "For m identical springs, k_p = mk."])
+N.derivation("Parallel combination", ["All the springs are joined between the same two points. Each has the <b>same extension</b> e. The forces add:", r"f=f_1+f_2=k_1e+k_2e=k_pe\,", r"k_p=k_1+k_2\,", "For m identical springs, k_p = mk."])
 N.para("If a mass is fixed between two springs, as in figure (c), a displacement stretches one and compresses the other by the same amount. Both forces are in the same direction, so this is also a <b>parallel</b> combination. If a spring is cut into n equal parts, each part has the constant nk.")
 
 N.h1("7. Reference Circle: S.H.M. and U.C.M.")
