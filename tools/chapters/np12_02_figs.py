@@ -48,9 +48,9 @@ def paradox(path):
 
 
 def pascal(path):
-    fig, ax = canvas(5.6, None, (-4.6, 4.8), (-3.6, 3.4)); circ(ax, (0, 0), 1.3, fc=WAT, z=1)
+    fig, ax = canvas(5.6, None, (-4.6, 4.8), (-3.6, 3.4)); circ(ax, (0, 0), 1.55, fc=WAT, z=1)
     for a, w, n, f, ar in ((90, .5, "A", "F", "a"), (0, .8, "B", "2F", "2a"), (270, 1.1, "C", "3F", "3a"), (180, .3, "D", "F/2", "a/2")):
-        u, v = np.array([cs(a), sn(a)]), np.array([-sn(a), cs(a)]); r0 = np.sqrt(1.69 - w * w); poly(ax, [(r0 - .15) * u + w * v, 2.0 * u + w * v, 2.0 * u - w * v, (r0 - .15) * u - w * v], fc=WAT, ec="none", z=2); L(ax, tuple(r0 * u + w * v), tuple(2.4 * u + w * v), z=3); L(ax, tuple(r0 * u - w * v), tuple(2.4 * u - w * v), z=3); poly(ax, [1.8 * u + w * v, 2.1 * u + w * v, 2.1 * u - w * v, 1.8 * u - w * v], fc=GREY, z=4); V(ax, tuple(3.1 * u), tuple(2.12 * u), RED, 2.6, z=6); q = 3.1 * u + .5 * v if abs(u[1]) > .5 else 3.1 * u + (.35 * u[0] + .25 * u[0], .35); T(ax, q[0] - (0 if a != 0 else .5), q[1], f, RED); q = 1.95 * u + (w + .4) * v * (1 if a != 90 else 1); T(ax, *q, n, fs=12); T(ax, *(1.05 * u), ar, BLUE, 11)
+        u, v = np.array([cs(a), sn(a)]), np.array([-sn(a), cs(a)]); r0 = np.sqrt(2.4025 - w * w); poly(ax, [(r0 - .15) * u + w * v, 2.0 * u + w * v, 2.0 * u - w * v, (r0 - .15) * u - w * v], fc=WAT, ec="none", z=2); L(ax, tuple(r0 * u + w * v), tuple(2.4 * u + w * v), z=3); L(ax, tuple(r0 * u - w * v), tuple(2.4 * u - w * v), z=3); poly(ax, [1.8 * u + w * v, 2.1 * u + w * v, 2.1 * u - w * v, 1.8 * u - w * v], fc=GREY, z=4); V(ax, tuple(3.1 * u), tuple(2.12 * u), RED, 2.6, z=6); q = 3.1 * u + .5 * v if abs(u[1]) > .5 else 3.1 * u + (.35 * u[0] + .25 * u[0], .35); T(ax, q[0] - (0 if a != 0 else .5), q[1], f, RED); q = 1.95 * u + (w + .4) * v * (1 if a != 90 else 1); T(ax, *q, n, fs=12); T(ax, *(1.05 * u), ar, BLUE, 11)
     T(ax, 0, 0, "p = F/a", fs=11); return save(fig, path)
 
 

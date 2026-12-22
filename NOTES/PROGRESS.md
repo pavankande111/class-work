@@ -83,3 +83,4 @@ Algebra/Geometry = 1003000608/609 (check which), Chemistry XI = 1103030414, Chem
 | P11 | 13 Electromagnetic Waves and Communication System | done (Physics XI; 14 pp, 11 figs, exercise solved) |
 | P11 | 14 Semiconductors | done (Physics XI; 16 pp, 19 figs, exercise solved) |
 | P12 | 1 Rotational Dynamics | done (Physics XII; 24 pp, 20 figs, exercise solved) |
+| P12 | 2 Mechanical Properties of Fluids | done (Physics XII; 27 pp, 29 figs, exercise solved) |
