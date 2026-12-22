@@ -33,7 +33,7 @@ def gas(path):
 
 
 def mfp(path):
-    fig, ax = canvas(6.4, None, (0, 12), (-.9, 3.6)); rect(ax, 1.4, .6, 9.0, 2.0, fc=LB, ec="none", z=0); L(ax, (1.4, 2.6), (10.4, 2.6), c=BLUE, ls="--"); L(ax, (1.4, .6), (10.4, .6), c=BLUE, ls="--"); ell(ax, (10.4, 1.6), .6, 2.0, fc="#BBD7EE", ec=BLUE); ell(ax, (1.4, 1.6), .6, 2.0, fc="#BBD7EE", ec=BLUE)
+    fig, ax = canvas(6.4, None, (0, 12), (-.9, 3.9)); rect(ax, 1.4, .6, 9.0, 2.0, fc=LB, ec="none", z=0); L(ax, (1.4, 2.6), (10.4, 2.6), c=BLUE, ls="--"); L(ax, (1.4, .6), (10.4, .6), c=BLUE, ls="--"); ell(ax, (10.4, 1.6), .6, 2.0, fc="#BBD7EE", ec=BLUE); ell(ax, (1.4, 1.6), .6, 2.0, fc="#BBD7EE", ec=BLUE)
     circ(ax, (1.4, 1.6), .5, fc=LR, ec=RED, z=4); V(ax, (1.9, 1.6), (3.6, 1.6), RED, 2.4); T(ax, 2.8, 1.95, "v", RED)
     circ(ax, (5.2, 2.3), .5, fc=LGR); circ(ax, (7.8, .9), .5, fc=LGR); circ(ax, (6.5, 3.2), .5, fc="white", ec=GREY); T(ax, 7.6, 3.25, "missed", GREY, 10); T(ax, 5.2, 1.45, "hit", fs=10); T(ax, 7.8, 1.7, "hit", fs=10); dim(ax, (11.05, .6), (11.05, 2.6), "2d", (.0, 0)); dim(ax, (1.4, .1), (10.4, .1), "vt"); T(ax, 6, -.6, "molecules with centres inside this cylinder are hit", fs=10.5); return save(fig, path)
 
@@ -84,7 +84,7 @@ def art(path):
 
 
 def ferry(path):
-    fig, ax = canvas(W, None, (0, 15.4), (-1.3, 6.4)); c = np.array([4.9, 3.0]); g = 5; t = np.radians(np.linspace(g, 360 - g, 200))
+    fig, ax = canvas(W, None, (0, 15.4), (-.2, 6.2)); c = np.array([4.9, 3.0]); g = 5; t = np.radians(np.linspace(g, 360 - g, 200))
     for r, col, lw in ((2.75, GREY, 5), (2.25, INK, 6)): ax.plot(c[0] + r * np.cos(t), c[1] + r * np.sin(t), color=col, lw=lw, zorder=3, solid_capstyle="butt")
     for s in (1, -1): L(ax, P2(c, 2.2, s * g), P2(c, 2.8, s * g), lw=4)
     poly(ax, [P2(c, 2.2, 166), c + (-1.35, 0), P2(c, 2.2, 194)], fc=INK, z=3)
@@ -92,7 +92,7 @@ def ferry(path):
     for i, (p, q) in enumerate(zip(R, R[1:])): ray(ax, tuple(p), tuple(q), RED, 2.0 - .2 * i, .45)
     V(ax, tuple(c + (4.3, 0)), tuple(c + (2.9, 0)), RED, 2.4)
     def lab(p, q, s, ha="left"): L(ax, p, q, c=INK, lw=1); dot(ax, q, r=2.5); T(ax, p[0] + (.12 if ha == "left" else -.12), p[1], s, fs=10, ha=ha)
-    lab((7.6, 4.0), tuple(P2(c, 2.5, 5)), "small hole (aperture)"); lab((7.2, 5.4), tuple(P2(c, 2.75, 40)), "outer surface silvered"); lab((7.4, .9), tuple(P2(c, 2.22, 328)), "inside coated with lamp black"); lab((2.0, .3), tuple(P2(c, 2.5, 225)), "vacuum", "right"); lab((1.9, 5.0), tuple(c + (-1.8, .2)), "conical\nprojection", "right"); T(ax, 9.3, 3.0, "incident radiation", RED, 10, ha="left"); T(ax, 4.9, -.9, "(a) Ferry’s blackbody", fs=10.5)
+    lab((7.6, 4.0), tuple(P2(c, 2.5, 5)), "small hole (aperture)"); lab((7.2, 5.4), tuple(P2(c, 2.75, 40)), "outer surface silvered"); lab((7.4, .9), tuple(P2(c, 2.22, 328)), "inside coated with lamp black"); lab((2.0, .3), tuple(P2(c, 2.5, 225)), "vacuum", "right"); lab((1.9, 5.0), tuple(c + (-1.8, .2)), "conical\nprojection", "right"); T(ax, 9.3, 3.0, "incident radiation", RED, 10, ha="left")
     b = (12.9, 2.6) if 0 else None; return save(fig, path)
 
 
@@ -134,7 +134,7 @@ def spectrum(path):
     fig = plt.figure(figsize=(6.4, 3.9)); ax = fig.add_axes([.09, .15, .88, .80]); l = np.linspace(60, 3000, 700); m = []
     ax.axvspan(400, 700, color="#FFF2CC", zorder=0)
     for T0, c in ((6000, RED), (5000, ORANGE), (4000, GREEN), (3000, BLUE)):
-        y = planck(l * 1e-9, T0) / 1e13; ax.plot(l, y, color=c, lw=2.3); k = 2.898e6 / T0; v = planck(k * 1e-9, T0) / 1e13; m.append((k, v)); ax.plot([k], [v], "o", color=c, ms=5); ax.text(k + (70 if T0 > 3000 else 120), v * 1.0 + (.25 if T0 < 5000 else 0), f"{T0} K", color=c, fontsize=11, fontweight="bold")
+        y = planck(l * 1e-9, T0) / 1e13; ax.plot(l, y, color=c, lw=2.3); k = 2.898e6 / T0; v = planck(k * 1e-9, T0) / 1e13; m.append((k, v)); ax.plot([k], [v], "o", color=c, ms=5); ax.text(k + 90, v, f"{T0} K", color=c, fontsize=11, fontweight="bold") if T0 > 4500 else ax.annotate(f"{T0} K", ({4000: 1350, 3000: 1800}[T0], planck({4000: 1350, 3000: 1800}[T0] * 1e-9, T0) / 1e13), {4000: (1950, 3.0), 3000: (2350, 2.0)}[T0], color=c, fontsize=11, fontweight="bold", arrowprops=dict(arrowstyle="-", color=c))
     q = np.array(m); ax.plot(q[:, 0], q[:, 1], "--", color=INK, lw=1.3); ax.annotate("$\\lambda_{max}$ shifts to the left\nas T increases", (724.5, planck(724.5e-9, 4000) / 1e13), (1350, 5.4), fontsize=10.5, fontweight="bold", arrowprops=dict(arrowstyle="-|>", color=INK)); ax.text(410, 10.6, "visible", fontsize=10, fontweight="bold", color=GREY)
     ax.set_xlim(0, 3000); ax.set_ylim(0, 11.4); ax.set_yticks([]); ax.set_xlabel("wavelength λ (nm)", fontsize=11, fontweight="bold"); ax.set_ylabel("radiant power per unit wavelength", fontsize=10.5, fontweight="bold"); [ax.spines[s].set_visible(False) for s in ("top", "right")]; return save(fig, path)
 
@@ -142,7 +142,7 @@ def spectrum(path):
 def theories(path):
     fig = plt.figure(figsize=(5.4, 3.3)); ax = fig.add_axes([.10, .16, .86, .78]); l = np.linspace(100, 6000, 800); Tm = 2000; x = l * 1e-9; p = planck(x, Tm); s = p.max(); w = 2 * np.pi * hP * c0**2 / x**5 * np.exp(-np.minimum(hP * c0 / (x * kB * Tm), 600)); r = 2 * np.pi * c0 * kB * Tm / x**4
     ax.plot(l[::16], p[::16] / s, "o", color=INK, ms=4, zorder=5); ax.plot(l, p / s, color=RED, lw=2.4); ax.plot(l, w / s, "--", color=BLUE, lw=1.9); ax.plot(l, r / s, "--", color=GREEN, lw=1.9); ax.set_xlim(0, 6000); ax.set_ylim(0, 1.5)
-    ax.text(2900, 1.22, "Rayleigh–Jeans: tends to\ninfinity at short λ", color=GREEN, fontsize=10, fontweight="bold"); ax.text(2350, .83, "Planck: fits everywhere", color=RED, fontsize=10, fontweight="bold"); ax.annotate("Wien: fails at long λ", (3300, float(np.interp(3300, l, w / s))), (300, .12), color=BLUE, fontsize=9.5, fontweight="bold", arrowprops=dict(arrowstyle="-|>", color=BLUE)); ax.text(4300, .45, "● experiment", fontsize=10, fontweight="bold")
+    ax.text(3350, 1.22, "Rayleigh–Jeans: tends to\ninfinity at short λ", color=GREEN, fontsize=10, fontweight="bold"); ax.text(2100, .80, "Planck: fits\neverywhere", color=RED, fontsize=10, fontweight="bold"); ax.annotate("Wien: fails at long λ", (3300, float(np.interp(3300, l, w / s))), (1300, .10), color=BLUE, fontsize=9.5, fontweight="bold", arrowprops=dict(arrowstyle="-|>", color=BLUE)); ax.text(4300, .45, "● experiment", fontsize=10, fontweight="bold")
     ax.set_yticks([]); ax.set_xticks([]); ax.set_xlabel("wavelength λ", fontsize=11, fontweight="bold"); ax.set_ylabel("radiant power", fontsize=10.5, fontweight="bold"); [ax.spines[s].set_visible(False) for s in ("top", "right")]; return save(fig, path)
 
 
