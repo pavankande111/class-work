@@ -38,7 +38,7 @@ def ugraph(path):
 
 def vibmag(path):
     fig, ax = canvas(4.2, None, (-3, 4.2), (-.6, 4.6)); rect(ax, -2, 0, 4, 1.7, fc="#E9D3B4"); rect(ax, -1.75, .2, 3.5, 1.3, fc="white", lw=1); rect(ax, -.16, 1.7, .32, 2.5, fc="#EEF4FA"); circ(ax, (0, 4.3), .13, fc=GREY); L(ax, (0, 4.2), (0, 1.0), lw=1); bar(ax, (0, .85), 1.8, .34, 0, fs=10); t = np.radians(np.linspace(-25, 25, 20)); 
-    for s in (1, -1): curve(ax, s * 1.2 * np.cos(t), .85 + 1.2 * np.sin(t) * .8, PURPLE, 1.6, arrow=(.98,))
+    a = np.radians(np.linspace(215, 325, 40)); curve(ax, 1.3 * np.cos(a), .85 + .42 * np.sin(a), PURPLE, 1.6, arrow=(.98,)); curve(ax, 1.3 * np.cos(a[::-1]), .85 + .42 * np.sin(a[::-1]), PURPLE, 1.6, arrow=(.98,))
     T(ax, 1.75, 3.9, "torsion head", fs=9.5); T(ax, 1.75, 3.0, "suspension\nfibre", fs=9.5); L(ax, (1.0, 3.0), (.03, 2.9), lw=.9, c=GREY); L(ax, (.9, 3.95), (.15, 4.25), lw=.9, c=GREY); L(ax, (2.4, .9), (.95, .86), lw=.9, c=GREY); T(ax, 3.15, .9, "vibrating\nmagnet", fs=9.5); T(ax, 0, -.35, "wooden box with glass sides", fs=9.5)
     return save(fig, path)
 
