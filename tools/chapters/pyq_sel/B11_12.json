@@ -1,0 +1,222 @@
+{
+ "P265": {
+  "y": "",
+  "q": "Select the correct sequence of experiments that led to a gradual understanding of photosynthesis in green plants.",
+  "o": [
+   "Production of glucose → role of air → release of oxygen → absorption spectra of chlorophyll a and b",
+   "Absorption spectra of chlorophyll a and b → production of glucose → release of oxygen → role of air",
+   "Role of air → release of oxygen → production of glucose → absorption spectra of chlorophyll a and b",
+   "Release of oxygen → production of glucose → absorption spectra of chlorophyll a and b → role of air"
+  ],
+  "a": "3"
+ },
+ "P276": {
+  "y": "",
+  "q": "Match List - I with List - II. List - I | List - II (A) Chlorophyll a (I) Yellow to yellow orange (B) Chlorophyll b (II) Yellow green (C) Xanthophyll (III) Blue green (D) Carotenoid (IV) Yellow Choose the correct answer from the options given below :",
+  "o": [
+   "(A)-(III), (B)-(II), (C)-(IV), (D)-(I)",
+   "(A)-(III), (B)-(I), (C)-(IV), (D)-(II)",
+   "(A)-(II), (B)-(III), (C)-(I), (D)-(IV)",
+   "(A)-(IV), (B)-(III), (C)-(II), (D)-(I)"
+  ],
+  "a": "1"
+ },
+ "2018-91": {
+  "y": "2018",
+  "q": "Oxygen is not produced during photosynthesis by",
+  "o": [
+   "Cycas",
+   "Nostoc",
+   "Green sulphur bacteria",
+   "Chara"
+  ],
+  "a": "3"
+ },
+ "P293": {
+  "y": "",
+  "q": "Emerson's enhancement effect and Red drop have been instrumental in the discovery of:",
+  "o": [
+   "Photophosphorylation and non-cyclic electron transport",
+   "Two photosystems operating simultaneously",
+   "Photophosphorylation and cyclic electron transport",
+   "Oxidative phosphorylation"
+  ],
+  "a": "2"
+ },
+ "2023-106": {
+  "y": "2023",
+  "q": "The reaction centre in PS II has an absorption maxima at",
+  "o": [
+   "780 nm",
+   "680 nm",
+   "700 nm",
+   "660 nm"
+  ],
+  "a": "2"
+ },
+ "2018-120": {
+  "y": "2018",
+  "q": "Which of the following is not a product of light reaction of photosynthesis?",
+  "o": [
+   "NADPH",
+   "NADH",
+   "ATP",
+   "Oxygen"
+  ],
+  "a": "2"
+ },
+ "2020-65": {
+  "y": "2020",
+  "q": "In light reaction, plastoquinone facilitates the\ntransfer of electrons from",
+  "o": [
+   "PS-II to Cytb6f complex",
+   "Cytb6f complex to PS-I",
+   "PS-I to NADP+",
+   "PS-I to ATP synthase"
+  ],
+  "a": "1"
+ },
+ "2021-146": {
+  "y": "2021",
+  "q": "Which of the following statements is incorrect?",
+  "o": [
+   "Grana lamellae have both PS I and PS II",
+   "Cyclic photophosphorylation involves both PS I and PS II",
+   "Both ATP and NADPH + H+ are synthesized during non-cyclic photophosphorylation",
+   "Stroma lamellae have PS I only and lack NADP reductase"
+  ],
+  "a": "2"
+ },
+ "2023-101": {
+  "y": "2023",
+  "q": "Which micronutrient is required for splitting of water molecule during photosynthesis?",
+  "o": [
+   "Copper",
+   "Manganese",
+   "Molybdenum",
+   "Magnesium"
+  ],
+  "a": "2"
+ },
+ "P294": {
+  "y": "",
+  "q": "In a chloroplast the highest number of protons are found in:",
+  "o": [
+   "Stroma",
+   "Lumen of thylakoids",
+   "Inter membrane space",
+   "Antennae complex"
+  ],
+  "a": "2"
+ },
+ "2023-149": {
+  "y": "2023",
+  "q": "Which of the following combinations is required for chemiosmosis?",
+  "o": [
+   "Proton pump, electron gradient, NADP synthase",
+   "Membrane, proton pump, proton gradient, ATP synthase",
+   "Membrane, proton pump, proton gradient, NADP synthase",
+   "Proton pump, electron gradient, ATP synthase"
+  ],
+  "a": "2"
+ },
+ "2022-129": {
+  "y": "2022",
+  "q": "Which one of the following is not true regarding the release of energy during ATP synthesis through\nchemiosmosis? It involves:",
+  "o": [
+   "Breakdown of electron gradient",
+   "Movement of protons across the membrane to the stroma",
+   "Reduction of NADP to NADPH2 on the stroma side of the membrane",
+   "Breakdown of proton gradient"
+  ],
+  "a": "1"
+ },
+ "2023-135": {
+  "y": "2023",
+  "q": "How many ATP and NADPH2 are required for the synthesis of one molecule of Glucose during Calvin cycle?",
+  "o": [
+   "18 ATP and 16 NADPH2",
+   "12 ATP and 12 NADPH2",
+   "18 ATP and 12 NADPH2",
+   "12 ATP and 16 NADPH2"
+  ],
+  "a": "3"
+ },
+ "P261": {
+  "y": "",
+  "q": "How many turns of Calvin cycle are required for the formation of three molecules of glucose?",
+  "o": [
+   "18",
+   "6",
+   "3",
+   "1"
+  ],
+  "a": "1"
+ },
+ "2020-42": {
+  "y": "2020",
+  "q": "The oxygenation activity of RuBisCo enzyme\nin photorespiration leads to the formation of",
+  "o": [
+   "2 molecules of 3-C compound",
+   "1 molecule of 3-C compound",
+   "1 molecule of 6-C compound",
+   "1 molecule of 4-C compound and 1 molecule of 2-C compound"
+  ],
+  "a": "2"
+ },
+ "P313": {
+  "y": "",
+  "q": "During photorespiration, the oxygen consuming reaction(s) occur in :",
+  "o": [
+   "stroma of chloroplasts and mitochondria",
+   "stroma of chloroplasts and peroxisomes",
+   "grana of chloroplasts and peroxisomes",
+   "stroma of chloroplasts"
+  ],
+  "a": "2"
+ },
+ "2021-119": {
+  "y": "2021",
+  "q": "The first stable product of CO2 fixation in Sorghum is",
+  "o": [
+   "Succinic acid",
+   "Phosphoglyceric acid",
+   "Pyruvic acid",
+   "Oxaloacetic acid"
+  ],
+  "a": "4"
+ },
+ "2022-105": {
+  "y": "2022",
+  "q": "Given below are two statements :\nStatement I :\nThe primary CO2 acceptor in C4 plants is phosphoenolpyruvate and is found in the mesophyll cells.\nStatement II :\nMesophyll cells of C4 plants lack RuBisCo enzyme. In the light of the above statements, choose the correct\nanswer from the options given below:",
+  "o": [
+   "Both Statement I and Statement II are incorrect",
+   "Statement I is correct but Statement II is incorrect",
+   "Statement I is incorrect but Statement II is correct",
+   "Both Statement I and Statement II are correct"
+  ],
+  "a": "4"
+ },
+ "2022-150": {
+  "y": "2022",
+  "q": "What is the role of large bundle sheath cells found around the vascular bundles in C 4 plants?",
+  "o": [
+   "To increase the number of chloroplast for the operation of Calvin cycle",
+   "To enable the plant to tolerate high temperature",
+   "To protect the vascular tissue from high light intensity",
+   "To provide the site for photorespiratory pathway"
+  ],
+  "a": "1"
+ },
+ "P315": {
+  "y": "",
+  "q": "As compared to a C₃ plant, how many additional molecules of ATP are needed for net production of one molecule of hexose sugar by C₄ plants :",
+  "o": [
+   "2",
+   "6",
+   "0",
+   "12"
+  ],
+  "a": "4"
+ }
+}
