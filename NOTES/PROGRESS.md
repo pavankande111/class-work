@@ -78,3 +78,4 @@ Algebra/Geometry = 1003000608/609 (check which), Chemistry XI = 1103030414, Chem
 | P11 | 8 Sound | done (Physics XI; 16 pp, 9 figs, exercise solved) |
 | P11 | 9 Optics | done (Physics XI; 25 pp, 26 figs, exercise solved) |
 | P11 | 10 Electrostatics | done (Physics XI; 17 pp, 19 figs, exercise solved) |
+| P11 | 11 Electric Current Through Conductors | done (Physics XI; 15 pp, 14 figs, exercise solved) |

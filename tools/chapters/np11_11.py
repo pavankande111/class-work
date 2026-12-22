@@ -1,0 +1,152 @@
+"""Gurukul NOTES – Physics XI, Ch 11 Electric Current Through Conductors."""
+import tempfile, math
+from pn import *
+import np11_11_figs as F
+T = tempfile.mkdtemp(); fig = {k: f(f"{T}/{k}.png") for k, f in F.ALL.items()}
+
+# ---------------- verification ----------------
+near = lambda a, b, r=0.005: abs(a - b) <= r * abs(b)
+e, pi = 1.6e-19, math.pi
+assert near(100 / (pi * 1e-4 * 1e28 * e), 1.99e-4) and near(1 / (pi * .36e-6), .884e6) and near(230 * 6 * 5 / 1000, 6.9) and near(18 / 9 + 5, 7) and near(5e-7 / (pi * .625e-3**2), .41, .01) and near(2.5 * 1.32, 3.3)
+I = 15 / 7; assert near(I, 2.14) and near(I * 2 + I * 1 + I * 3 + I, 15) and near(I * 6, 12.86)
+R = lambda l, m: l * l / m
+a, b, c = R(5, 1), R(3, 3), R(1, 5); assert near(a / c, 125) and near(b / c, 15) and near(2 / 1 * .9, 1.8)
+best = max((n for n in range(1, 101) if 100 % n == 0), key=lambda n: 5 * n / (n / (100 / n) + 25)); assert 100 / best == 2 and near(5 / 14 * 8, 2.86)
+assert near(6e-8 * 2e4 / 25e-4, .48) and near(24 / 380, .063) and 12 / .5 - 3 == 21 and near(5e6 / (8.47e28 * e), 3.69e-4) and near(2 / 3, .667) and near(1.2 / (4.2 * 73), 3.91e-3) and near(50 * pi * .25e-3**2 / 6, 1.636e-6) and near(1 / 1.636e-6, 6.11e5) and near(4 * 7200 / e, 1.8e23) and near(230 * 5 * 3600 / 4200, 985.7)
+
+N = PNotes("PHYSICS – XI", "Ch11", class_label="11")
+N.title("Chapter 11 : Electric Current Through Conductors", "Complete notes for HSC Board (Std XI)  •  with CET / NEET / JEE points")
+N.box("key", "Chapter at a glance", ["<b>Current</b> I = q/t; <b>drift speed</b> I = nAV_de; current density J = I/A.", "<b>Ohm’s law</b> V = IR, its physical origin (ρ = m/ne^2τ) and its limitations.", "<b>Power</b> P = VI = I^2R = V^2/R; <b>resistors</b>: colour code, rheostat, series and parallel.", "<b>Resistivity</b> ρ = RA/l, conductivity, effect of temperature, superconductivity.", "<b>emf</b>, internal resistance, V = ε – Ir; cells in series and parallel; types of cells."])
+
+N.h1("1. Electric Current")
+N.para("When many atoms come together in a metal, their outermost (<b>valence</b>) electrons no longer belong to one atom. They become <b>free or conduction electrons</b>, and form a current when a potential difference is applied.")
+N.figure(fig["flow"], 11.0, "Charged particles crossing a plane P")
+N.para("Let positive charge q^{+} and negative charge q^{-} cross the plane P in the forward direction in time t. Net charge q = q^{+} – q^{-}.")
+N.box("def", "Electric current", ["The <b>net charge flowing across a section per unit time</b>.", "SI unit <b>ampere</b>: 1 A = 1 C/s. Current is a scalar."])
+N.eqs(r"I=\frac{q}{t}\ \ \mathrm{(steady)}\qquad\qquad I(t)=\lim_{\Delta t\to0}\frac{\Delta q}{\Delta t}\ \ \mathrm{(varying)}")
+N.tbl([["Where", "Typical current"], ["Lightning", "up to 10,000 A"], ["Household circuit", "a few amperes"], ["Semiconductor devices", "mA, µA or nA"]], [8.5, 8.5])
+N.h2("Flow of current through a conductor")
+N.bullets(["In an <b>electrolyte</b> both positive and negative ions carry current. In a <b>metal</b> only free electrons do.", "A steady current needs a steady electric field, given by cells and batteries."])
+N.box("remember", "Sign convention", "The direction of current is the direction in which <b>positive</b> charges would move, i.e. from high to low potential in the external circuit. Electrons actually move the opposite way.")
+
+N.h1("2. Drift Speed")
+N.figure(fig["drift"], 15.4, "Free electrons without and with an electric field")
+N.bullets(["<b>Without a field</b> free electrons move randomly, with speeds of about 10^6 m/s, but there is no net motion in any direction.", "<b>With a field</b> they still move randomly but also shift slowly <b>opposite to E</b>."])
+N.box("def", "Drift speed (V_d)", "The average speed with which free electrons move in a direction opposite to the applied electric field. In copper it is only about 10^-4 to 10^-5 m/s.")
+N.figure(fig["wire"], 11.4, "Electrons drifting through a wire of length L")
+N.derivation("Relation between current and drift speed", ["A wire has cross-section A and n free electrons per unit volume. Consider a length L.", "Number of free electrons = n × (volume) = nAL. Their total charge:", r"q=n\,A\,L\,e", "All of it crosses a section in the time taken to drift a distance L:", r"t=\frac{L}{V_d}", r"I=\frac{q}{t}=\frac{n\,A\,L\,e}{L/V_d}=n\,A\,V_d\,e\qquad\Rightarrow\qquad V_d=\frac{I}{n\,A\,e}"])
+N.box("def", "Current density (J)", "Current per unit area of cross-section, taken normal to the current. It is a vector; SI unit <b>A/m^2</b>.")
+N.eqs(r"J=\frac{I}{A}=n\,e\,V_d\qquad\qquad\vec{J}=(ne)\,\vec{V}_d")
+N.para("So <b>J ∝ V_d</b>. For electrons ne is negative, so J and V_d have opposite directions.")
+N.box("exam", "If electrons drift so slowly, why does a bulb glow at once?", "On closing the switch, the electric field is set up along the whole wire at nearly the speed of light. Free electrons everywhere in the circuit, including the filament, start drifting together.")
+N.example("A wire of diameter 0.02 m has 10^28 free electrons per m^3 and carries 100 A. Find the drift velocity. (Example 11.1)", ["A = π(0.01)^2 = 3.142 × 10^-4 m^2", "V_d = 100/(10^28 × 3.142 × 10^-4 × 1.6 × 10^-19)"], "1.99 × 10^-4 m/s")
+N.example("A copper wire of radius 0.6 mm carries 1 A. Find J. (Example 11.2)", ["A = 3.142 × (0.6 × 10^-3)^2 = 1.131 × 10^-6 m^2"], "J = 0.884 × 10^6 A/m^2")
+
+N.h1("3. Ohm’s Law")
+N.box("def", "Ohm’s law (George Simon Ohm)", "The current I through a conductor is directly proportional to the potential difference V applied across its two ends, provided the <b>physical state</b> of the conductor (temperature, dimensions, strain) is unchanged.")
+N.eqs(r"I\propto V\qquad\Rightarrow\qquad\frac{V}{I}=R\qquad\Rightarrow\qquad V=I\,R")
+N.bullets(["<b>Resistance R:</b> opposition to the flow of charge. Unit <b>ohm (Ω)</b>. 1 Ω is the resistance through which 1 V drives 1 A.", "<b>Conductance C = 1/R.</b> Unit <b>siemens (S)</b> or Ω^-1."])
+N.example("A flashlight uses two 1.5 V batteries to give 0.5 A. Find the resistance of the glowing filament. (Example 11.3)", ["R = V/I = 3/0.5"], "6.0 Ω")
+N.h2("Physical origin of Ohm’s law")
+N.para("<b>Assumptions:</b> free electrons move anywhere inside the conductor; they collide with <b>ion cores</b> but not with each other; the random motions average to zero; the drift after a collision does not depend on the drift before it.")
+N.derivation("Resistivity in terms of free electrons", ["Force on an electron F = eE, so its acceleration is", r"a=\frac{eE}{m}", "Let τ be the <b>average time between two successive collisions</b> (relaxation time). The drift speed gained is", r"V_d=a\,\tau=\frac{eE\,\tau}{m}", "But V_d = J/ne. Therefore", r"\frac{J}{ne}=\frac{eE\,\tau}{m}\qquad\Rightarrow\qquad E=\left(\frac{m}{n\,e^{2}\,\tau}\right)J=\rho\,J", r"\rho=\frac{m}{n\,e^{2}\,\tau}"])
+N.para("For a given material at a fixed temperature m, n, e and τ are constant. So ρ does not depend on E. <b>E ∝ J</b>, which means V ∝ I: this is Ohm’s law.")
+N.h2("Limitations: ohmic and non-ohmic devices")
+N.figure(fig["iv"], 14.6, "Graphs for a conductor and a non-ohmic device")
+N.tbl([["Ohmic (linear) devices", "Non-ohmic (non-linear) devices"], ["obey Ohm’s law", "do not obey Ohm’s law"], ["I–V graph is a straight line through the origin", "I–V graph is a curve"], ["resistance is constant", "resistance depends on V or I"], ["metals such as copper, silver; nichrome wire", "electrolytes, vacuum tubes, junction diodes, thermistors"]], [8.5, 8.5])
+N.para("For a non-ohmic device, the (dynamic) resistance at a given V is the ratio of a small change in V to the small change in I:")
+N.eqs(r"R=\lim_{\Delta I\to0}\frac{\Delta V}{\Delta I}=\frac{dV}{dI}")
+
+N.h1("4. Electrical Energy and Power")
+N.figure(fig["simple"], 7.6, "A cell sends current through a resistor AB")
+N.derivation("Power in a resistor", ["A is at higher potential than B by V. V is the work done per unit charge, W = VQ. When charge Q = I Δt flows from A to B, its potential energy decreases by", r"\Delta U=Q\,V=I\,V\,\Delta t", "Power is the rate of transfer of energy:", r"P=\frac{dU}{dt}=I\,V=I^{2}R=\frac{V^{2}}{R}"])
+N.para("<b>Where does the energy go?</b> The field speeds up the electrons. They collide with ion cores and share the energy gained, so the ions vibrate more and the resistor <b>becomes hot</b>. A bulb filament heats up till it glows.")
+N.bullets(["SI unit of power: watt (W). Commercial unit of energy: <b>1 unit = 1 kWh = 3.6 × 10^6 J</b>.", "Use P = I^2R when I is the same (series) and P = V^2/R when V is the same (parallel)."])
+N.example("A heater takes 6 A from a 230 V supply. Find its power and the energy used in 5 hours. (Example 11.4)", ["P = 230 × 6 = 1380 W = 1.38 kW", "Energy = 1.38 × 5 = 6.9 kWh"], "1.38 kW;  6.9 units")
+
+N.h1("5. Resistors")
+N.para("Resistors limit the current in a part of a circuit. Two types: <b>wire wound</b>, and <b>carbon</b> resistors, which are small, cheap and used for high values. Carbon resistors are marked with a <b>colour code</b> (Electronic Industries Association, EIA).")
+N.figure(fig["carbon"], 12.6, "Carbon composition resistor with four bands")
+N.tbl([["Colour", "Digit (1st, 2nd band)", "Multiplier (3rd band)", "Tolerance (4th band)"], ["<b>B</b>lack", "0", "10^0", ""], ["<b>B</b>rown", "1", "10^1", "± 1%"], ["<b>R</b>ed", "2", "10^2", "± 2%"], ["<b>O</b>range", "3", "10^3", ""], ["<b>Y</b>ellow", "4", "10^4", ""], ["<b>G</b>reen", "5", "10^5", ""], ["<b>B</b>lue", "6", "10^6", ""], ["<b>V</b>iolet", "7", "10^7", ""], ["<b>G</b>ray", "8", "10^8", ""], ["<b>W</b>hite", "9", "10^9", ""], ["Gold", "–", "10^-1", "± 5%"], ["Silver", "–", "10^-2", "± 10%"], ["No colour", "–", "–", "± 20%"]], [4.0, 4.6, 4.4, 4.0])
+N.box("remember", "To remember the order", "<b>B B R O Y</b> of <b>G</b>reat <b>B</b>ritain had a <b>V</b>ery <b>G</b>ood <b>W</b>ife.")
+N.bullets(["Start reading from the end where three bands are close together; the tolerance band is separate.", "<b>Colours to value:</b> yellow, violet, orange, gold = 47 × 10^3 Ω = 47 kΩ ± 5%.", "<b>Value to colours:</b> 330 Ω = 33 × 10^1: orange, orange, brown."])
+N.h2("Rheostat")
+N.figure(fig["rheo"], 11.6, "Rheostat")
+N.para("An <b>adjustable resistor</b>. Moving the sliding contact changes the length of wire in the circuit. The element may be a metal wire or ribbon, carbon film or a conducting liquid. <b>Uses:</b> to adjust current or potential difference, brightness of lights, speed of motors, and volume in hi-fi equipment.")
+N.h2("Series and parallel combination")
+N.figure(fig["comb"], 15.4, "Resistors in series and in parallel")
+N.derivation("Series combination", ["One path: the <b>same current</b> I flows through each resistor; the voltage divides. V_1 = IR_1, V_2 = IR_2.", r"V=V_1+V_2=I\,(R_1+R_2)=I\,R_s\qquad\Rightarrow\qquad R_s=R_1+R_2", r"R_s=R_1+R_2+R_3+\ldots+R_n"])
+N.derivation("Parallel combination", ["All are joined between the same two points: the <b>same voltage</b> V acts on each; the current divides. I_1 = V/R_1, I_2 = V/R_2.", r"I=I_1+I_2\qquad\Rightarrow\qquad\frac{V}{R_p}=\frac{V}{R_1}+\frac{V}{R_2}\qquad\Rightarrow\qquad\frac{1}{R_p}=\frac{1}{R_1}+\frac{1}{R_2}", r"\frac{1}{R_p}=\frac{1}{R_1}+\frac{1}{R_2}+\frac{1}{R_3}+\ldots+\frac{1}{R_n}"])
+N.tbl([["", "Series", "Parallel"], ["Same for all", "current", "potential difference"], ["Divides", "voltage, V ∝ R", "current, I ∝ 1/R"], ["Equivalent", "greater than the largest", "less than the smallest"], ["n equal resistors R", "nR", "R/n"], ["If one breaks", "whole circuit stops", "others keep working"]], [4.4, 6.3, 6.3])
+N.example("3 Ω and 6 Ω in parallel are joined in series with 5 Ω across 14 V. Find the total resistance and current. (Example 11.5)", ["R_p = 3 × 6/9 = 2 Ω;  R_T = 2 + 5 = 7 Ω", "I = 14/7"], "7 Ω;  2 A")
+N.figure(fig["ex5"], 8.0, "Circuit of Example 11.5")
+
+N.h1("6. Resistivity (Specific Resistance)")
+N.para("At constant temperature, R ∝ length l and R ∝ 1/A. Hence:")
+N.eqs(r"R=\rho\,\frac{l}{A}\qquad\Rightarrow\qquad\rho=\frac{R\,A}{l}\qquad\qquad\sigma=\frac{1}{\rho}")
+N.box("def", "Definitions", ["<b>Resistivity (ρ):</b> the resistance of a conductor of unit length and unit area of cross-section. SI unit <b>Ω m</b>.", "<b>Conductivity (σ):</b> the reciprocal of resistivity. SI unit (Ω m)^-1 or <b>S/m</b>."])
+N.tbl([["Resistance R", "Resistivity ρ"], ["property of a particular <b>object</b>", "property of the <b>material</b>"], ["depends on length, area, material, temperature", "depends on material and temperature only"], ["R = V/I", "ρ = E/J"], ["unit Ω", "unit Ω m"]], [8.5, 8.5])
+N.para("In terms of field and current density, for an isotropic material: <b>E = ρJ</b> and <b>J = σE</b>. This is another form of Ohm’s law.")
+N.h2("Resistivity of various materials (in Ω m)")
+N.tbl([["Conductors", "ρ", "Semiconductors and insulators", "ρ"], ["Silver", "1.59 × 10^-8", "Carbon", "3.5 × 10^-5"], ["Copper", "1.72 × 10^-8", "Germanium", "0.5"], ["Gold", "2.44 × 10^-8", "Silicon", "3 × 10^4"], ["Aluminium", "2.82 × 10^-8", "Glass", "10^11 – 10^13"], ["Tungsten", "5.6 × 10^-8", "Mica", "10^11 – 10^15"], ["Iron", "9.7 × 10^-8", "Rubber (hard)", "10^13 – 10^16"], ["Mercury", "95.8 × 10^-8", "Teflon", "10^16"], ["Nichrome (alloy)", "100 × 10^-8", "Wood (maple)", "3 × 10^8"]], [4.0, 4.0, 5.0, 4.0])
+N.example("Find the resistance per metre of a constantan wire of diameter 1.25 mm, ρ = 5.0 × 10^-7 Ω m. (Example 11.6)", ["R/l = ρ/A = 5.0 × 10^-7/[3.142 × (0.625 × 10^-3)^2]"], "0.41 Ω per metre")
+
+N.h1("7. Variation of Resistance with Temperature")
+N.figure(fig["resT"], 15.0, "Resistivity of copper; resistance of mercury near 4.2 K")
+N.para("On heating a metal its ions vibrate more, electrons collide more often and τ decreases. As ρ = m/ne^2τ, the resistivity <b>increases</b>. Over a certain range it is linear:")
+N.eqs(r"\rho=\rho_0\,[1+\alpha\,(T-T_0)]\qquad\qquad R=R_0\,[1+\alpha\,(T-T_0)]")
+N.box("def", "Temperature coefficient of resistance (α)", ["The increase in resistance per unit original resistance (at the chosen reference temperature) per degree rise in temperature. Unit per °C or per K."])
+N.eqs(r"\alpha=\frac{R-R_0}{R_0\,(T-T_0)}=\frac{1}{R_0}\,\frac{dR}{dT}")
+N.bullets(["<b>Do you know?</b> Only the temperature <b>difference</b> matters. Degrees on the Celsius and absolute scales are equal in size, so any of the two can be used.", "Metals: α positive. Semiconductors: α negative. Alloys such as constantan and manganin: α very small, so they are used for standard resistances."])
+N.example("A platinum wire has 2.5 Ω at 0 °C; α = 4 × 10^-3 per °C. Find its resistance at 80 °C. (Example 11.7)", ["R = 2.5(1 + 0.004 × 80) = 2.5 × 1.32"], "3.3 Ω")
+N.box("def", "Superconductivity", ["In some metals and alloys the resistivity <b>suddenly drops to zero</b> at a particular temperature, called the <b>critical temperature T_c</b>. For mercury T_c = 4.2 K.", "<b>Use:</b> superconducting magnets giving very high fields (a few tesla), e.g. in NMR spectrometers. The coils must be kept below T_c."])
+
+N.h1("8. Electromotive Force (emf)")
+N.para("To keep a steady current, some device must keep doing work on the charges and maintain the potential difference. It is called an <b>emf device</b>: power cell, battery, solar cell, fuel cell, generator.")
+N.figure(fig["emf"], 15.0, "Circuit with an emf device, and its terminal voltage")
+N.para("Inside the device positive charge is moved from the – terminal (low potential) to the + terminal (high potential). The energy comes from chemical reactions in a cell, and from photons in a solar cell.")
+N.box("def", "emf (ε)", "The <b>work done by the device per unit charge</b> in moving charge from its lower potential terminal to its higher potential terminal: ε = dW/dq. SI unit J/C = <b>volt</b>. (It is not a force.)")
+N.derivation("Terminal voltage and internal resistance", ["A real cell has <b>internal resistance r</b>. When it gives current I, a voltage Ir is lost inside it. So the terminal potential difference is", r"V=\varepsilon-I\,r", "As V = IR for the external resistance R:", r"I\,R=\varepsilon-I\,r\qquad\Rightarrow\qquad I=\frac{\varepsilon}{R+r}", "The maximum current is drawn when R = 0 (short circuit):", r"I_{max}=\frac{\varepsilon}{r}"])
+N.tbl([["emf (ε)", "Terminal potential difference (V)"], ["work done per unit charge by the cell in the whole circuit", "work done per unit charge in the external circuit"], ["does not depend on R", "depends on current: V = ε – Ir"], ["equal to V when the circuit is open (I = 0)", "less than ε when the cell gives current; more than ε while it is being charged"]], [8.5, 8.5])
+N.example("In the circuit below find the equivalent resistance, the current in each resistor and the voltage drops. (Example 11.8)", ["R_{AB} = 2 Ω, R_{BC} = 1 Ω, R_{CD} = 3 Ω → R = 6 Ω", "I = 15/(6 + 1) = 2.14 A", "The equal arms share it equally: 1.07 A in each 4 Ω and each 6 Ω; 2.14 A in the 1 Ω", "V_{AB} = 4.3 V, V_{BC} = 2.1 V, V_{CD} = 6.4 V. Total 12.9 V; the remaining 2.1 V drops across r"], "6 Ω;  2.14 A;  4.3 V, 2.1 V, 6.4 V")
+N.para("<i>(The book rounds I to 2.1 A and so gets 1.05 A, 4.2 V, 6.3 V and a loss of 2.4 V.)</i>")
+N.figure(fig["ex8"], 11.6, "Circuit of Example 11.8")
+
+N.h1("9. Combination of Cells")
+N.figure(fig["cells"], 15.0, "Cells in series and in parallel")
+N.h2("Cells in series")
+N.para("The + terminal of one cell is joined to the – terminal of the next. The emfs add algebraically and the internal resistances add:")
+N.eqs(r"V=\sum_{i}\varepsilon_i-I\sum_{i}r_i\qquad\qquad I=\frac{n\,\varepsilon}{R+n\,r}\ \ \mathrm{(n\ equal\ cells)}")
+N.para("A cell joined the wrong way round has its emf subtracted. <i>(The book’s caption of Fig. 11.13(a) says “parallel”; that figure is the series one.)</i>")
+N.h2("Cells in parallel")
+N.derivation("Equivalent emf and internal resistance", ["All + terminals are joined at B_1 and all – terminals at B_2. V is the same for both cells:", r"V=\varepsilon_1-I_1r_1\ \Rightarrow\ I_1=\frac{\varepsilon_1-V}{r_1}\qquad\qquad V=\varepsilon_2-I_2r_2\ \Rightarrow\ I_2=\frac{\varepsilon_2-V}{r_2}", r"I=I_1+I_2=\left(\frac{\varepsilon_1}{r_1}+\frac{\varepsilon_2}{r_2}\right)-V\left(\frac{1}{r_1}+\frac{1}{r_2}\right)", "Solving for V:", r"V=\left(\frac{\varepsilon_1r_2+\varepsilon_2r_1}{r_1+r_2}\right)-I\left(\frac{r_1r_2}{r_1+r_2}\right)", "Comparing with a single cell V = ε_{eq} – I r_{eq}:", r"\varepsilon_{eq}=\frac{\varepsilon_1r_2+\varepsilon_2r_1}{r_1+r_2}\qquad\qquad r_{eq}=\frac{r_1r_2}{r_1+r_2}", "For n cells:", r"\frac{1}{r_{eq}}=\frac{1}{r_1}+\frac{1}{r_2}+\ldots+\frac{1}{r_n}\qquad\qquad\frac{\varepsilon_{eq}}{r_{eq}}=\frac{\varepsilon_1}{r_1}+\frac{\varepsilon_2}{r_2}+\ldots+\frac{\varepsilon_n}{r_n}"])
+N.tbl([["", "Series", "Parallel"], ["Advantage", "larger resultant voltage; a damaged cell is easily identified and replaced", "circuit does not break even if one cell is damaged or open"], ["Disadvantage", "circuit breaks if one cell fails; internal resistances add", "voltage cannot be increased by adding cells"], ["Best when", "R is much larger than r", "R is much smaller than r"]], [3.0, 7.0, 7.0])
+
+N.h1("10. Types of Cells")
+N.tbl([["Primary cell", "Secondary cell"], ["cannot be recharged; used only once", "can be recharged and reused"], ["reaction not reversible", "reaction reversible"], ["low cost, easy to use; not suitable for heavy loads", "suitable for heavy loads, e.g. vehicles"], ["dry cell, alkaline cell", "lead acid cell"]], [8.5, 8.5])
+N.bullets(["<b>Solar cell:</b> converts solar energy into electrical energy.", "<b>Fuel cell:</b> gives electricity as long as fuel (hydrogen) is supplied. Its by-product is water. <b>Fuel cell vehicles (FCVs)</b> use them in place of lead acid batteries, and so reduce greenhouse gases.", "<i>The book lists solar and fuel cells under secondary cells. Strictly they are separate types: a solar cell runs on light and a fuel cell is refuelled, not recharged.</i>"])
+
+N.box("board", "CET / NEET / JEE corner", ["Wire stretched to n times its length: R becomes n^2R. Radius made 1/n: R becomes n^4R.", "Mobility μ = V_d/E = eτ/m.", "Bulbs in series: the one of <b>lower</b> wattage glows brighter; in parallel, the one of higher wattage.", "Maximum power is given to R when <b>R = r</b>; then V = ε/2.", "Mixed grouping (n in series, m rows): maximum current when nr/m = R.", "Internal resistance r = R(ε – V)/V.", "Resistance of n equal parts of a wire R joined in parallel: R/n^2."])
+
+N.h1("11. Textbook Exercise – Answers")
+N.figure(fig["exer"], 14.0, "Figures of Q1 (viii) and Q2 (i)")
+N.h2("Q1. Choose the correct alternative")
+N.tbl([["No.", "Answer", "Reason"], ["i", "(D) 100 W", "R = V^2/P: least for the largest power"], ["ii", "(D) nichrome wire", "linear I–V graph"], ["iii", "(B) to change the resistance continuously and so alter the current", "sliding contact"], ["iv", "(D) 16R", "A becomes A/4 and, as volume is constant, L becomes 4L"], ["v", "(D) 125 : 15 : 1", "R ∝ l^2/m: 25/1 : 9/3 : 1/5"], ["vi", "(B) 1.8 V", "I = 2/(0.9 + 0.1) = 2 A;  V = 2 – 0.2"], ["vii", "(A) 2", "nr/m = R and nm = 100: n = 50 in each row, m = 2 rows"], ["viii", "(B) 4.5 V", "the third cell is reversed: (4 – 1) × 1.5"]], [1.4, 7.4, 8.2])
+N.h2("Q2. Give reasons / short answers")
+N.qa([("i) 8 Ω and 6 Ω in series across 5 V. (a) p.d. across 8 Ω? (b) Effect of a third resistor in parallel with 6 Ω?", ["(a) I = 5/14 A;  V = 8 × 5/14 = <b>2.86 V</b>", "(b) <b>Larger.</b> The parallel part is less than 6 Ω, so total resistance falls and the current rises. V = I × 8 therefore increases."]), ("ii) Prove that J is directly proportional to drift speed.", "See section 2: I = nAV_de, so J = I/A = neV_d. As n and e are constant, J ∝ V_d.")])
+N.h2("Q3. Answer the following")
+N.qa([("i) Ohmic and non-ohmic substances.", "See the table in section 3."), ("ii) Non-uniform cross-section: which stays constant?", "Only the <b>current</b>, because charge cannot collect anywhere. J = I/A and V_d = I/nAe are larger where the wire is thinner.")])
+N.h2("Q4. Solve the following problems")
+N.qa([("i) Rail 20 km long, 25 cm^2, ρ = 6 × 10^-8 Ω m.", "R = 6 × 10^-8 × 2 × 10^4/(25 × 10^-4) = <b>0.48 Ω</b>"), ("ii) Old battery: 24 V, 380 Ω.", "I_{max} = 24/380 = <b>0.063 A</b>. It cannot start a car; the starter motor needs a very large current (about 100 A)."), ("iii) 12 V, r = 3 Ω, I = 0.5 A.", "R = 12/0.5 – 3 = <b>21 Ω</b>;  V = 12 – 1.5 = <b>10.5 V</b>"), ("iv) J = 500 A/cm^2, n = 8.47 × 10^22 per cm^3.", "V_d = J/ne = 5 × 10^6/(8.47 × 10^28 × 1.6 × 10^-19) = <b>3.69 × 10^-4 m/s</b>"), ("v) 10, 20, 30 Ω in series on 12 V.", "R = <b>60 Ω</b>;  I = 0.2 A;  <b>2 V, 4 V, 6 V</b>"), ("vi) 1 kΩ and 2 kΩ in parallel on 9 V.", "R = <b>0.67 kΩ</b>;  I = <b>9 mA, 4.5 mA</b>"),
+    ("vii) Silver wire: 4.2 Ω at 27 °C, 5.4 Ω at 100 °C.", "α = 1.2/(4.2 × 73) = <b>3.91 × 10^-3 per °C</b>"), ("viii) 6 m wire, diameter 0.5 mm, 50 Ω.", "ρ = 50 × π(0.25 × 10^-3)^2/6 = <b>1.636 × 10^-6 Ω m</b>;  σ = <b>6.11 × 10^5 S/m</b>"),
+    ("ix) Values from colours.", ["1. Blue green red gold: 65 × 10^2 = <b>6.5 kΩ ± 5%</b>;  2. Brown black red silver: <b>1.0 kΩ ± 10%</b>", "3. Red red orange gold: 22 × 10^3 = <b>22 kΩ ± 5%</b> <i>(book prints 2.2 kΩ)</i>;  4. Orange white red gold: <b>3.9 kΩ ± 5%</b>", "5. Yellow violet brown silver: 47 × 10^1 = <b>470 Ω ± 10%</b> <i>(book prints 4.70 kΩ)</i>"]),
+    ("x) Colours for ± 10% (4th band silver).", "330 Ω: orange orange brown;  100 Ω: brown black brown;  47 kΩ: yellow violet orange;  160 Ω: brown blue brown;  1 kΩ: brown black red"), ("xi) 4 A for 2 hours: electrons?", "n = 4 × 7200/(1.6 × 10^-19) = <b>1.8 × 10^23</b>"), ("xii) 230 V, 5 A for 1 hour: heat?", "H = 230 × 5 × 3600/4.2 = 9.857 × 10^5 cal = <b>985.7 kcal</b>")])
+
+N.h1("Quick Revision")
+N.tbl([["Topic", "Formula"], ["Current, drift", "I = q/t = nAV_de;  J = I/A = neV_d"], ["Ohm’s law", "V = IR;  E = ρJ;  ρ = m/ne^2τ"], ["Power", "P = VI = I^2R = V^2/R;  1 kWh = 3.6 × 10^6 J"], ["Resistors", "R_s = R_1 + R_2 + …;  1/R_p = 1/R_1 + 1/R_2 + …"], ["Resistivity", "R = ρl/A;  σ = 1/ρ"], ["Temperature", "R = R_0[1 + α(T – T_0)]"], ["Cell", "V = ε – Ir;  I = ε/(R + r);  I_{max} = ε/r"], ["Cells in parallel", "ε_{eq} = (ε_1r_2 + ε_2r_1)/(r_1 + r_2);  r_{eq} = r_1r_2/(r_1 + r_2)"]], [5.0, 12.0])
+N.h1("Practice MCQs"); N.n = 0
+N.mcqs([("The drift speed of electrons in copper is of the order of", ["10^-4 m/s", "1 m/s", "10^6 m/s", "3 × 10^8 m/s"], "a"), ("SI unit of current density is", ["A", "A m^2", "A/m^2", "A/m"], "c"), ("Which device is non-ohmic?", ["copper wire", "nichrome wire", "junction diode", "silver wire"], "c"), ("A wire of resistance R is stretched to double its length. The new resistance is", ["R/2", "2R", "4R", "8R"], "c"),
+    ("The third band of a carbon resistor gives the", ["first digit", "second digit", "multiplier", "tolerance"], "c"), ("A resistor marked brown, black, orange, silver has the value", ["1 kΩ ± 10%", "10 kΩ ± 10%", "10 kΩ ± 5%", "100 kΩ ± 10%"], "b"), ("Three 6 Ω resistors in parallel give", ["18 Ω", "6 Ω", "3 Ω", "2 Ω"], "d"), ("On heating a metal its resistivity increases because", ["n increases", "relaxation time decreases", "e increases", "relaxation time increases"], "b"),
+    ("Mercury becomes superconducting at", ["0 K", "4.2 K", "77 K", "273 K"], "b"), ("A cell of 1.5 V and r = 0.5 Ω is short circuited. The current is", ["0.75 A", "1.5 A", "3 A", "infinite"], "c"), ("emf equals terminal voltage when", ["the circuit is closed", "the circuit is open", "R = r", "R = 0"], "b"), ("A 100 W, 230 V bulb used for 10 hours consumes", ["0.1 unit", "1 unit", "10 units", "100 units"], "b")])
+N.answer_key()
+finish(N, "P11_Ch11_Electric_Current_Through_Conductors", "Electric Current Through Conductors – Notes", ["valence", "conduction electrons", "Electric current", "ampere", "electrolyte", "Sign convention", "Drift speed", "Current density", "Ohm’s law", "Resistance", "Conductance", "siemens", "relaxation time", "ion cores", "Non-ohmic", "thermistors", "kWh", "Power", "colour code", "Tolerance", "Multiplier", "wire wound", "Rheostat", "sliding contact", "Series combination", "Parallel combination", "Resistivity", "Conductivity", "Temperature coefficient", "Superconductivity", "critical temperature", "NMR", "emf", "internal resistance", "terminal potential difference", "short circuit", "Cells in series", "Cells in parallel", "Primary cell", "Secondary cell", "Solar cell", "Fuel cell"])
