@@ -178,6 +178,18 @@ def field_dots(ax, xs, ys, kind="x", c=BLUE, s=0.09, r=0.11, circle=False):
             else: ax.plot(x, y, "o", color=c, ms=3, zorder=1)
 
 
+def pchip(xs, ys):
+    """monotone cubic interpolation through points; returns f(x)"""
+    xs, ys = np.array(xs, float), np.array(ys, float); h = np.diff(xs); d = np.diff(ys) / h; m = np.zeros(len(xs))
+    m[0], m[-1] = d[0], d[-1]
+    for i in range(1, len(xs) - 1):
+        if d[i - 1] * d[i] > 0: w1, w2 = 2 * h[i] + h[i - 1], h[i] + 2 * h[i - 1]; m[i] = (w1 + w2) / (w1 / d[i - 1] + w2 / d[i])
+    def f(x):
+        x = np.asarray(x, float); i = np.clip(np.searchsorted(xs, x) - 1, 0, len(h) - 1); t = (x - xs[i]) / h[i]
+        return (1 + 2 * t) * (1 - t)**2 * ys[i] + t * (1 - t)**2 * h[i] * m[i] + t * t * (3 - 2 * t) * ys[i + 1] + t * t * (t - 1) * h[i] * m[i + 1]
+    return f
+
+
 def test_all(ALL, out, only=None):
     """render figures to out/<name>.png and build contact sheets out/_0.png ... (3 x 2 figures each)"""
     from PIL import Image, ImageDraw
