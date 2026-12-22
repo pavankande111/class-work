@@ -35,6 +35,19 @@ class PNotes(_N):
     def derivation(self, title, steps):
         super().derivation(title, [("eq", f"${s}$") if "\\" in s else s for s in steps])
 
+    def det(self, lhs, rows, rhs=""):
+        """lhs = | 3 x 3 determinant | rhs, all entries mathtext"""
+        import matplotlib; matplotlib.use("Agg"); import matplotlib.pyplot as plt
+        plt.rcParams["mathtext.fontset"] = "stix"; f = plt.figure(figsize=(6.6, 0.95)); w = 0.62; x0 = 0.05 + 0.105 * len(re.sub(r"\\\\[a-z]+|[{}\\s$]", "", lhs))
+        f.text(0.02, 0.5, f"${lhs}$", fontsize=13, va="center"); y = [0.84, 0.5, 0.16]; xs = [(x0 + 0.38 + w * j) / 6.6 for j in range(3)]
+        for r, row in enumerate(rows):
+            for c, v in enumerate(row): f.text(xs[c], y[r], f"${v}$", fontsize=13, va="center", ha="center")
+        for x in (xs[0] - 0.33 / 6.6, xs[2] + 0.33 / 6.6): f.add_artist(plt.Line2D([x, x], [0.02, 0.98], color="k", lw=1))
+        if rhs: f.text(xs[2] + 0.45 / 6.6, 0.5, f"${rhs}$", fontsize=13, va="center")
+        path = os.path.join(tempfile.mkdtemp(), "d.png"); f.savefig(path, dpi=300, bbox_inches="tight", pad_inches=0.02, transparent=True); plt.close(f)
+        from PIL import Image
+        p = self.doc.add_paragraph(); p.alignment = WD_ALIGN_PARAGRAPH.CENTER; p.paragraph_format.space_after = Pt(2); p.add_run().add_picture(path, width=Cm(min(Image.open(path).size[0] / 300 * 2.54, 16.5)))
+
     def qa(self, items):
         """items: (label + question, answer or list of answer lines)"""
         for q, a in items:
