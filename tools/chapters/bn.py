@@ -41,7 +41,7 @@ class BNotes(PNotes):
         for k, it in enumerate(items, 1):
             i, a, why, ov = (*it, {})[:4]; x = pool.get(i) or sel[i]; used[i] = x
             if str(x["a"]) != str(a): print(f"   PYQ {k} {i}: source key {x['a']} / used {a} : {x['q'][:70]!r}")
-            q = ov.get("q", re.sub(r"\s*\n\s*", " ", x["q"])); q = brk(re.sub(r"_{2,}", "……", q).strip()); o = [re.sub(r"_{2,}", "……", re.sub(r"\s*www\.\S+.*$", "", z)).strip() for z in ov.get("o", x["o"])]; assert len(o) == 4 and all(o), i
+            q = ov.get("q", re.sub(r"\s*\n\s*", " ", x["q"])); q = brk(re.sub(r"_{2,}", "……", re.sub(r"\bW (?=h(ich|at|en|ere|o)\b)", "W", q)).strip()); o = [re.sub(r"_{2,}", "……", re.sub(r"\s*www\.\S+.*$", "", z)).strip() for z in ov.get("o", x["o"])]; assert len(o) == 4 and all(o), i
             y = {"2026": "NEET 2026 re-exam"}.get(x["y"], "NEET " + x["y"]) if x["y"] else "NEET / AIPMT"
             self.para(f"<b>{k}.</b> {q}  <b>[{y}]</b>", before=5, after=1, keep=True)
             if "m" in ov: self.tbl(ov["m"], ov.get("w", [8, 8])); self.para("", after=0, size=4)
