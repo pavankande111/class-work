@@ -1,0 +1,125 @@
+"""Gurukul NOTES – Biology XI, Ch 7 Cell Division."""
+import tempfile
+from bn import *
+import nb11_07_figs as F
+T = tempfile.mkdtemp(); fig = {k: f(f"{T}/{k}.png") for k, f in F.ALL.items()}
+MC = "Choose the correct answer from the options given below:"
+N = BNotes("BIOLOGY – XI", "Ch7", class_label="11")
+N.title("Chapter 7 : Cell Division", "Complete notes for NEET  •  Maharashtra Board (Std XI) topics explained inside each topic")
+N.box("key", "Chapter at a glance", ["<b>Cell cycle:</b> interphase (G_1, S, G_2) + M phase, and the resting stage G_0.", "<b>Mitosis:</b> one division, two identical cells. <b>Meiosis:</b> two divisions, four different haploid cells.", "<b>Follow the chromosomes:</b> when they copy, pair, exchange, separate. If you know this, every question is easy.", "<b>NEET weight:</b> 2 to 4 questions every year. Favourites: S and G_0 phase, DNA amount against chromosome number, stages of prophase I, centromere splitting."])
+
+N.h1("1. Why Do Cells Divide?")
+N.para("The life of every multicellular organism starts from one cell, the <b>zygote</b>. It grows by cell division. A wound heals because nearby cells divide. A non-living thing, such as a crystal, grows only by collecting material on its outside. Living beings grow from inside, by making new cells. As the cell theory says, every cell arises from a pre-existing cell.")
+N.h2("Words you must know first")
+N.figure(fig["chrom"], 14, "A replicated chromosome, and a homologous pair")
+N.tbl([["Term", "Meaning"], ["<b>Chromatin</b>", "Thin, loose threads of DNA and protein in a non-dividing cell"], ["<b>Chromosome</b>", "The same thread, coiled and short during division. <b>Count chromosomes by counting centromeres</b>"], ["<b>Sister chromatids</b>", "Two identical copies joined at the centromere"], ["<b>Homologous chromosomes</b>", "A pair with the same genes: one from the mother and one from the father"], ["<b>Diploid (2n) / haploid (n)</b>", "Two sets / one set of chromosomes"], ["<b>C value</b>", "Amount of DNA. A gamete has 1C; a body cell has 2C before S phase"], ["<b>Karyotype / karyogram</b>", "The number, size and shape of all chromosomes of a species / their picture arranged in pairs by size. It is made at <b>metaphase</b>, when chromosomes are clearest"]], [5, 12])
+
+N.h1("2. The Cell Cycle")
+N.box("def", "Cell cycle", "The sequence of events in the life of a cell, from its formation to its own division. It has two phases: <b>interphase</b> (preparation) and <b>M phase</b> (division).")
+N.figure(fig["cycle"], 15, "The cell cycle")
+N.h2("Interphase: busy, not resting")
+N.para("It is the stage between two divisions and the <b>longest phase</b>. In a human cell cycle of about 24 hours, division takes only about one hour, so interphase takes more than 95% of the time. The cell is highly active.")
+N.tbl([["Phase", "Time", "What happens", "DNA"], ["<b>G_1</b> (first gap)", "8 h or more", "Starts just after division. mRNA, rRNA, tRNA, proteins and membranes are made. The cell grows", "2C"], ["<b>S</b> (synthesis)", "6–8 h", "<b>DNA replicates</b> and its amount doubles. <b>Histones</b> are made. In animal cells the centriole duplicates in the cytoplasm", "2C → 4C"], ["<b>G_2</b> (second gap)", "2–5 h", "Nucleus increases in volume. Proteins needed for division (such as tubulin) and RNA are made", "4C"], ["<b>M</b>", "1–3 h", "Karyokinesis and cytokinesis", "4C → 2C"]], [3.2, 2.4, 8.8, 2.6])
+N.box("exam", "The favourite NEET trap", ["In S phase the <b>amount of DNA doubles, but the chromosome number does not change</b>. A cell with 8 chromosomes still has 8 after S phase. Each one now has two chromatids joined at one centromere.", "The board exercise says ‘chromosome number is almost doubled in S-phase’. Mark S phase there, but remember that it is really the DNA.", "The board book mentions the new centriole pair under G_2. In NEET the centriole duplicates in <b>S phase</b>."])
+N.h2("G_0: the quiescent stage")
+N.para("Some cells stop dividing. They leave G_1 and enter an inactive stage called <b>G_0</b>. They are <b>metabolically active</b> but do not divide unless the body needs them.")
+N.bullets(["<b>Heart muscle cells</b> of an adult do not divide. <b>Nerve cells</b> stay in G_0 for life. Liver cells return to the cycle after an injury.", "<b>Cells without gap phases:</b> early embryo cells (cleavage of the zygote) have only S and M. So the cells become smaller with every division."])
+N.h2("M phase")
+N.para("M stands for mitosis or meiosis. <b>Karyokinesis</b> is the division of the nucleus. <b>Cytokinesis</b> is the division of the cytoplasm. If karyokinesis is not followed by cytokinesis, the cell gets many nuclei (<b>syncytium</b>), e.g. the liquid endosperm of coconut.")
+N.h2("Control of the cell cycle")
+N.bullets(["<b>Checkpoints</b> at the end of G_1, the end of G_2 and at metaphase stop the cell if something is wrong. Loss of this control leads to <b>cancer</b>.", "<b>Cyclins</b> are proteins whose level rises and falls. <b>CDK</b> (cyclin dependent kinase) is an enzyme that works only when a cyclin joins it. Together they push the cell to the next stage.", "<b>MPF</b> (maturation promoting factor) = cyclin + CDK. It takes the cell from G_2 into M phase.", "<b>Cyclosome</b> (anaphase promoting complex) destroys cyclin and lets the chromatids separate."])
+
+N.h1("3. Types of Cell Division")
+N.tbl([["Type", "Also called", "Where"], ["<b>Amitosis</b>", "Direct division", "Unicellular organisms, abnormal and old cells, foetal membrane cells"], ["<b>Mitosis</b>", "Indirect or equational division", "Body (somatic) cells; haploid or diploid"], ["<b>Meiosis</b>", "Reductional division", "Reproductive cells; <b>only diploid</b> cells"]], [3.4, 5, 8.6])
+N.h2("Amitosis")
+N.figure(fig["amit"], 13.5, "Amitosis")
+N.para("The nucleus gets longer and a constriction appears. It deepens and cuts the nucleus into two. Then the cytoplasm divides. <b>No chromosomes or spindle are seen</b> and the nuclear membrane does not break. It is the simplest type. DNA may not be shared equally.")
+N.para("<b>Haploid cells also divide by mitosis.</b> A <b>drone</b> (male honey bee) develops from an unfertilised haploid egg. In <i>Marchantia</i> a haploid spore forms the gametophyte by mitosis.")
+
+N.h1("4. Mitosis")
+N.para("One cell gives two daughter cells <b>identical to each other and to the parent</b>. Karyokinesis has four stages (P-M-A-T), but the process is really continuous.")
+N.figure(fig["mitosis"], 16.5, "Stages of mitosis in an animal cell (2n = 4)")
+N.h2("1. Prophase (<i>pro</i> = before)")
+N.bullets(["Chromatin <b>condenses</b>. Each chromosome becomes visible with two sister chromatids joined at the centromere.", "The two centrosomes (copied in interphase) move to opposite poles. Each forms fine rays, the <b>aster</b>. The spindle begins to form.", "The <b>nucleolus, nuclear membrane</b>, Golgi complex and ER disappear by the end."])
+N.h2("2. Metaphase (<i>meta</i> = after, middle)")
+N.bullets(["Chromosomes are <b>shortest and thickest</b>. It is the best stage to count them and to study their shape.", "They come to lie on the equator: the <b>metaphase plate</b>. The spindle is complete.", "Spindle fibres from both poles attach to the two <b>kinetochores</b> of each chromosome. A kinetochore is a small protein disc on the surface of the centromere."])
+N.h2("3. Anaphase (<i>ana</i> = back)")
+N.bullets(["The <b>centromere splits</b>. The sister chromatids separate and are now called <b>daughter chromosomes</b>. So for a short time the cell has double the number of chromosomes.", "They are pulled to opposite poles, centromere first and arms behind. They look like a <b>bunch of bananas</b> (V, J, L or I shape).", "It is the shortest stage. It ends when each set reaches its pole."])
+N.box("board", "Do you know? How are they pulled?", ["<b>Kinetochore fibres</b> run from the pole to the centromere. They become <b>shorter</b> and pull the chromosome.", "<b>Polar fibres</b> run from pole to pole. They become <b>longer</b> and push the poles apart.", "Spindle fibres are microtubules of the protein <b>tubulin</b>. They grow when tubulin units join and shorten when units leave. <b>Colchicine</b> stops their formation and holds the cell at metaphase."])
+N.box("remember", "Centromere: metaphase or anaphase?", "The board book writes the division of the centromere under metaphase, because it happens at the very end of it. For NEET, always answer <b>anaphase</b> (anaphase of mitosis and anaphase II of meiosis).")
+N.h2("4. Telophase (<i>telo</i> = end): reverse of prophase")
+N.bullets(["Chromosomes uncoil, lengthen and lose their separate identity.", "The nuclear membrane forms around each set. The <b>nucleolus, Golgi complex and ER reappear</b>.", "The spindle breaks down. One cell now has two nuclei."])
+N.h2("Cytokinesis")
+N.figure(fig["cyto"], 16, "Cytokinesis in an animal and a plant cell")
+N.tbl([["Point", "Animal cell", "Plant cell"], ["Method", "<b>Cleavage furrow</b>", "<b>Cell plate</b>"], ["Direction", "From outside to the centre", "From the centre to the outside"], ["Why", "Soft membrane can be pinched by a ring of microfilaments", "The stiff cell wall cannot bend, so vesicles from the Golgi build a new wall"], ["Result", "Two separate cells", "The plate becomes the <b>middle lamella</b> between two walls"]], [2.8, 6.6, 7.6])
+N.para("The cut is always at right angles to the spindle. Mitochondria and plastids are shared between the two cells at this time.")
+N.h2("Significance of mitosis")
+N.bullets(["<b>Growth</b> of the body from the zygote.", "<b>Repair:</b> the skin, gut lining and blood cells are replaced all the time.", "Keeps the <b>chromosome number and the genes the same</b> in all body cells.", "Restores the <b>nucleo-cytoplasmic ratio</b>. When a cell grows, its nucleus becomes too small to control the large cytoplasm. Division corrects it.", "<b>Asexual reproduction</b> and vegetative propagation. In plants, meristems divide by mitosis throughout life.", "It gives <b>no variation</b>."])
+N.h2("Death of a cell")
+N.tbl([["Point", "Necrosis", "Apoptosis"], ["Cause", "Injury or a harmful chemical", "The body’s own signal"], ["Nature", "Accidental, uncontrolled", "<b>Programmed</b> ‘cellular suicide’"], ["Effect", "Harmful", "Useful: separates the fingers of an embryo, removes possible cancer cells"]], [3, 6, 8])
+
+N.h1("5. Meiosis")
+N.para("The term was given by <b>J. B. Farmer (1905)</b>. Meiosis occurs only in reproductive cells, called <b>meiocytes</b>. One diploid cell gives <b>four haploid cells</b>. There are <b>two divisions but only one DNA replication</b> (in the S phase before meiosis I).")
+N.tbl([["Division", "Name", "What separates"], ["<b>Meiosis I</b>", "Heterotypic, <b>reductional</b> (2n → n)", "Homologous chromosomes"], ["<b>Meiosis II</b>", "Homotypic, <b>equational</b> (n → n)", "Sister chromatids"]], [3.6, 7.4, 6])
+N.h2("Prophase I: the longest and most important stage")
+N.figure(fig["pro1"], 16.5, "Five sub-stages of prophase I (one homologous pair)")
+N.numbered(["<b>Leptotene</b> (thin thread): nucleus becomes larger. Chromosomes appear as long threads. Their ends point to the side of the centrosome, like a bunch of flowers: the <b>bouquet stage</b>.", "<b>Zygotene</b> (pairing): each maternal chromosome pairs with its paternal partner. This is <b>synapsis</b>. A protein ladder called the <b>synaptonemal complex</b> holds them. The pair is a <b>bivalent</b>.", "<b>Pachytene</b> (thick thread): the four chromatids are now clear, so the bivalent is called a <b>tetrad</b>. <b>Recombination nodules</b> appear, and <b>crossing over</b> takes place with the enzyme <b>recombinase</b>.", "<b>Diplotene</b> (double thread): the synaptonemal complex dissolves and the homologues move apart (<b>desynapsis</b>). They stay joined only at the points of exchange, the X-shaped <b>chiasmata</b>. In the oocytes of some vertebrates this stage lasts for months or years.", "<b>Diakinesis</b> (moving apart): chiasmata slide to the ends (<b>terminalisation</b>). Chromosomes are fully condensed, the spindle forms, and the nucleolus and nuclear membrane disappear."])
+N.h2("Crossing over (recombination)")
+N.figure(fig["cross"], 15.5, "Crossing over between non-sister chromatids")
+N.box("key", "Definition", "The exchange of equal parts between <b>non-sister chromatids of homologous chromosomes</b>. It gives new combinations of genes. The two sister chromatids of one chromosome are then no longer identical.")
+N.para("The book puts the appearance of chiasmata under pachytene. They <b>form</b> in pachytene, but they are first <b>clearly seen in diplotene</b>. NEET takes diplotene as the answer for chiasmata.")
+N.h2("Metaphase I to telophase I")
+N.figure(fig["mei1"], 16, "Meiosis I (2n = 4)")
+N.bullets(["<b>Metaphase I:</b> bivalents lie on the equator in <b>two rows</b>. Centromeres of a pair face opposite poles, and the arms face the equator. Which partner faces which pole is a matter of chance (independent assortment), so this too gives variation.", "<b>Anaphase I:</b> whole homologous chromosomes move apart. This is <b>disjunction</b>. <b>Centromeres do not split</b>. The number becomes half here.", "<b>Telophase I and cytokinesis I:</b> nuclear membrane and nucleolus reappear and two haploid cells form (<b>dyad</b>).", "<b>Interkinesis:</b> the short gap between the two divisions. <b>There is no DNA replication in it.</b> In some cells telophase I is skipped and anaphase I leads directly to prophase II."])
+N.h2("Meiosis II: just like mitosis")
+N.figure(fig["mei2"], 16.5, "Meiosis II in both cells")
+N.bullets(["<b>Prophase II:</b> chromosomes with two chromatids are seen; centrioles go to opposite poles; the nuclear membrane disappears. It is short and simple.", "<b>Metaphase II:</b> chromosomes lie in a <b>single row</b>.", "<b>Anaphase II:</b> the <b>centromere splits</b> and the chromatids move to opposite poles.", "<b>Telophase II and cytokinesis II:</b> four haploid cells form (<b>tetrad of cells</b>). They develop into gametes or spores."])
+N.h2("Significance of meiosis")
+N.bullets(["Keeps the <b>chromosome number of a species constant</b>. Meiosis halves it and fertilisation restores it. Without meiosis the number would double in every generation, giving abnormal forms (monstrosities).", "Forms <b>gametes and spores</b>.", "Gives <b>variation</b> by crossing over and by chance arrangement in metaphase I. Variation is the raw material of evolution."])
+
+N.h1("6. Comparisons and Counting")
+N.figure(fig["comp"], 14.5, "Mitosis and meiosis at a glance")
+N.tbl([["Point", "Mitosis", "Meiosis"], ["Place", "Somatic cells", "Reproductive cells (meiocytes)"], ["Cells", "Haploid or diploid", "Diploid only"], ["Divisions", "One", "Two"], ["Prophase", "Short and simple", "Long, five sub-stages"], ["Synapsis, crossing over", "Absent", "Present"], ["Metaphase", "One row", "Two rows (I), one row (II)"], ["Centromere splits", "Anaphase", "Only in anaphase II"], ["Daughter cells", "Two, same as parent", "Four, haploid and different"], ["Use", "Growth, repair", "Gametes, variation"]], [4.6, 5.6, 6.8])
+N.tbl([["Point", "Meiosis I", "Meiosis II"], ["Type", "Reductional", "Equational"], ["Before it", "S phase present", "No S phase"], ["Pairing and crossing over", "Yes", "No"], ["Separate", "Homologous chromosomes", "Sister chromatids"], ["Result", "2n → two n cells", "Each n → two n cells"]], [5, 6, 6])
+N.h2("DNA and chromosome number")
+N.figure(fig["dnac"], 15.5, "Amount of DNA per cell during mitosis and meiosis")
+N.tbl([["Stage (body cell 2n, 2C)", "Chromosomes", "Chromatids", "DNA"], ["G_1", "2n", "2n", "2C"], ["G_2, prophase, metaphase", "2n", "4n", "4C"], ["Anaphase of mitosis (whole cell)", "4n", "4n", "4C"], ["After mitosis", "2n", "2n", "2C"], ["After meiosis I (each cell)", "n", "2n", "2C"], ["After meiosis II (each cell)", "n", "n", "1C"]], [7, 3.6, 3.4, 3])
+N.box("ex", "Counting examples", ["<b>2n = 20, anaphase I:</b> all 20 chromosomes still have two chromatids. So chromatids = <b>40</b>.", "<b>80 sperms:</b> one meiosis gives 4 sperms. So 80 ÷ 4 = <b>20</b> meiotic divisions. (For 80 eggs, 80 are needed, because one meiosis gives only one egg.)", "<b>Mitosis:</b> n divisions one after another give 2^n cells. To get N cells from one cell, <b>N – 1</b> divisions are needed in all."])
+N.h2("Curiosity box: short answers")
+N.qa([("Structure of the synaptonemal complex", "A protein ladder: two side rods (one on each homologue), a central rod, and cross fibres like a zip."), ("Structure of a chiasma", "The X-shaped place where two non-sister chromatids have broken, crossed and joined."), ("Proteins of the spindle fibres", "Mainly tubulin; motor proteins such as dynein and kinesin help in movement."), ("Role of centrioles", "They organise the poles and asters in animal cells. Higher plants have no centrioles, yet they form a spindle (<b>anastral</b>)."), ("No meiosis in the world?", "Chromosome number would double each generation and there would be little variation.")])
+
+N.h1("7. Exercise Answers")
+N.h2("Q1. Choose the correct option")
+N.qa([("A. Link between meiosis I and meiosis II", "(c) interkinesis"), ("B. Synapsis is the pairing of", "(d) homologous chromosomes"), ("C. Spindle apparatus is formed during", "(a) Prophase. (It is complete by metaphase.)"), ("D. Chromosome number is almost doubled in", "(b) S-phase. (Actually the DNA doubles.)"), ("E. Meiotic divisions for 80 sperms", "(c) 20"), ("F. Chromatids in anaphase I, 2n = 20", "(d) 40"), ("G. Chromosomes at the equatorial plane", "(b) Metaphase"), ("H. Incorrect statement", "(c) Daughter nuclei are formed at metaphase. They form at telophase."), ("I. Histones are synthesised in", "(b) S-phase")])
+N.h2("Q2. Answer the following")
+N.qa([("A. Bigger nuclei with an unclear membrane", "Prophase. The chromatin is condensing and the membrane is breaking."), ("B. Two groups of chromosomes at opposite ends", "Late anaphase (or telophase, if nuclear membranes have started to form)."), ("C. Cancer cells: which phase lacked control?", "The G_1 checkpoint. It decides whether the cell divides or goes to G_0. Without it the cell divides without limit."), ("D. Two genes on the same chromosome: can they separate?", "Yes. Crossing over in pachytene can separate linked genes. The farther apart they are, the more often this happens."), ("E. <i>Paramoecium</i> film", "It is <b>amitosis</b> (direct division), which has no spindle and no break-up of the nuclear membrane. So it is still cell division."), ("F. Is meiosis responsible for evolution?", "Yes. It gives new combinations of genes by crossing over and random arrangement. Natural selection works on this variation."), ("G. Why are mitosis and meiosis II ‘homotypic’?", "In both, sister chromatids separate and the daughter cells have the same chromosome number as the cell that divided."), ("H, I", "See section 4 (significance) and section 5 (leptotene, zygotene, pachytene, diplotene, diakinesis).")])
+N.h2("Q3 to Q7")
+N.qa([("3. Diagrams", "A: section 2.  B: section 6.  C: metaphase in the figure of section 4."), ("4. Match", "a. Leptotene – 4. Bouquet stage;  b. Zygotene – 3. Synapsis;  c. Pachytene – 1. Crossing over;  d. Diplotene – 2. Desynapsis"), ("5. Is the given figure correct?", "No. It shows metaphase with chromosomes on the equator, which is right. But some fibres cross the <b>arms</b> of the chromosomes. Each chromosome must be attached at its <b>centromere</b> (kinetochore)."), ("6. Onion leaf cell has 16 chromosomes", "Root cell = 16 (body cell, 2n). Pollen grain = 8 (formed by meiosis, n)."), ("7. Identify", "First figure: <b>metaphase</b>; A = chromosome at the equator (its centromere). Second figure: <b>anaphase</b>; B = daughter chromosomes going to the poles."), ("Practical: onion root tip", "The tip has a meristem. Fix it in acetic alcohol, warm with acetocarmine, squash and observe. Count the cells in each stage. The number is highest at a certain time in the morning, and most cells at any time are in interphase.")])
+
+N.h1("8. Quick Revision")
+N.tbl([["Clue", "Answer"], ["Longest / shortest part of the cycle", "Interphase / M phase"], ["DNA and histones made", "S phase"], ["Tubulin made", "G_2"], ["Leaves the cycle", "G_0 (nerve cell)"], ["Best stage to study chromosomes", "Metaphase"], ["Centromere splits", "Anaphase; anaphase II"], ["Bunch of bananas", "Anaphase"], ["Nucleolus reappears", "Telophase"], ["Furrow / cell plate", "Animal / plant"], ["Bouquet stage", "Leptotene"], ["Synapsis, bivalent", "Zygotene"], ["Crossing over, recombination nodule", "Pachytene"], ["Complex dissolves, chiasmata", "Diplotene"], ["Terminalisation", "Diakinesis"], ["Homologues separate", "Anaphase I"], ["No DNA replication", "Interkinesis"], ["4C in the cell cycle", "G_2 and M"], ["Term meiosis", "Farmer, 1905"], ["Spindle poison", "Colchicine"], ["Programmed cell death", "Apoptosis"]], [8.6, 8.4])
+
+LL = ["List-I", "List-II"]
+N.pyqs("B11_07", [
+    ("2019-138", 4, "Gap 1, synthesis, gap 2 and then division."),
+    ("P209", 4, "G_1 – growth without replication, S – DNA doubles, G_2 – proteins made, M – division.", {"q": "Match List I with List II. " + MC, "m": [["Phase of cell cycle", "Activity"], ["A. G_1 phase", "I. Actual cell division occurs"], ["B. S phase", "II. Cell is metabolically active and continuously grows but does not replicate its DNA"], ["C. G_2 phase", "III. Synthesis of DNA occurs and the amount of DNA per cell doubles"], ["D. M phase", "IV. Proteins are synthesized while cell growth continues"]], "w": [5, 11]}),
+    ("2020-14", 3, "Replication belongs to S phase and nuclear division to M phase."),
+    ("2021-173", 3, "Only the DNA doubles. The chromosome number stays 8."),
+    ("P252", 3, "DNA becomes 4C in S phase and stays 4C through G_2 and M, until the cell divides."),
+    ("P249", 4, "The body cell after S phase is 2n and 4C. The gamete is n and 1C."),
+    ("2021-151", 3, "The centriole duplicates in the cytoplasm while DNA replicates in the nucleus."),
+    ("2023-190", 1, "A G_0 cell is metabolically active; it only does not divide."),
+    ("2019-163", 1, "G_0 cells have left the cycle."),
+    ("2023-147", 4, "M – equational division, G_2 – proteins, quiescent – inactive, G_1 – between mitosis and replication.", {"q": "Match List I with List II. " + MC, "m": [LL, ["A. M Phase", "I. Proteins are synthesized"], ["B. G_2 Phase", "II. Inactive phase"], ["C. Quiescent stage", "III. Interval between mitosis and initiation of DNA replication"], ["D. G_1 Phase", "IV. Equational division"]]}),
+    ("2022-122", 2, "Homologous chromosomes pair only in meiosis (zygotene)."),
+    ("2022-152", 1, "The fibres attach to the kinetochores, the discs on the centromere."),
+    ("P220", 3, "Leptotene, zygotene, pachytene, diplotene, diakinesis."),
+    ("2020-52", 2, "Zygotene – synapsis, pachytene – crossing over, diplotene – chiasmata, diakinesis – terminalisation.", {"q": "Match the following with respect to meiosis. Select the correct option from the following.", "m": [["Stage", "Event"], ["(a) Zygotene", "(i) Terminalization"], ["(b) Pachytene", "(ii) Chiasmata"], ["(c) Diplotene", "(iii) Crossing over"], ["(d) Diakinesis", "(iv) Synapsis"]], "o": ["(a)-(iii), (b)-(iv), (c)-(i), (d)-(ii)", "(a)-(iv), (b)-(iii), (c)-(ii), (d)-(i)", "(a)-(i), (b)-(ii), (c)-(iv), (d)-(iii)", "(a)-(ii), (b)-(iv), (c)-(iii), (d)-(i)"]}),
+    ("2013-107", 3, "Synapsed homologous chromosomes form a bivalent."),
+    ("2023-118", 3, "Nodules mark the sites of crossing over, in pachytene."),
+    ("2018-123", 2, "In diplotene the synaptonemal complex dissolves and the homologues begin to separate."),
+    ("2022-179", 1, "DNA replicates only once, before meiosis I."),
+    ("P218", 4, "Sister chromatids separate only in these two stages."),
+    ("2023-187", 3, "Tetrads and crossing over are in pachytene and between non-sister chromatids; terminalisation is in diakinesis."),
+])
+finish(N, "B11_Ch07_Cell_Division", "Cell Division", "zygote;Chromatin;Sister chromatids;Homologous;Diploid;haploid;Karyotype;karyogram;Interphase;Histones;centriole;G_0;quiescent;Nerve cells;Heart muscle;Karyokinesis;Cytokinesis;syncytium;Checkpoints;Cyclins;CDK;MPF;Cyclosome;cancer;Amitosis;constriction;foetal membrane;drone;Marchantia;Prophase;condenses;aster;nucleolus;Metaphase;metaphase plate;kinetochore;Anaphase;centromere splits;daughter chromosomes;bananas;Polar fibres;tubulin;Colchicine;Telophase;Cleavage furrow;microfilaments;Cell plate;middle lamella;nucleo-cytoplasmic;vegetative propagation;Necrosis;Apoptosis;fingers;Farmer;meiocytes;Heterotypic;Homotypic;reductional;equational;Leptotene;bouquet;Zygotene;synapsis;synaptonemal;bivalent;Pachytene;tetrad;Recombination nodules;crossing over;recombinase;Diplotene;desynapsis;chiasmata;Diakinesis;terminalisation;non-sister;Metaphase I;disjunction;Interkinesis;Meiosis II;single row;monstrosities;Variation;evolution;gametes;spores;4C;Paramoecium;linked genes;onion root tip;acetocarmine".replace("G_0", "G0").split(";"))

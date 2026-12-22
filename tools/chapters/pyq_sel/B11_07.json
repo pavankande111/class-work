@@ -1,0 +1,222 @@
+{
+ "2019-138": {
+  "y": "2019",
+  "q": "The correct sequence of phases of cell cycle is :",
+  "o": [
+   "M → G1 → G2 → S",
+   "G1 → G2 → S → M",
+   "S → G1 → G2 → M",
+   "G1 → S → G2 → M"
+  ],
+  "a": "4"
+ },
+ "P209": {
+  "y": "",
+  "q": "Match List I with List II : List I (Phase of cell cycle): A. G₁ phase B. S phase C. G₂ Phase D. M phase List II (Activity): I. Actual cell division occurs II. Cell is metabolically active and continuously grows but does not replicate its DNA III. Synthesis of DNA occurs and the amount of DNA per cell doubles IV. Proteins are synthesized while cell growth continues Choose the correct answer from the options given below:",
+  "o": [
+   "A-IV, B-I, C-II, D-III",
+   "A-I, B-II, C-III, D-IV",
+   "A-III, B-IV, C-I, D-II",
+   "A-II, B-III, C-IV, D-I"
+  ],
+  "a": "4"
+ },
+ "2020-14": {
+  "y": "2020",
+  "q": "Identify the correct statement with regard to\nG1 phase (Gap 1) of interphase.",
+  "o": [
+   "DNA synthesis or replication takes place.",
+   "Reorganisation of all cell components takes place.",
+   "Cell is metabolically active, grows but does not replicate its DNA.",
+   "Nuclear Division takes place."
+  ],
+  "a": "3"
+ },
+ "2021-173": {
+  "y": "2021",
+  "q": "The fruit fly has 8 chromosomes (2n) in each cell.\nDuring interphase of Mitosis if the number of\nchromosomes at G1 phase is 8, what would be the\nnumber of chromosomes after S phase?",
+  "o": [
+   "4",
+   "32",
+   "8",
+   "16"
+  ],
+  "a": "3"
+ },
+ "P252": {
+  "y": "",
+  "q": "During which phase(s) of cell cycle, amount of DNA in a cell remains at 4C level if the initial amount is denoted as 2C?",
+  "o": [
+   "G₁ and S",
+   "Only G₂",
+   "G₂ and M",
+   "G₀ and G₁"
+  ],
+  "a": "3"
+ },
+ "P249": {
+  "y": "",
+  "q": "A somatic cell that has just completed the S phase of its cell cycle, as compared to gamete of the same species, has:",
+  "o": [
+   "four times the number of chromosomes and twice the amount of DNA",
+   "twice the number of chromosomes and twice the amount of DNA",
+   "same number of chromosomes but twice the amount of DNA",
+   "twice the number of chromosomes and four times the amount of DNA"
+  ],
+  "a": "4"
+ },
+ "2021-151": {
+  "y": "2021",
+  "q": "The centriole undergoes duplication during:",
+  "o": [
+   "Metaphase",
+   "G2 phase",
+   "S-phase",
+   "Prophase"
+  ],
+  "a": "3"
+ },
+ "2023-190": {
+  "y": "2023",
+  "q": "Given below are two statements:\nStatement I : During G0 phase of cell cycle, the cell is metabolically inactive.\nStatement II : The centrosome undergoes duplication during S phase of interphase.\nIn the light of the above statements, choose the most appropriate answer from the options given below:",
+  "o": [
+   "Statement I is incorrect but Statement II is correct.",
+   "Both Statement I and Statement II are correct",
+   "Both Statement I and Statement II are incorrect.",
+   "Statement I is correct but Statement II is incorrect."
+  ],
+  "a": "1"
+ },
+ "2019-163": {
+  "y": "2019",
+  "q": "Cells in G0 phase:",
+  "o": [
+   "exit the cell cycle",
+   "enter the cell cycle",
+   "suspend the cell cycle",
+   "terminate the cell cycle"
+  ],
+  "a": "1"
+ },
+ "2023-147": {
+  "y": "2023",
+  "q": "Match List I with List II :\nList I List II\nA. M Phase I. Proteins are synthesized\nB. G2 Phase II. Inactive phase\nC. Quiescent stage III. Interval between mitosis and initiation of\nDNA replication\nD. G1 Phase IV. Equational division\nChoose the correct answer from the options given below :",
+  "o": [
+   "A-II, B-IV, C-I, D-III",
+   "A-III, B-II, C-IV, D-I",
+   "A-IV, B-II, C-I, D-III",
+   "A-IV, B-I, C-II, D-III"
+  ],
+  "a": "4"
+ },
+ "2022-122": {
+  "y": "2022",
+  "q": "Which one of the following never occurs during mitotic cell division?",
+  "o": [
+   "Movement of centrioles towards opposite poles",
+   "Pairing of homologous chromosomes",
+   "Coiling and condensation of the chromatids",
+   "Spindle fibres attach to kinetochores of chromosomes"
+  ],
+  "a": "2"
+ },
+ "2022-152": {
+  "y": "2022",
+  "q": "Select the incorrect statement with reference to mitosis:",
+  "o": [
+   "Spindle fibres attach to centromere of chromosomes",
+   "Chromosomes decondense at telophase",
+   "Splitting of centromere occurs at anaphase",
+   "All the chromosomes lie at the equator at metaphase"
+  ],
+  "a": "1"
+ },
+ "P220": {
+  "y": "",
+  "q": "Select correct sequence of substages of Prophase-I of Meiotic division : (A) Zygotene (B) Pachytene (C) Diakinesis (D) Leptotene (E) Diplotene Choose the correct answer from the options given below :",
+  "o": [
+   "(D), (B), (A), (E), (C)",
+   "(A), (B), (D), (E), (C)",
+   "(D), (A), (B), (E), (C)",
+   "(A), (D), (B), (C), (E)"
+  ],
+  "a": "3"
+ },
+ "2020-52": {
+  "y": "2020",
+  "q": "Match the following with respect to meiosis\n(a) Zygotene (i) Terminalization\n(b) Pachytene (ii) Chiasmata\n(c) Diplotene (iii) Crossing over\n(d) Diakinesis (iv) Synapsis\nSelect the correct option from the following\n(a) (b) (c) (d)",
+  "o": [
+   "(iii) (iv) (i) (ii)",
+   "(iv) (iii) (ii) (i)",
+   "(i) (ii) (iv) (iii)",
+   "(ii) (iv) (iii) (i)"
+  ],
+  "a": "2"
+ },
+ "2013-107": {
+  "y": "2013",
+  "q": "The complex formed by a pair of synapsed homologous chromosomes is called",
+  "o": [
+   "Equatorial plate",
+   "Kinetochore",
+   "Bivalent",
+   "Axoneme www.topperlearning.com 28"
+  ],
+  "a": null
+ },
+ "2023-118": {
+  "y": "2023",
+  "q": "The process of appearance of recombination nodules occurs at which sub stage of prophase I in meiosis?",
+  "o": [
+   "Diakinesis",
+   "Zygotene",
+   "Pachytene",
+   "Diplotene"
+  ],
+  "a": "3"
+ },
+ "2018-123": {
+  "y": "2018",
+  "q": "The stage during which separation of the paired homologous chromosomes begins is",
+  "o": [
+   "Diakinesis",
+   "Diplotene",
+   "Pachytene",
+   "Zygotene"
+  ],
+  "a": "2"
+ },
+ "2022-179": {
+  "y": "2022",
+  "q": "Regarding Meiosis, which of the statements is incorrect?",
+  "o": [
+   "DNA replication occurs in S phase of Meiosis-II",
+   "Pairing of homologous chromosomes and recombination occurs in Meiosis-I",
+   "Four haploid cells are formed at the end of Meiosis-II",
+   "There are two stages in Meiosis, Meiosis-I and II"
+  ],
+  "a": "1"
+ },
+ "P218": {
+  "y": "",
+  "q": "During which stages of mitosis and meiosis, respectively does the centromere of each chromosome split ?",
+  "o": [
+   "Metaphase, Metaphase II",
+   "Prophase, Telophase I",
+   "Telophase, Anaphase I",
+   "Anaphase, Anaphase II"
+  ],
+  "a": "4"
+ },
+ "2023-187": {
+  "y": "2023",
+  "q": "Select the correct statements.\nA. Tetrad formation is seen during Leptotene.\nB. During Anaphase, the centromeres split and chromatids separate.\nC. Terminalization takes place during Pachytene.\nD. Nucleolus, Golgi complex and ER are reformed during Telophase.\nE. Crossing over takes place between sister chromatids of homologous chromosome.\nChoose the correct answer from the options given below:",
+  "o": [
+   "B and E only",
+   "A and C only",
+   "B and D only",
+   "A, C and E only"
+  ],
+  "a": "3"
+ }
+}
