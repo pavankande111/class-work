@@ -1,0 +1,222 @@
+{
+ "2019-124": {
+  "y": "2019",
+  "q": "The concept of 'Omnis cellula-e cellula' regarding cell division was first proposed by:",
+  "o": [
+   "Rudolf Virchow",
+   "Theodore Schwann",
+   "Schleiden",
+   "Aristotle"
+  ],
+  "a": "1"
+ },
+ "P1629": {
+  "y": "",
+  "q": "Match List I with List II : List-I – List-II (A) Flemming – (I) Disc shaped sacs or cisternae near cell nucleus (B) Robert Brown – (II) Chromatin (C) George Palade – (III) Ribosomes (D) Camillo Golgi – (IV) Nucleus Choose the correct answer from the options given below:",
+  "o": [
+   "A-II, B-IV, C-III, D-I",
+   "A-II, B-III, C-I, D-IV",
+   "A-I, B-II, C-III, D-IV",
+   "A-IV, B-II, C-III, D-I"
+  ],
+  "a": "1"
+ },
+ "P1620": {
+  "y": "",
+  "q": "Which of the following are characteristics of prokaryotic cells? (a) Ribosomes are made of 50 S and 30 S subunits (b) They can have plasmids (c) They contain mesosome (d) They have peroxisomes Choose the correct answer from the options given below:",
+  "o": [
+   "(a), (b) and (c) only",
+   "(b) and (c) only",
+   "(a) and (c) only",
+   "(a), (c) and (d) only"
+  ],
+  "a": "1"
+ },
+ "2020-16": {
+  "y": "2020",
+  "q": "Which of the following statements about\ninclusion bodies is incorrect?",
+  "o": [
+   "They are not bound by any membrane",
+   "These are involved in ingestion of food particles",
+   "They lie free in the cytoplasm",
+   "These represent reserve material in cytoplasm"
+  ],
+  "a": "2"
+ },
+ "P1668": {
+  "y": "",
+  "q": "Select the wrong statement.",
+  "o": [
+   "Bacterial cell wall is made up of peptidoglycan.",
+   "Pili and fimbriae are mainly involved in motility of bacterial cells.",
+   "Cyanobacteria lack flagellated cells.",
+   "Mycoplasma is a wall-less microorganism."
+  ],
+  "a": "2"
+ },
+ "2013-111": {
+  "y": "2013",
+  "q": "Which of the following criteria does not pertain to facilitated transport ?",
+  "o": [
+   "Requirement of special membrane proteins",
+   "High selectivity",
+   "Transport saturation",
+   "Uphill transport"
+  ],
+  "a": null
+ },
+ "P1692": {
+  "y": "",
+  "q": "Select the correct statement from the following regarding cell membrane",
+  "o": [
+   "Fluid mosaic model of cell membrane was proposed by Singer and Nicolson",
+   "Na+ and K+ ions move across cell membrane by passive transport",
+   "Proteins make up 60 to 70% of the cell membrane",
+   "Lipids are arranged in a bilayer with polar heads towards the inner part"
+  ],
+  "a": "1"
+ },
+ "2021-172": {
+  "y": "2021",
+  "q": "The organelles that are included in the\nendomembrane system are",
+  "o": [
+   "Golgi complex, Mitochondria, Ribosomes and Lysosomes",
+   "Golgi complex, Endoplasmic reticulum, Mitochondria and Lysosomes",
+   "Endoplasmic reticulum, Mitochondria, Ribosomes and Lysosomes",
+   "Endoplasmic reticulum, Golgi complex, Lysosomes and Vacuoles"
+  ],
+  "a": "4"
+ },
+ "2022-159": {
+  "y": "2022",
+  "q": "Which of the following statements with respect to Endoplasmic Reticulum is incorrect?",
+  "o": [
+   "SER is devoid of ribosomes",
+   "In prokaryotes only RER are present",
+   "SER are the sites for lipid synthesis",
+   "RER has ribosomes attached to ER"
+  ],
+  "a": "2"
+ },
+ "2018-173": {
+  "y": "2018",
+  "q": "Which of the following events does not occur in rough endoplasmic reticulum?",
+  "o": [
+   "Cleavage of signal peptide",
+   "Protein glycosylation",
+   "Protein folding",
+   "Phospholipid synthesis"
+  ],
+  "a": "4"
+ },
+ "2020-17": {
+  "y": "2020",
+  "q": "Which is the important site of formation of\nglycoproteins and glycolipids in eukaryotic\ncells?",
+  "o": [
+   "Endoplasmic reticulum",
+   "Peroxisomes",
+   "Golgi bodies",
+   "Polysomes"
+  ],
+  "a": "3"
+ },
+ "P1662": {
+  "y": "",
+  "q": "The correct sequence of involvement of cell organelles in secretion of proteins from the cell is:",
+  "o": [
+   "Nucleus → Ribosomes → Endoplasmic reticulum → Golgi apparatus → Secretory vesicles → Plasma membrane",
+   "Nucleus → Ribosomes → Endoplasmic reticulum → Lysosomes → Plasma membrane",
+   "Nucleus → Endoplasmic reticulum → Ribosomes → Golgi apparatus → Lysosomes → Plasma membrane",
+   "Nucleus → Endoplasmic reticulum → Ribosomes → Golgi apparatus → Secretory vesicles → Plasma membrane"
+  ],
+  "a": "1"
+ },
+ "2019-123": {
+  "y": "2019",
+  "q": "Which of the following statements is not correct?",
+  "o": [
+   "Lysosomes have numerous hydrolytic enzymes.",
+   "The hydrolytic enzymes of lysosomes are active under acidic pH.",
+   "Lysosomes are membrane bound structures.",
+   "Lysosomes are formed by the process of packaging in the endoplasmic reticulum."
+  ],
+  "a": "4"
+ },
+ "2019-177": {
+  "y": "2019",
+  "q": "Which of the following statements regarding mitochondria is incorrect?",
+  "o": [
+   "Outer membrane is permeable to monomers of carbohydrates, fats and proteins.",
+   "Enzymes of electron transport are embedded in outer membrane.",
+   "Inner membrane is convoluted with infoldings.",
+   "Mitochondrial matrix contains single circular DNA molecule and ribosomes."
+  ],
+  "a": "2"
+ },
+ "P1670": {
+  "y": "",
+  "q": "Mitochondria and chloroplast are: (a) semi-autonomous organelles. (b) formed by division of pre-existing organelles and they contain DNA but lack protein synthesizing machinery. Which one of the following options is correct?",
+  "o": [
+   "Both (a) and (b) are correct.",
+   "(b) is true but (a) is false.",
+   "(a) is true but (b) is false.",
+   "Both (a) and (b) are false."
+  ],
+  "a": "3"
+ },
+ "P1626": {
+  "y": "",
+  "q": "From the statements given below choose the correct option : A. The eukaryotic ribosomes are 80S and prokaryotic ribosomes are 70S. B. Each ribosome has two sub-units. C. The two sub-units of 80 S ribosome are 60 S and 40 S while that of 70 S are 50 S and 30 S . D. The two sub-units of 80 S ribosome are 60 S and 20 S and that of 70 S are 50 S and 20 S . E. The two sub-units of 80 S are 60 S and 30 S and that of 70 S are 50 S and 30 S .",
+  "o": [
+   "A, B, E are true",
+   "B, D, E are true",
+   "A, B, C are true",
+   "A, B, D are true"
+  ],
+  "a": "3"
+ },
+ "2018-121": {
+  "y": "2018",
+  "q": "Which of the following is true for nucleolus?",
+  "o": [
+   "It takes part in spindle formation.",
+   "It is a membrane-bound structure.",
+   "Larger nucleoli are present in dividing cells.",
+   "It is a site for active ribosomal RNA synthesis."
+  ],
+  "a": "4"
+ },
+ "P1636": {
+  "y": "",
+  "q": "Match List I with List II : List - I | List - II A. Axoneme | I. Centriole B. Cartwheel pattern | II. Cilia and flagella C. Crista | III. Chromosome D. Satellite | IV. Mitochondria Choose the correct answer from the options given below :",
+  "o": [
+   "A-IV, B-III, C-II, D-I",
+   "A-IV, B-II, C-III, D-I",
+   "A-II, B-IV, C-I, D-III",
+   "A-II, B-I, C-IV, D-III"
+  ],
+  "a": "4"
+ },
+ "2022-136": {
+  "y": "2022",
+  "q": "Match List-I with List-II.\nList-I List-II\n(a) Metacentric chromosome (i) Centromere situated close to the end\nforming one extremely short and one very\nlong arms\n(b) Acrocentric chromosome (ii) Centromere at the terminal end\n(c) Submetacentric (iii) Centromere in the middle forming two equal\narms of chromosomes\n(d) Telocentric chromosome (iv) Centromere slightly away from the middle\nforming one shorter arm and one longer arm\nChoose the correct answer from the options given below :",
+  "o": [
+   "(a)-(i), (b)-(iii), (c)-(ii), (d)-(iv)",
+   "(a)-(ii), (b)-(iii), (c)-(iv), (d)-(i)",
+   "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+   "(a)-(iii), (b)-(i), (c)-(iv), (d)-(ii)"
+  ],
+  "a": "4"
+ },
+ "2019-113": {
+  "y": "2019",
+  "q": "Which of the following pair of organelles does not contain DNA :-",
+  "o": [
+   "Mitochondria and Lysosomes",
+   "Chloroplast and Vacuoles",
+   "Lysosomes and Vacuoles",
+   "Nuclear envelope and Mitochondria"
+  ],
+  "a": "3"
+ }
+}

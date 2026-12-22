@@ -10,7 +10,7 @@ SCR = "/tmp/claude-0/s/789641386426/scratchpad/phy"
 def mk(s):
     """x^2, 10^-3, v^{n+1}, v_0, E_{max} -> <sup>/<sub>; a minus sign inside an index becomes a true minus."""
     f = lambda t: lambda m: f"<{t}>" + (m.group(1) or m.group(2)).replace("-", "−").replace("–", "−") + f"</{t}>"
-    s = re.sub(r"\^(?:\{([^{}]*)\}|([+\-−–]?(?:\d+|[A-Za-z°α-ωΑ-Ω])))", f("sup"), s)
+    s = re.sub(r"\^(?:\{([^{}]*)\}|([+\-−–]?(?:\d+[+\-−](?![\w(])|\d+|[A-Za-z°α-ωΑ-Ω])|[+\-−](?![\w])))", f("sup"), s)
     return re.sub(r"_(?:\{([^{}]*)\}|(\d+|[A-Za-zα-ωΑ-Ω]))", f("sub"), s)
 
 
