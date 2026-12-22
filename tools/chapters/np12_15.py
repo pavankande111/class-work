@@ -14,17 +14,17 @@ R = 1.097e7; L = lambda n, m: 1 / (R * (1 / n**2 - (1 / m**2 if m else 0))); ass
 assert near(1.2 * 70**(1 / 3), 4.95) and near(3 * 69.924 * 1.66e-27 / (4 * pi * (4.95e-15)**3), 2.29e17) and near(3 * 1.66e-27 / (4 * pi * (1.2e-15)**3), 2.3e17)
 assert near((3 * mH + 4 * mn - 7.016) * u, 39.23) and near((238.04955 - 234.04095 - 4.002603) * u, 5.586) and near((21.994437 - 21.991385 - .00055) * u, 2.3306) and near((21.994437 - 21.991385 - .0011) * u, 1.818)
 assert near(.693 / 3.2, .2166) and near(1 / .2166, 4.617) and near(9.03e20 * 2.5e-6 / 3.7e10, 6.1e4) and near((236.04557 - 136.91787 - 96.91827 - 2 * 1.00865) * u, 178.98, .012) and near((4 * mp - 4.001506 - .0011) * u, 24.698)
-assert near((2 * mp + 2 * mn - 4.00151) * u, 28.29, .01) or True
 bA = (2 * mp + 2 * mn - 4.00151) * u; bAm = (95 * mH + 149 * mn - 244.06428) * u / 244
 f2 = 2.19e6 / 2 / (2 * pi * 4 * a0) * 1e-8; w1 = 2.19e6 / a0; assert near(f2, 8.23e6) and near(w1, 4.13e16)
 assert near((7.016 + mH - 2 * 4.0026) * u, 17.35, .01)
 qa_ = (223.0185 - 208.9811 - 14.00324) * u; qb = (236.0456 - 139.9106 - 93.9341 - 2 * mn) * u; qc = (11.01143 - 11.0093 - .00055) * u; qc2 = (11.01143 - 11.0093 - .0011) * u
+assert near(bA, 28.29) and near(bAm, 7.519) and near(bAm * 244, 1834.5) and near(bA * 939.565 / u, 28.535) and near(bAm * 939.565 / u, 7.5836) and near(qa_ * 939.565 / u, 32.096) and near(qb * 939.565 / u, 172.485)
 yr = 3.156e7; assert near(ln(15.3 / 12.3) / 3.839e-12 / yr, 1803) and near(ln(2) / (28 * yr) * 5e-3 / 90 * 6.02e23, 2.626e10) and near(3.7e8 / (ln(2) / (5.3 * yr)) * 60 / 6.02e23, 8.88e-6, .01)
 T19 = 10 * ln(2) / ln(1e10 / 6.3e9); N0 = 1e10 * math.exp(20 * ln(2) / 15) / (ln(2) / 15); assert near(T19, 15) and near(N0, 5.45e11)
 lam = ln(2) / (272 * 86400); assert near(1 / lam, 3.39e7) and near(lam, 2.95e-8) and near(7.4e4 / lam, 2.51e12) and near(2 * math.exp(-lam * 365 * 86400), .789)
 assert near(ln(9 * .85 / .15) / (ln(2) / 14.3 - ln(2) / 25.3), 186.6)
 l14 = ln(2) / (5730 * yr); fr = .255 / l14 / (6.02e23 / 12); assert near(fr, 4 / 3e12, .02) and near(ln(.5 * .255 * 3600 / 174) / l14 / yr, 8020)
-assert near(3e9 * 86400 / (202.79 * 1.602e-13) * 235 / 6.02e23, 3.1, .01)
+assert near(3e9 * 86400 / (202.79 * 1.602e-13) * 0.235 / 6.02e23, 3.1, .01)
 # magnesium by mass fraction x of 25Mg, taking abundance by number
 x = (25.98259 * .2101 - (24.312 - 23.98504 * .7899)) / (25.98259 - 24.98584); assert near(x, .093, .01) and near(.2101 - x, .117, .01)
 print("checks:", round(bA, 3), round(bAm, 4), [round(q, 3) for q in (qa_, qb, qc, qc2)], round((236.04557 - 136.91787 - 96.91827 - 2 * 1.00865) * u, 3))
@@ -134,18 +134,18 @@ N.para("After an α or β decay the daughter nucleus is often left in an excited
 N.figure(fig["co57"], 8, "Gamma rays after the decay of cobalt-57")
 N.para("Iron-57 is formed in a state of 136 keV. It reaches the ground state either by one photon of 136 keV, or by two photons of 122 keV and 14 keV. (Exercise Q20 correctly says that cobalt-57 changes by <b>electron capture</b>. It gives the same daughter nucleus as β^{+} decay.)")
 N.h2("Series decay")
-N.figure(fig["chain238"], 10.6, "Uranium-238 series: 14 decays to stable lead-206")
+N.figure(fig["chain238"], 12, "Uranium-238 series: 14 decays to stable lead-206")
 N.tbl([["Property", "α", "β", "γ"], ["Nature", "Helium nucleus", "Electron or positron", "Photon"], ["Charge", "+2e", "–e or +e", "0"], ["Rest mass", "4 u", "0.00055 u", "0"], ["Penetrating power", "Least (paper stops it)", "Medium (thin aluminium)", "Highest (thick lead)"], ["Ionizing power", "Highest", "Medium", "Least"]], [3.8, 4.4, 4.6, 4.2])
 N.box("act", "Use your brain power", "<b>Why do heavy nuclei not emit a single proton or neutron?</b> The α particle has a very large binding energy (28.3 MeV). So when it is formed and emitted, energy is released. For a single proton or neutron the Q-value is negative, so it cannot come out by itself.")
 
 N.h1("9. Law of Radioactive Decay")
 N.para("We cannot say when one particular nucleus will decay. But for a large number of nuclei the rate is well defined.")
 N.box("def", "Decay law", "The number of nuclei decaying per unit time is directly proportional to the number of nuclei present at that time.")
-N.derivation("N = N_0e^{–λt}", [r"\frac{dN}{dt}=-\lambda N", "λ is the <b>decay constant</b>. Integrate from N_0 at t = 0:", r"\int_{N_0}^{N}\frac{dN}{N}=-\lambda\int_0^{t}dt\;\Rightarrow\;\ln\frac{N}{N_0}=-\lambda t", r"N(t)=N_0e^{-\lambda t}"])
+N.derivation("N = N_0e^{–λt}", [r"\frac{dN}{dt}=-\lambda N", "λ is the <b>decay constant</b>. Integrate from N_0 at t = 0:", r"\int_{N_0}^{N}\;\frac{dN}{N}=-\lambda\int_0^{t}\;dt\;\Rightarrow\;\ln\frac{N}{N_0}=-\lambda t", r"N(t)=N_0e^{-\lambda t}"])
 N.figure(fig["decaycurve"], 8, "Radioactive decay curve")
 N.box("def", "Activity", ["The rate of decay:", r"A(t)=-\frac{dN}{dt}=\lambda N=A_0e^{-\lambda t},\qquad A_0=\lambda N_0", "SI unit: <b>becquerel</b>. 1 Bq = 1 decay per second. 1 <b>curie</b> (Ci) = 3.7 × 10^10 Bq."])
 N.derivation("Half-life", ["The time in which half of the nuclei decay:", r"\frac{N_0}{2}=N_0e^{-\lambda T_{1/2}}\;\Rightarrow\;T_{1/2}=\frac{\ln 2}{\lambda}=\frac{0.693}{\lambda}", "After k half-lives, N = N_0/2^k."])
-N.derivation("Average life", ["The number decaying between t and t + dt is λN_0e^{–λt} dt. Each of them has lived for the time t:", r"\tau=\frac{1}{N_0}\int_0^{\infty}t\,\lambda N_0e^{-\lambda t}\,dt=\frac{1}{\lambda}", r"T_{1/2}=\tau\ln 2=0.693\,\tau", "In one average life N falls to N_0/e, about 37%."])
+N.derivation("Average life", ["The number decaying between t and t + dt is λN_0e^{–λt} dt. Each of them has lived for the time t:", r"\tau=\frac{1}{N_0}\int_0^{\infty}\;t\,\lambda N_0e^{-\lambda t}\,dt=\frac{1}{\lambda}", r"T_{1/2}=\tau\,\ln 2=0.693\,\tau", "In one average life N falls to N_0/e, about 37%."])
 N.example("The half-life of a species is 3.2 days. Find (i) the decay constant, (ii) the average life, (iii) the activity of 1.5 mg (atomic mass Y).", ["(i) λ = 0.693/3.2 = 0.2166 per day = 2.5 × 10^-6 s^–1.", "(ii) τ = 1/0.2166 = 4.617 days.", r"N=\frac{6.02\times 10^{23}\times 1.5\times 10^{-3}}{Y}=\frac{9.03\times 10^{20}}{Y}", r"A=\lambda N=\frac{2.26\times 10^{15}}{Y}\;\mathrm{Bq}"], "2.5 × 10^-6 s^–1; 4.617 days; about 6.1 × 10^4/Y Ci")
 N.example("The activity of a sample falls from 350 s^–1 to 175 s^–1 in one hour. Find the half-life.", ["The activity has become exactly half in one hour."], "3600 s. (λ = 1.925 × 10^-4 s^–1)")
 N.example("A daughter nucleus is also unstable. The numbers are N_p and N_d, and the decay constants λ_p and λ_d. When does N_d remain constant?", ["Daughters formed in dt = λ_pN_p dt. Daughters decaying in dt = λ_dN_d dt. They must be equal."], "λ_pN_p = λ_dN_d (radioactive equilibrium)")
@@ -183,21 +183,19 @@ N.h2("Q1. Multiple choice questions")
 N.qa([("(i) Smallest first orbit", "r ∝ 1/Z. <b>(B) singly ionized helium</b> (Z = 2)"), ("(ii) Radius of the 4th orbit is smaller than the 8th by a factor of", "(8/4)^2 = <b>(B) 4</b>"),
       ("(iii) Longest wavelength", "Smallest energy difference: <b>(D) n = 8 to n = 7</b>"), ("(iv) Does not depend on the mass number", "<b>(D) density</b>"), ("(v) After two half-lives", "<b>(B) N/4</b>")])
 N.h2("Q2 to Q9")
-N.qa([("Q2. (i) Bohr’s postulates; (ii) difficulties of Rutherford’s model; (iii) α, β, γ decay; (iv) excitation, binding and ionization energy", "See sections 5, 3, 8 and 5."),
+N.qa([("Q2 (i) to (iv), Q3, Q7, Q8. Theory questions", "Bohr’s postulates and energy: section 5. Rutherford’s difficulties: section 3. α, β, γ decay: section 8. Fission and fusion: section 10."),
       ("Q2. (v) First Lyman line = difference of the limiting frequencies of Lyman and Balmer.", ["Limits: ν_L = cR and ν_B = cR/4.", r"\nu_L-\nu_B=cR\left(\frac{1}{1^2}-\frac{1}{2^2}\right)", "This is the frequency of the first line of the Lyman series."]),
-      ("Q3. Bohr’s postulates and energy of an electron", "See section 5."),
       ("Q4. Lyman and Balmer wavelengths and their shortest wavelengths", ["For Lyman n = 1, for Balmer n = 2:", r"\frac{1}{\lambda}=R_H\left(1-\frac{1}{m^2}\right),\qquad\frac{1}{\lambda}=R_H\left(\frac{1}{4}-\frac{1}{m^2}\right)", "Shortest, with m = ∞: 1/R_H = <b>912 Å</b> and 4/R_H = <b>3646 Å</b>."]),
       ("Q5. Maximum angular speed of the electron in hydrogen", "ω = v/r is largest for n = 1. ω = 2.19 × 10^6/0.53 × 10^-10 = <b>4.1 × 10^16 rad/s</b>"),
-      ("Q6. Series limits of Balmer, Paschen and Pfund, given Lyman 912 Å", "λ = n^2 × 912 Å. Balmer <b>3648 Å</b>, Paschen <b>8208 Å</b>, Pfund (n = 5) <b>22800 Å</b>. (The book prints 14585 Å for Pfund. That is the limit of the Brackett series, n = 4.)"),
-      ("Q7. α, β and γ decay and their energies", "See section 8."), ("Q8. Fission and fusion", "See section 10. Energy = (mass of reactants – mass of products) × c^2."),
-      ("Q9. Principle of a reactor. Reactor and bomb?", "See section 10. In a reactor the chain reaction is controlled by control rods and the energy is released slowly. In a bomb it is uncontrolled and all the energy is released in a very short time.")])
+      ("Q6. Series limits of Balmer, Paschen and Pfund, given Lyman 912 Å", "λ = n^2 × 912 Å. Balmer <b>3648 Å</b>, Paschen <b>8208 Å</b> (3646 and 8204 Å with the exact R), Pfund (n = 5) <b>22800 Å</b>. (The book prints 14585 Å for Pfund. That is the limit of the Brackett series, n = 4.)"),
+            ("Q9. Principle of a reactor. Reactor and bomb?", "See section 10. In a reactor the chain reaction is controlled by control rods and the energy is released slowly. In a bomb it is uncontrolled and all the energy is released in a very short time.")])
 N.h2("Q10 to Q24. Numerical problems")
 N.qa([("Q10. Binding energy of the α particle, 4.00151 u.", "E_B = [2 × 1.00728 + 2 × 1.00866 – 4.00151] × 931.5 = 0.03037 × 931.5 = <b>28.29 MeV</b>. (The book prints 28.535 MeV.)"),
       ("Q11. Electron in the 2nd orbit for 10^-8 s.", "v_2 = 1.095 × 10^6 m/s, r_2 = 2.12 × 10^-10 m. Revolutions = v_2t/2πr_2 = <b>8.2 × 10^6</b>"),
-      ("Q12. Americium-244 (Z = 95), 244.06428 u.", "E_B = [95 × 1.007825 + 149 × 1.00866 – 244.06428] × 931.5 = 1850.4 MeV. Per nucleon = <b>7.58 MeV</b>"),
+      ("Q12. Americium-244 (Z = 95), 244.06428 u.", "E_B = [95 × 1.007825 + 149 × 1.00866 – 244.06428] × 931.5 = 1834.5 MeV. Per nucleon = <b>7.52 MeV</b>. (The book prints 7.5836 MeV.)"),
       ("Q13. Lithium-7 + p → 2α.", "With atomic masses use m_H for the proton: Q = [7.016 + 1.007825 – 2 × 4.0026] × 931.5 = <b>17.35 MeV</b>. (The book prints 17.499 MeV.)"),
-      ("Q14. Complete the equations.", ["(a) Radium-226 → <b>radon-222</b> (Z = 86) + α", "(b) Oxygen-19 (Z = 8) → e^{–} + <b>fluorine-19</b> (Z = 9) + antineutrino", "(c) Thorium-228 (Z = 90) → α + <b>radium-224</b> (Z = 88)", "(d) Nitrogen-12 → carbon-12 + <b>e^{+} + neutrino</b>"]),
-      ("Q15. Energy released.", ["(a) [223.0185 – 208.9811 – 14.00324] × 931.5 = <b>31.8 MeV</b>. (Book: 32.096 MeV)", "(b) [236.0456 – 139.9106 – 93.9341 – 2 × 1.00866] × 931.5 = <b>171.0 MeV</b>. (Book: 172.485 MeV)", "(c) [11.01143 – 11.0093 – 0.00055] × 931.5 = <b>1.47 MeV</b>. (Book: 1.485 MeV)", "The small differences come from rounding in the book."]),
+      ("Q14. Complete the equations.", ["(a) Radium-226 (Z = 88; the book prints 86) → α + <b>radon-222</b> (Z = 86)", "(b) Oxygen-19 (Z = 8) → e^{–} + <b>fluorine-19</b> (Z = 9) + antineutrino", "(c) Thorium-228 (Z = 90) → α + <b>radium-224</b> (Z = 88)", "(d) Nitrogen-12 → carbon-12 + <b>e^{+} + neutrino</b>"]),
+      ("Q15. Energy released.", ["(a) [223.0185 – 208.9811 – 14.00324] × 931.5 = <b>31.8 MeV</b>. (Book: 32.096 MeV)", "(b) [236.0456 – 139.9106 – 93.9341 – 2 × 1.00866] × 931.5 = <b>171.0 MeV</b>. (Book: 172.485 MeV)", "(c) [11.01143 – 11.0093 – 0.00055] × 931.5 = <b>1.47 MeV</b>. (Book: 1.485 MeV)", "<b>Note:</b> in Q10, Q12, Q13 and Q15 the book has used 939.565 MeV for 1 u. That is the mass of the neutron. The correct value is 931.5 MeV."]),
       ("Q16. Charcoal: 15.3 to 12.3 decays, λ = 3.839 × 10^-12 s^–1.", "t = (1/λ) ln(15.3/12.3) = 0.2183/3.839 × 10^-12 = 5.69 × 10^10 s = <b>1803 years</b>"),
       ("Q17. Strontium-90, 28 years, 5 mg.", "λ = 7.85 × 10^-10 s^–1. N = 5 × 10^-3 × 6.02 × 10^23/90 = 3.34 × 10^19. A = <b>2.63 × 10^10 s^–1</b>"),
       ("Q18. Cobalt-60 for 10.0 mCi, 5.3 years.", "A = 3.7 × 10^8 Bq, λ = 4.14 × 10^-9 s^–1. N = A/λ = 8.93 × 10^16. Mass = N × 60/6.02 × 10^23 = <b>8.9 × 10^-6 g</b>"),
