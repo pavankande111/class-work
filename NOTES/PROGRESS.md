@@ -93,3 +93,4 @@ Algebra/Geometry = 1003000608/609 (check which), Chemistry XI = 1103030414, Chem
 | P12 | 9 Current Electricity | done (Physics XII; 18 pp, 25 figs, exercise solved) |
 | P12 | 10 Magnetic Fields due to Electric Current | done (Physics XII; 23 pp, 36 figs, exercise solved) |
 | P12 | 11 Magnetic Materials | done (Physics XII; 16 pp, 18 figs, exercise solved) |
+| P12 | 12 Electromagnetic Induction | done (Physics XII; 19 pp, 26 figs, exercise solved) |

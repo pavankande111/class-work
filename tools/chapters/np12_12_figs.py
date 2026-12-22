@@ -30,11 +30,11 @@ def twocoils(path):
 
 
 def lenz(path):
-    fig, ax = canvas(W, None, (-3.2, 9.6), (-2.3, 2.3))
+    fig, ax = canvas(W, None, (-3.2, 10.1), (-2.3, 2.3))
     for o, sg, s in ((0, 1, "(a) N pole approaches:\nnear face becomes N (repels)"), (7, -1, "(b) N pole moves away:\nnear face becomes S (attracts)")):
         t = np.linspace(0, 2 * np.pi, 200); tt = t if sg > 0 else -t; ax.plot(o + 1.0 + .45 * np.cos(t), 1.3 * np.sin(t), color=CU, lw=3, zorder=3); k = (15 if sg > 0 else 85); mag(ax, o - 2.6, 0); V(ax, (o - 2.2, .75), (o - .9, .75), RED, 2.2) if sg > 0 else V(ax, (o - .9, .75), (o - 2.2, .75), RED, 2.2); T(ax, o - 1.55, 1.1, v_, RED, 13)
         # near side of the ring (towards the magnet, left half) drawn thicker; induced current seen from the magnet
-        a = np.radians(np.linspace(140, 220, 20)); a = a if sg > 0 else a[::-1]; curve(ax, o + 1.0 + .45 * np.cos(a), 1.3 * np.sin(a), GREEN, 3, arrow=.6, z=6); V(ax, (o + 1.0, 0), (o + (-.3 if sg > 0 else 2.3), 0), PURPLE, 2.4); T(ax, o + (2.0 if sg > 0 else 2.55), .3 if sg > 0 else 0, r"$\vec{m}$", PURPLE, 13); T(ax, o - .1, -1.95, s, fs=9.5)
+        a = np.radians(np.linspace(140, 220, 20)); a = a if sg > 0 else a[::-1]; curve(ax, o + 1.0 + .45 * np.cos(a), 1.3 * np.sin(a), GREEN, 3, arrow=.6, z=6); V(ax, (o + 1.0, 0), (o + (-.3 if sg > 0 else 2.3), 0), PURPLE, 2.4); T(ax, o + (.05 if sg > 0 else 2.55), .35 if sg > 0 else 0, r"$\vec{m}$", PURPLE, 13); T(ax, o - .1, -1.95, s, fs=9.5)
     return save(fig, path)
 
 
@@ -89,7 +89,7 @@ def gener(path):
     for x, s, c in ((-4.1, "N", "#F2A6A0"), (2.9, "S", "#A9C9EC")): rect(ax, x, -1.3, 1.2, 2.6, fc=c); T(ax, x + .6, 0, s, "white", 18)
     [V(ax, (-2.8, y), (2.8, y), GREEN, 1.0, ms=9, z=0) for y in (-.95, -.3, .35, 1.0)]; a, b, c, d = (-1.9, -.75), (-1.1, 1.05), (1.9, .75), (1.1, -1.05); L(ax, (-.25, -.92), a, b, c, d, (.25, -1.0), c=CU, lw=3.2, z=4); L(ax, (0, -4.0), (0, 1.9), ls="--", lw=1.1, c=GREY)
     for s, p in (("a", (-2.15, -.8)), ("b", (-1.15, 1.35)), ("c", (2.15, .85)), ("d", (1.25, -1.35))): T(ax, *p, s, fs=11.5)
-    L(ax, (-.25, -.92), (-.25, -2.0), c=CU, lw=2.4); L(ax, (.25, -1.0), (.25, -2.75), c=CU, lw=2.4); [ell(ax, (0, y), 1.3, .42, fc="#E8C872", z=5) for y in (-2.0, -2.8)]; T(ax, 1.3, -1.62, "slip rings", fs=9.5)
+    L(ax, (-.25, -.92), (-.25, -2.0), c=CU, lw=2.4); L(ax, (.25, -1.0), (.25, -2.75), c=CU, lw=2.4); [ell(ax, (0, y), 1.3, .42, fc="#E8C872", z=5) for y in (-2.0, -2.8)]; T(ax, 1.55, -2.0, "slip rings", fs=9.5)
     for y, yy in ((-2.0, -2.0), (-2.8, -2.8)): rect(ax, -1.15, y - .16, .45, .32, fc=GREY, z=6); L(ax, (-1.15, y), (-2.6, y), lw=1.8)
     resistor(ax, (-2.6, -2.0), (-2.6, -2.8), None, .5); T(ax, -3.25, -2.4, "load", fs=9.5); T(ax, -1.3, -3.3, "brushes", fs=9.5); k = np.radians(np.linspace(200, 340, 40)); curve(ax, .55 * np.cos(k), -3.75 + .16 * np.sin(k), INK, 1.8, arrow=.97); T(ax, .85, -3.75, r"$\omega$", fs=14); 
     return save(fig, path)
@@ -97,7 +97,7 @@ def gener(path):
 
 def acwave(path):
     fig, ax = canvas(6.2, None, (-.6, 9), (-3.0, 1.9)); V(ax, (0, 0), (8.8, 0), INK, 1.3); V(ax, (0, -1.4), (0, 1.7), INK, 1.3); t = np.linspace(0, 8, 200); ax.plot(t, 1.2 * np.sin(t * np.pi / 4), color=RED, lw=2.4); T(ax, -.3, 1.6, "e", fs=13); T(ax, 8.8, -.3, "t", fs=12); T(ax, -.35, 1.2, r"$e_0$", fs=12); L(ax, (0, 1.2), (2, 1.2), ls=":", lw=1.1)
-    for i, s in enumerate(("0", "T/4", "T/2", "3T/4", "T")): T(ax, 2 * i + (.2 if i else .15), -.3 if i != 3 else .3, s, fs=10)
+    for i, s in enumerate(("0", "T/4", "T/2", "3T/4", "T")): T(ax, 2 * i + (-.3 if i == 2 else .2 if i else .15), -.3 if i != 3 else .3, s, fs=10)
     for i in range(5): c = (2 * i, -2.2); a = 90 - 90 * i; u = np.array(pt((0, 0), .55, a)); L(ax, np.array(c) - u, np.array(c) + u, c=CU, lw=3.4); circ(ax, np.array(c) + u, .1, fc=CU, ec=CU); n = np.array(pt((0, 0), .55, a - 90)); V(ax, c, np.array(c) + n, PURPLE, 1.6, ms=9)
     V(ax, (.7, -2.85), (1.6, -2.85), GREEN, 1.8, ms=10); T(ax, 1.9, -2.85, B_, GREEN, 12)
     return save(fig, path)
@@ -170,7 +170,19 @@ def wires3(path):
     for o, ax_ in ((0, "a"), (3.3, "b"), (6.6, "c")): grid(ax, (o, o + .8, o + 1.6), (-.2, .55, 1.3, 2.05), fin, .11)
     L(ax, (.4, -.4), (.4, 2.3), c=CU, lw=4); V(ax, (.45, .9), (1.3, .9), RED, 2.2); T(ax, 1.1, -1.2, "(a) moving across\nthe lines: emf", fs=9.5)
     L(ax, (4.5, -.4), (4.5, 2.3), c=CU, lw=4); V(ax, (4.5, 2.0), (4.5, 2.55), RED, 2.2); T(ax, 4.2, -1.2, "(b) moving along its\nown length: no emf", fs=9.5)
-    circ(ax, (7.4, .95), .2, fc=CU, ec=CU, z=6); T(ax, 7.4, -1.2, "(c) moving parallel\nto the lines: no emf", fs=9.5); circ(ax, (7.4, .95), .36, fc="none", ec=RED, lw=1.8)
+    L(ax, (7.05, -.4), (7.05, 2.3), c=CU, lw=4); fin(ax, 7.05, .95, .24, RED); T(ax, 7.4, -1.2, "(c) moving into the paper,\nalong the lines: no emf", fs=9.5)
+    return save(fig, path)
+
+
+def wirefield(path):
+    fig, ax = canvas(W, None, (-1.9, 9.9), (-2.5, 2.1)); X, Yv = np.meshgrid(np.linspace(-1.7, 1.7, 300), np.linspace(-1.8, 1.8, 300))
+    for o, k, s in ((0, 0, "(a) no current: no force"), (4, 1, "(b) current into paper:\nforce to the left"), (8, -1, "(c) current out of paper:\nforce to the right")):
+        A = X + .42 * k * np.log(np.sqrt(X**2 + Yv**2) + 1e-3); A[np.hypot(X, Yv) < .2] = np.nan; cs = ax.contour(X + o, Yv, A, levels=np.linspace(-2, 2, 15), colors=BLUE, linewidths=1.3, linestyles="solid")
+        for seg in [q for lev in cs.allsegs for q in lev if len(q) > 6]:
+            for y0 in (1.35, -1.35):
+                j = int(np.argmin(abs(seg[:, 1] - y0)))
+                if abs(seg[j, 1] - y0) < .05 and 2 < j < len(seg) - 3: a, b = seg[j - 2], seg[j + 2]; a, b = (a, b) if a[1] > b[1] else (b, a); V(ax, a, b, BLUE, 1.3, ms=8)
+        circ(ax, (o, 0), .19, fc="white", ec=RED, z=5) if k == 0 else (fin if k > 0 else fout)(ax, o, 0, .19, RED); k and V(ax, (o - .22 * k, 0), (o - 1.25 * k, 0), GREEN, 2.6, z=6); T(ax, o, -2.15, s, fs=9.5)
     return save(fig, path)
 
 
@@ -179,5 +191,5 @@ def semiloop(path):
     return save(fig, path)
 
 
-ALL = dict(faraday=faraday, twocoils=twocoils, lenz=lenz, jump=jump, flux=flux, rail=rail, rod=rod, rotbar=rotbar, swing=swing, swgraph=swgraph, rect2=rect2, wires3=wires3, gener=gener, acwave=acwave, dcgen=dcgen, loopout=loopout, eddy=eddy, selfL=selfL, eden=eden, coaxL=coaxL, mutual=mutual, charger=charger, pwires=pwires, trans=trans, semiloop=semiloop)
+ALL = dict(faraday=faraday, twocoils=twocoils, lenz=lenz, jump=jump, flux=flux, rail=rail, rod=rod, rotbar=rotbar, swing=swing, swgraph=swgraph, rect2=rect2, wires3=wires3, gener=gener, acwave=acwave, dcgen=dcgen, loopout=loopout, eddy=eddy, selfL=selfL, eden=eden, coaxL=coaxL, mutual=mutual, charger=charger, pwires=pwires, trans=trans, semiloop=semiloop, wirefield=wirefield)
 if __name__ == "__main__": test_all(ALL, sys.argv[1], sys.argv[2:])
