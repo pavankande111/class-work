@@ -165,7 +165,7 @@ N.para("When a string is plucked or a membrane is struck, the fundamental and ma
 N.box("act", "Do you know?", "Sir C. V. Raman, the first Indian Nobel laureate in physics, did research on the mridangam and tabla. He showed that the loaded (black) membrane gives overtones which are harmonics, so these drums sound musical.")
 
 N.h1("14. Textbook Exercise – Answers")
-N.para("<b>Q1. Multiple choice questions</b>")
+N.h2("Q1. Multiple choice questions")
 N.qa([("(i) Closed pipe with three nodes.", "<b>(D) 5.</b> L = 5λ/4."), ("(ii) Open pipes of 50 cm and 51 cm, 7 beats per second. Speed of sound?", "<b>(D) 357 m/s.</b> (v/2)(1/0.50 – 1/0.51) = 7."), ("(iii) Tension increased by 25%. Frequency becomes", "<b>(B) 1.12 times.</b> √1.25 = 1.118."), ("(iv) Wave travelling along the y-axis.", "<b>(A) x = A sin(ky – ωt).</b> y and t are together in one bracket. (C) and (D) are stationary waves."), ("(v) String fixed at one end, other end free.", "<b>(A)</b> Its length must be an odd integral multiple of λ/4 (node at one end, antinode at the other).")])
 N.para("<b>Q2. Answer in brief</b>")
 N.qa([("(i) y = A sin(Bx + Ct). Direction?", "Along the negative x-direction, because x and t have the same sign."), ("(ii) Points on a string which can be touched without disturbing the motion.", "These are the nodes. Fundamental mode: no point other than the ends. First overtone: the midpoint. Second overtone: two points, at l/3 and 2l/3."), ("(iii) Harmonics and overtones.", "See section 6."), ("(iv) Ratio of the fundamental to the second harmonic of a string.", "1 : 2"), ("(v) y = 0.2 sin 4π[t/0.08 – x/0.8].", "Write it as y = 0.2 sin 2π[t/0.04 – x/0.4]. So λ = <b>0.4 m</b>, n = 1/0.04 = <b>25 Hz</b>, A = <b>0.2 m</b>.")])

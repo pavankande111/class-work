@@ -87,3 +87,4 @@ Algebra/Geometry = 1003000608/609 (check which), Chemistry XI = 1103030414, Chem
 | P12 | 3 Kinetic Theory of Gases and Radiation | done (Physics XII; 19 pp, 16 figs, exercise solved) |
 | P12 | 4 Thermodynamics | done (Physics XII; 23 pp, 25 figs, exercise solved) |
 | P12 | 5 Oscillations | done (Physics XII; 23 pp, 19 figs, exercise solved) |
+| P12 | 6 Superposition of Waves | done (Physics XII; 21 pp, 18 figs, exercise solved) |
