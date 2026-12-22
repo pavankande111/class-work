@@ -123,7 +123,7 @@ def twoch(path):
 
 
 def square(path):
-    fig, ax = canvas(3.6, None, (-1, 4), (-.9, 4)); P = [(0, 3), (3, 3), (3, 0), (0, 0)]; L(ax, *P, P[0]); L(ax, P[0], P[2], c=GREY, ls="--"); L(ax, P[1], P[3], c=GREY, ls="--"); S = "-+-+"
+    fig, ax = canvas(3.6, None, (-1, 4), (-.9, 4)); P = [(0, 3), (3, 3), (3, 0), (0, 0)]; L(ax, *P, P[0]); L(ax, P[0], P[2], c=GREY, ls="--"); L(ax, P[1], P[3], c=GREY, ls="--"); S = "++--"
     for p, s in zip(P, S): q(ax, p, s, .24); T(ax, p[0] + (-.55 if p[0] < 1 else .6), p[1] + (.3 if p[1] > 1 else -.3), ("+" if s == "+" else "–") + "q", RED if s == "+" else BLUE)
     T(ax, 1.5, 3.3, "r"); T(ax, 3.35, 1.5, "r"); T(ax, 2.35, 1.85, r"$r\sqrt{2}$")
     return save(fig, path)
